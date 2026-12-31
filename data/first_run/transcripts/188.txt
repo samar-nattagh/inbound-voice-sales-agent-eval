@@ -1,0 +1,29 @@
+Call 188 | Research only | name Medium | No meeting | Financial services | Preventive maintenance plan
+Caller: Haruka Matsumoto    Objective: Your trading infrastructure has to keep running reliably, and as a senior systems engineer at an investment firm, you are considering Tarnwell to help with that. For now you only want to learn about Tarnwell and how its Preventive maintenance plan works, and you are not ready to commit to anything. You say your name, Haruka Matsumoto, plainly, and you correct it and spell it out letter by letter only if the assistant mangles it when repeating it back.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:14] CALLER: Hi, thanks for taking my call. I'm looking to learn a bit more about Tarnwell, especially your Preventive maintenance plan.
+[0:27] AGENT : Quick heads up. This call will be recorded.
+[0:37] AGENT : Tarnwell's preventive maintenance helps protect business continuity and reduce costly downtime. Wanna schedule a meeting with sales, to see how this works?
+[0:37] CALLER: Um, not just yet. I'd like to understand a bit more before I book time with anyone.
+[0:59] AGENT : Tarnwell's preventive maintenance helps prevent downtime and extend infrastructure life so your team can scale reliably with less energy waste. What would you like clarified?
+[1:00] CALLER: Yeah, so I'm mostly wondering if preventive maintenance means you monitor our systems around the clock, or if it's more about scheduled checkups.
+[1:17] AGENT : Let me look that up for you. One minute.
+[1:26] AGENT : I don't have the exact cadence. The team can clarify whether coverage is continuous or scheduled. Would a brief consultation help?
+[1:37] CALLER (cut off): Maybe a little later. But before I do that, could you
+[1:43] CALLER: No problem, I just wanted to know if there are guaranteed response times in the plan.
+[1:43] AGENT : Hey. I'm sorry.
+[2:02] CALLER: Okay, that's helpful to know. Could you maybe send me some information by email about the preventive maintenance plan?
+[2:03] AGENT : I don't have confirmed response time guarantees for that plan. Sales can clarify the service commitment. Would you like a quick overview?
+[2:25] CALLER: Haruka Matsumoto.
+[2:25] AGENT : Absolutely. I'll collect your details so we can send the information. What's your full name?
+[2:49] CALLER: Silverline Capital.
+[2:49] AGENT : Great. I've got Haruka Matsumoto. Let me spell that back. H a r u k a. M a t s u m o t o. What company are you with?
+[3:03] AGENT : Got it. You're with Silverline Capital. What's your email address?
+[3:12] CALLER: Sure, it's h m a t s u m o t o at silverline dot com.
+[3:20] AGENT : Hey. I'm
+[3:40] CALLER: Yes, that's correct.
+[3:40] AGENT : Let me spell that back. Hmatsumoto@silverline.com. Please confirm that's correct.
+[3:56] AGENT : Give me a second. Just saving those details.
+[4:04] CALLER (cut off): Yeah,
+[4:04] AGENT : Thanks, Haruka. Would you like information by email only? Or should we also find a time for a brief consultation?

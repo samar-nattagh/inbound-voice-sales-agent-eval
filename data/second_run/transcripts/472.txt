@@ -1,0 +1,29 @@
+Call 472 | Talk to sales immediately | name Medium | Specific day and time | Media streaming | Preventive maintenance plan
+Caller: Salma Haddad    Objective: Your uptime commitments to content partners leave no room for outages, and as head of live operations at a streaming company you are considering Tarnwell. You want to be put through to a sales rep right away to ask about the Preventive maintenance plan. You say your name, Salma Haddad, plainly, and if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:13] CALLER: Hi, Can you put me through to a sales rep as soon as you can?
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:34] AGENT : Quick heads up. This call will be recorded.
+[0:45] CALLER: It's Salma Haddad.
+[0:45] AGENT : Happy to connect you with sales. What's your full name?
+[0:54] AGENT : Okay, so that's Salma Haddad.
+[1:07] CALLER: Yes.
+[1:07] AGENT : S a l m a. h a d d a d. Did I get that right?
+[1:18] AGENT : Thanks. What company are you with?
+[1:18] CALLER: Larkspur Streaming.
+[1:25] AGENT : So you're with Larkspur Streaming. Where should we email you?
+[1:25] CALLER: That's S h a d d a d at larkspur dot com.
+[1:47] CALLER: Yeah, that's correct.
+[1:47] AGENT : Okay. S h a d d a d at l a r k s p u r dot com. Is that right?
+[1:55] AGENT : Thanks for confirming. Give me a second.
+[2:15] AGENT : Sorry, are you still there?
+[2:15] CALLER: Yes, that's right. I'm still here.
+[2:40] CALLER: Could we do Friday at 3 PM?
+[2:40] AGENT : Is there a particular time that works for you?
+[2:52] CALLER: Eastern time.
+[2:52] AGENT : Which time zone should I use?
+[3:06] AGENT : Let me see what times are open. Friday at
+[3:17] AGENT : 3 PM is open for thirty minutes. Should I book that?
+[3:21] CALLER (cut off): Yes,
+[3:26] CALLER: Yes, that's right.
+[3:42] AGENT : Let me get that on the calendar for you. You're booked for Friday at 3 PM Eastern time. You'll get an invite by email.

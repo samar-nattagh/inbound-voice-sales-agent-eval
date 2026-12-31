@@ -1,0 +1,32 @@
+Call 123 | Talk to sales immediately | name Hard | Time zone outside the US | Higher education | Priority Care program
+Caller: Eleni Papadopoulos    Objective: Your technology budget is tight, and as dean of technology services at a college you are considering Tarnwell as a way to get more performance out of every dollar and every kilowatt. Curious about the Priority Care program, you want to be connected to a sales rep right away. When the assistant asks for your name, you say Eleni Papadopoulos once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:19] CALLER: Hi, I’d like to talk with a sales rep about your Priority Care program.
+[0:19] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:32] AGENT : Quick heads up. This call will be recorded.
+[0:37] CALLER: Yes, it's Eleni Papadopoulos.
+[0:37] AGENT : I'd be glad to connect you with a sales representative. May I have your full name?
+[0:54] CALLER: No, just the last name is wrong. It's p a. p a d o p o u l o s.
+[0:56] AGENT : Great. I'd be happy to arrange that. Let me spell that back. A l a n e y p a p a d o p o u l o s. Did I get your name right?
+[1:01] CALLER: Yes, that's correct.
+[1:23] CALLER: I'd prefer not to share my company name on this call, if that's alright.
+[1:23] AGENT : Thanks for correcting that. Let me spell back the complete name. A l a n e y. P a p a d o p o u l o s. What company are you with?
+[1:38] CALLER: Is there any way to book the meeting without it?
+[1:39] AGENT : That's alright. I need a company name to book your meeting with the right person. Can you share your company name?
+[1:41] CALLER: I'd really prefer not to share that right now. Is it possible to just continue with my name?
+[2:03] AGENT : You can continue with just your name, but I can't book a meeting without your company. I can answer questions about Priority Care instead. What would you like to know?
+[2:03] CALLER: Thanks. What are the main benefits for a college with a tight budget?
+[2:25] CALLER: I'm still not comfortable giving my company name. Could you just explain how the energy savings are achieved?
+[2:25] AGENT : Priority Care can help a budget conscious college lower energy costs while maintaining reliable performance and scaling sustainably. Wanna schedule a meeting with sales to see how this works?
+[2:49] AGENT : Tarnwell achieved savings through intelligent power management and energy audits that reduce waste while maintaining reliable performance.
+[2:51] AGENT : Wanna schedule a meeting with sales to see how this works?
+[3:02] CALLER (cut off): I’d be interested if I could do it without sharing my company
+[3:09] AGENT : Hey. I'm sorry. Are you still there?
+[3:09] CALLER: Yes, I'm still here. So, is there a way to get more details without setting up a meeting?
+[3:28] CALLER (cut off): Alright,
+[3:32] CALLER (cut off): That makes sense. Could you send me some general info about the Priority Care program, then?
+[3:34] AGENT : Yes. Tarnwell's team can provide more details without a meeting. Though a tailored review would require your company information. What would you like clarified?
+[3:41] AGENT : Let me look that up for you.
+[3:41] CALLER: Could you send an overview of the benefits and how the energy savings work?
+[3:51] AGENT : Priority Care.
+[4:11] AGENT : Priority Care. Lowers energy use through intelligent power management, energy audits, and life cycle reporting while maintaining reliable performance and supporting sustainability goals. Wanna schedule a meeting with sales to see how this works?

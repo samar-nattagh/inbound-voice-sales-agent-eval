@@ -1,0 +1,25 @@
+Call 188 | Research only | name Medium | No meeting | Financial services | Preventive maintenance plan
+Caller: Haruka Matsumoto    Objective: Your trading infrastructure has to keep running reliably, and as a senior systems engineer at an investment firm, you are considering Tarnwell to help with that. For now you only want to learn about Tarnwell and how its Preventive maintenance plan works, and you are not ready to commit to anything. You say your name, Haruka Matsumoto, plainly, and you correct it and spell it out letter by letter only if the assistant mangles it when repeating it back.
+
+[0:23] CALLER: Hi, I'm looking into preventive maintenance for our trading systems. How does it help with uptime?
+[0:25] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:41] AGENT : Quick heads up. This call will be recorded.
+[0:58] AGENT : The goal is to find hardware issues early enough to plan the work. Wanna schedule a meeting with sales to see how this works?
+[1:02] CALLER: No, just gathering information. We can't take anything down during market hours. Can the actual work be limited to nights and weekends under the plan?
+[1:25] CALLER: Yes, could they send me anything they have on that?
+[1:26] AGENT : Understood. You need the work done outside market hours. I don't have that detail. Could the sales team check and email you?
+[1:42] AGENT : Okay, email only. What's your full name?
+[1:44] CALLER: Sure. Haruka Matsumoto.
+[2:04] AGENT : Okay, so that's Haruka Matsumoto. H a r u k a. m a t s u m o t o. Is that right?
+[2:04] CALLER: That's correct.
+[2:14] CALLER: It's Silverline Capital.
+[2:14] AGENT : What's the name of your organization?
+[2:23] CALLER: That's hmatsumoto at silverline dot com.
+[2:25] AGENT : And you're with Silverline Capital. Can I get your email?
+[2:34] AGENT : H m a t
+[2:47] CALLER: Yeah, that's correct.
+[2:47] AGENT : s u m o t o at s i l v e r l i n e dot com. Is that right?
+[2:55] AGENT : Give me a second.
+[3:06] CALLER: No, that'll do it. Thanks.
+[3:06] AGENT : I'll ask the sales team to check on after hours maintenance and email you. Anything else?
+[3:19] AGENT : Anytime. Thanks for calling Tarnwell.

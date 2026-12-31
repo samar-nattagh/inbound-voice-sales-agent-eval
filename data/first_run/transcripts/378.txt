@@ -1,0 +1,27 @@
+Call 378 | Schedule meeting | name Easy | Rough window, asks what's open | Healthcare | Servers
+Caller: Holly Adams    Objective: You are Holly Adams, chief technology officer of a healthcare network, and you are considering Tarnwell. You want to book time with someone from sales about servers that can scale capacity sustainably as your imaging and records data keep growing. You say your name once, plainly.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:14] CALLER: Hi, I’d like to book some time with sales to talk about servers that can scale as our healthcare data keeps growing.
+[0:30] AGENT : Quick heads up. This call will be recorded.
+[0:34] CALLER: Sure, it's Holly Adams.
+[0:35] AGENT : Absolutely. I can help arrange that. May I have your full name?
+[0:51] CALLER: Yes, that's correct.
+[0:51] AGENT : Great, Holly. Let me spell that back. H o l l y a d a m s. Is that correct?
+[1:00] CALLER: I'm with Clearwater Medical.
+[1:00] AGENT : Great, Holly. What company are you with?
+[1:14] CALLER: It's h a d a m s at clearwater dot com.
+[1:14] AGENT : Perfect. You work at Clearwater Medical. What's the best email for your meeting invitation?
+[1:38] AGENT : Let me spell that back. Jdams.@clearwat e r dot c o m. Is that correct?
+[1:38] CALLER: No, it's h a d a m s at clearwater dot com.
+[1:52] AGENT : Give me a second. Just saving those details.
+[1:58] CALLER: Um, sometime next week in the afternoon would be good. Could you let me know what's open during that window?
+[1:58] AGENT : Thanks, Holly. Do you have a day and time in mind? Or should I find the next available slot?
+[2:26] AGENT : Let me see what times are open. I found Thursday at 06:30PM or Friday at 12:30 or 01:30PM eastern. Each slot is thirty minutes. Which works best?
+[2:33] CALLER: Sorry, I just want to be sure on the Pacific time for those slots.
+[3:03] CALLER: Friday at ten thirty works best for me.
+[3:03] AGENT : Those were listed in eastern time. In Pacific time, they're Thursday at 03:30PM. Or Friday at 09:30AM or 10:30AM. Each is thirty minutes. Which works best?
+[3:17] AGENT : Let me get that on the calendar for you.
+[3:25] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[3:25] CALLER: No, that's all for now. Thanks for your help.
+[3:42] AGENT : You're very welcome, Holly. Have a great day.

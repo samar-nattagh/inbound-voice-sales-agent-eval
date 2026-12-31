@@ -1,0 +1,30 @@
+Call 354 | Research only | name Hard | No meeting | Manufacturing | Priority Care program
+Caller: Mairi MacLeod    Objective: Operating costs, especially energy, are what you watch most closely as the chief financial officer of a mid-sized manufacturer, so you are considering Tarnwell. For now you only want to learn about Tarnwell and the Priority Care program, and you are not ready to commit to anything. When the assistant asks for your name, you say Mairi MacLeod once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:15] CALLER: Hi there, thanks. I'm just looking to learn a bit about Tarnwell and the Priority Care program, if you could tell me more.
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:28] AGENT : Quick heads up. This call will be recorded.
+[0:39] CALLER (cut off): That's
+[0:42] AGENT : Tarnwell helps organizations scale IT performance while using dramatically less energy, lowering costs, and supporting ESG goals. Wanna schedule a meeting with sales to see how this works?
+[1:01] CALLER: Not right now, thanks. I'm just looking for some details on what the program offers before I take any next steps.
+[1:01] AGENT : Tarnwell's advantage is high performance IT infrastructure. That uses dramatically less energy, helping organizations scale sustainably cut costs, and meet ESG goals. Wanna schedule a meeting with sales to see how this works?
+[1:18] CALLER: Sure, that's fine. What do you need from me?
+[1:18] AGENT : No problem. Can I grab your contact info so we can follow-up when you're ready?
+[1:34] CALLER: It's Mairi MacLeod.
+[1:34] AGENT : Great. I'd be happy to arrange a conversation. What's your full name?
+[1:52] CALLER: No, it's M a i. r i. MacLeod.
+[1:53] AGENT : Let me spell that back. M a r y m c l e o d. Is that correct?
+[2:09] CALLER: Yes, that's correct.
+[2:09] AGENT : Let me spell that back. M a I r I m c l e o d. Is that correct?
+[2:21] AGENT : Great. Thank you. What company are you with?
+[2:26] CALLER: I'm with Foxhall Works.
+[2:40] CALLER: My email is m a i r i m, at, f o x h a l l, dot, com.
+[2:40] AGENT : Got it. You're with Foxhall Works. What's the best email address for you?
+[3:03] AGENT : Let me spell that back. Mairim@foxhall.com. Is that correct?
+[3:04] CALLER: Yes, that's right.
+[3:17] AGENT : Give me a second. Just saving those details.
+[3:24] AGENT : Thanks, Mary. Do you have a day and time in mind, or should I find the next available slot?
+[3:24] CALLER: I'm not looking to book a meeting just yet, but thank you.
+[3:42] AGENT : No problem. Can I grab your contact info so we can follow-up when you're ready?
+[3:43] CALLER: You should have my details now—Mairi MacLeod at Foxhall Works, mairim@foxhall.com.
+[4:05] AGENT : Thanks, Mary. We'll follow-up when you're ready. Is there anything else you'd like to know about Tarnwell?

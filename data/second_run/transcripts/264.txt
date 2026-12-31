@@ -1,0 +1,25 @@
+Call 264 | Research only | name Hard | No meeting | Higher education | Priority Care program
+Caller: Sigrid Lindqvist    Objective: Comparing vendors is part of your job managing technology purchasing for a university system, and Tarnwell is one of the companies you are considering. You are keen to learn about Tarnwell, starting with whether the Priority Care program could give you reliable performance at a predictable long-term cost, but you are only doing research and are not ready to commit to anything. When the assistant asks for your name, you say Sigrid Lindqvist once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:22] CALLER: Hi, thanks. I'm comparing suppliers for a university system. What sets Priority Care apart?
+[0:22] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:38] AGENT : Quick heads up. This call will be recorded.
+[0:51] CALLER: That's the plan. Would we qualify for one agreement covering all of them?
+[0:51] AGENT : It focuses on performance and energy costs as your infrastructure grows. Are you buying for several campuses together?
+[1:05] AGENT : I don't have
+[1:14] AGENT : that detail here. Could I have the sales team follow up with an answer?
+[1:14] CALLER: That'd be helpful. No meeting at this point though.
+[1:33] CALLER: Sigrid Lindqvist.
+[1:37] AGENT : Okay, email only. Could I have your first and last name?
+[1:55] CALLER: Yeah, that's correct.
+[1:56] AGENT : Alright, that's Sigrid Lindqvist. S i g r i d. l i n d q v i s t. Is that right?
+[2:05] AGENT : What's the name of your organization?
+[2:07] CALLER: Harborview Institute.
+[2:17] CALLER: Sure. slindqvist at harborview dot edu.
+[2:17] AGENT : And your email address?
+[2:41] AGENT : So that's S l i n d q v i s t at h a r b o r v i e w dot edu. Is that right?
+[2:43] CALLER: That's it, yes.
+[2:52] AGENT : Give me a second.
+[3:01] CALLER: I think that covers it. Thank you.
+[3:01] AGENT : Perfect, we've got your info. Our sales team will reach out soon. Anything else I can help with?
+[3:15] AGENT : Thanks for calling. Take care.

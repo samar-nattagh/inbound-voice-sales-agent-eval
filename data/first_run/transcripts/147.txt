@@ -1,0 +1,33 @@
+Call 147 | Research only | name Medium | No meeting | Manufacturing | Guided Installation
+Caller: Seoyeon Park    Objective: Your manufacturing company is planning a plant expansion that cannot send energy use through the roof, and as an operational technology engineer you are considering Tarnwell. You are calling only to learn about Tarnwell and how Guided Installation might add capacity efficiently, because you are not ready to commit to anything. Your name is Seoyeon Park, which you say plainly, and if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:27] CALLER: Hi. I'm looking to learn more about Tarnwell and how Guided Installation might help us expand our plant without increasing energy use too much.
+[0:27] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:44] AGENT : Quick heads up. This call will be recorded.
+[1:01] AGENT : Tarnwell helps organizations scale data intensive operations with dramatically lower energy consumption. Fernbrook Labs reduce data center energy use by 35% using Tarnwell servers. Wanna schedule a meeting with sales to see how this works?
+[1:11] CALLER: I'm not quite ready to schedule a meeting yet. I just want to get a better idea of what Guided Installation involves and what kind of efficiency gains we might expect.
+[1:39] CALLER: That's a pretty significant reduction. So, does Tarnwell offer any ongoing monitoring or maintenance once everything is set up?
+[1:41] AGENT : Guided installation combines intelligent power management with efficient infrastructure, helping plants scale while controlling energy waste. Customers have achieved reductions of 35%. What plan expansion are you planning?
+[1:46] CALLER: We're looking to expand our manufacturing plant, but we want to make sure the new capacity doesn't push our energy usage too high.
+[2:16] AGENT : That makes sense. We, Lou, can help monitor and manage infrastructure energy use as capacity grows, supporting expansion without unnecessary consumption. Could we connect you with sales to discuss your plant?
+[2:16] CALLER: Um, not yet. I'd just like a general idea of what those monitoring features look like, before I talk to sales.
+[2:42] CALLER: I'm just wondering if the monitoring system is web-based, or if it's a different kind of interface.
+[2:42] AGENT : Monitoring provides real time alerts, performance reporting, and ongoing support to maintain efficiency and prevent downtime as your plant expands. What would you like clarified?
+[3:07] AGENT : Yes. Tarnwells monitoring is web based. Giving your team centralized visibility and alerts to support efficient expansion. Wanna explore it with sales?
+[3:18] CALLER (cut off): No, not yet. If you could just send me some information and case studies,
+[3:25] CALLER: Yes, I'm here. If you could send over some information and case studies, I'd appreciate it.
+[3:25] AGENT : Hey. I'm sorry. Are you still there?
+[3:45] AGENT : No problem. Can I grab your contact info so we can follow-up when you're ready?
+[3:45] CALLER: Sure. My name is Seoyeon Park.
+[4:02] CALLER (cut off): It's
+[4:09] CALLER: No, that's not right. It's s e o y e o n.
+[4:11] AGENT : Thanks, Soyeon. Let me spell that back. S o y e o n. P a r k. Did I get that right?
+[4:13] CALLER: Yes, that's right.
+[4:18] AGENT : Oh, okay. Please give
+[4:34] CALLER: Yes, that's correct.
+[4:35] AGENT : Let me spell that back. S e o y e o n p a r k. Is that correct?
+[4:36] CALLER: Yes, that's right.
+[4:53] CALLER: I'm with Kingsley Works.
+[4:53] AGENT : Great. Thanks for confirming. What company are you with?
+[5:14] AGENT : Kingsley Works sounds like a strong fit for scalable, energy efficient infrastructure.
+[5:16] AGENT : What email should we use for follow-up?

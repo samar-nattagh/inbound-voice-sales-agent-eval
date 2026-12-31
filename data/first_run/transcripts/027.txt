@@ -1,0 +1,30 @@
+Call 27 | Schedule meeting | name Hard | Rough window, asks what's open | Healthcare | Guided Installation
+Caller: Yael Ben-David    Objective: Your health system is opening a new outpatient facility, and as its director of IT infrastructure you want the technology installed and running efficiently with energy costs kept low, which is why you are considering Tarnwell. You are calling to book time with someone from sales about Guided Installation. When the assistant asks for your name, you say Yael Ben-David once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:14] CALLER: Hi. I'd like to book some time with sales to talk about Guided Installation for a new outpatient facility we're opening.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:32] AGENT : Quick heads up. This call will be recorded.
+[0:37] CALLER: Yael Ben-David.
+[0:37] AGENT : I'd be glad to help arrange that. What's your full name?
+[0:56] CALLER: Yes, you got it right now.
+[0:56] AGENT : Let me spell that back. Y a e l b e n d a v I d. Did I get that right?
+[1:09] CALLER: Oakmont Health.
+[1:10] AGENT : Great. Thanks. I need your company name to book this with the right sales specialist. What company are you with?
+[1:23] AGENT : Perfect. You work at Oakmont Health. What email should I use for the meeting invitation?
+[1:23] CALLER: It's y b e n d a v i d at o a k m o n t dot c o m.
+[1:50] CALLER: I'll spell that part again, slowly. b e n dash d a v i d at o a k m o n t dot c o m.
+[1:50] AGENT : Let me spell that back. Ybendabid@oakmont.con. Is that correct?
+[2:18] CALLER: Yes, that's correct.
+[2:19] AGENT : Let me spell that back. Ben-david@oakmont.com. Is that correct?
+[2:31] AGENT : Give me a second. Just saving those details.
+[2:36] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:36] CALLER: I'm looking for something next week, preferably in the afternoon Pacific time. What do you have open?
+[3:01] CALLER (cut off): Let's
+[3:04] AGENT : Let me see what times are open. I found Friday, December 18, at 11:30AM or 12:30PM Pacific. Each slot is thirty minutes. Which works best?
+[3:21] AGENT : Friday at 11:30AM or 12:30PM Pacific. Each slot is thirty minutes. Which works best?
+[3:32] CALLER: The twelve thirty PM slot works best for me.
+[3:40] CALLER: Yes, I'm here.
+[3:40] AGENT : Hey. I'm sorry. Are you still there?
+[3:49] AGENT : Let me get that on the calendar.
+[3:59] AGENT : Let me get that on the calendar for you. Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[4:17] AGENT : Hey. I'm sorry. Are you still there?

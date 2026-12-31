@@ -1,0 +1,33 @@
+Call 352 | Talk to sales immediately | name Easy | Outside business hours | Healthcare | SummitLink Router
+Caller: Carla Gray    Objective: The network at the rural hospital where you are director of clinical technology is due for an upgrade, and you are considering Tarnwell. Right now you want to reach a sales rep to find out whether the SummitLink Router can keep your patient-monitoring connections reliable while trimming what the network costs to power. You introduce yourself as Carla Gray, once and plainly.
+
+[0:22] CALLER: Hi, Could you tell me if the SummitLink Router is reliable enough for patient-monitoring connections in a hospital setting?
+[0:22] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:39] AGENT : Quick heads up. This call will be recorded.
+[0:52] AGENT : SummitLink is designed for reliable networking. I don't have specifics on patient monitoring. Wanna schedule a meeting with sales to see how this works?
+[0:54] CALLER: Yes, that would be helpful.
+[1:07] AGENT : Happy to connect you with sales. Can I get your full name?
+[1:07] CALLER: Carla Gray.
+[1:23] CALLER: That's it, yes.
+[1:23] AGENT : I heard Carla Gray. C a r l a. g r a y.
+[1:33] AGENT : And the company name?
+[1:33] CALLER: Oakmont Care.
+[1:42] CALLER: Sure. C g r a y at oakmont dot com.
+[1:42] AGENT : So you're with Oakmont Care. What email should I use?
+[2:06] AGENT : Let me read that back. C g r a y at o a k m o n t dot c o m. Is that right?
+[2:11] CALLER (cut off): Yep, you have
+[2:14] CALLER: Yep, you have it.
+[2:34] AGENT : Thanks for confirming. Give me a second. Do you want me to check the next available slot?
+[2:39] CALLER (cut off): Yeah, please
+[2:44] CALLER: Yeah, please check the weekend first.
+[2:54] AGENT : Which day were you thinking?
+[2:58] CALLER: Could we do Sunday evening, around seven?
+[3:13] CALLER: Friday if you have anything after five.
+[3:13] AGENT : Meetings are usually Monday through Friday during business hours. Is there a weekday that works?
+[3:23] AGENT : Which time zone should I use?
+[3:27] CALLER (cut off): Eastern
+[3:29] CALLER: Eastern time.
+[3:45] CALLER: I can make 6 PM, please.
+[3:46] AGENT : Sorry, these are pretty late in the day. Friday, 5:30PM, 6 PM or 6:30PM. Want me to check another day?
+[3:57] AGENT : I've got you down for
+[4:08] AGENT : Friday at 6 PM Eastern time. You'll get an invite by email.

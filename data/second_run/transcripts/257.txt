@@ -1,0 +1,30 @@
+Call 257 | Talk to sales immediately | name Hard | Rough window, asks what's open | Financial services | SummitLink Router
+Caller: Roisin Fitzpatrick    Objective: With dozens of branches depending on the network you run as network engineering manager at a retail bank, you want to speak with a sales rep right away. You are considering Tarnwell and its SummitLink Router to cut the energy your branch and data center networking consumes while keeping connections dependable for customers. When the assistant asks for your name, you say Roisin Fitzpatrick once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:17] AGENT : Hi there. I'm an AI
+[0:31] AGENT : sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:31] CALLER: Hi, could I talk to a rep about using SummitLink to bring down the energy costs at our branches?
+[0:52] AGENT : Quick heads up. This call will be recorded.
+[1:05] AGENT : Sure, I can put in a request for sales. What's your full name?
+[1:05] CALLER: My name is Roisin Fitzpatrick.
+[1:14] AGENT : Okay, so that's Rosheen
+[1:30] CALLER: It's R o i s i n.
+[1:30] AGENT : Fitzpatrick. R o s h e e n. f i t z p a t r i c k. Is that right?
+[1:51] CALLER: That's it, yes.
+[1:52] AGENT : Okay, Roisin, R o i s i n. And Fitzpatrick, F i t z p a t r i c k. Is that right?
+[2:03] CALLER: Cedarbrook Partners.
+[2:03] AGENT : Who are you with, Roisin?
+[2:08] CALLER (cut off): That's R o
+[2:11] CALLER: That's R o i s i n dot f i t z p a t r i c k at cedarbrook dot com.
+[2:12] AGENT : You're with Cedarbrook Partners. What email should I use?
+[2:47] CALLER: No, before the at it's R o i s i n dot f i t z p a t r i c k.
+[2:47] AGENT : So that's R o i s i n dot f i t z p a t r i c y at c e d a r b r o o k dot com. Is that right?
+[3:23] CALLER: Right, thanks.
+[3:23] AGENT : Okay. R o i s i n dot f i t z p a t r i c k at c e d a r b r o o k dot com. Is that right?
+[3:58] CALLER: What have you got around eleven or twelve?
+[3:58] AGENT : Thanks for confirming. Give me a second. Is there a particular time that works for you?
+[4:10] AGENT : What time zone are you in?
+[4:10] CALLER: Pacific time.
+[4:32] CALLER: I can make 11 AM on Wednesday.
+[4:32] AGENT : Let me see what times are open. Wednesday, 11 AM, 11:30 AM or 12:30 PM. Which of those works for a thirty minute call?
+[4:58] AGENT : Let me get that on the calendar for you. You're all set for Wednesday at 11 AM Pacific time. You'll get an invite by email.

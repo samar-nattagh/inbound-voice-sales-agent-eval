@@ -1,0 +1,29 @@
+Call 167 | Talk to sales immediately | name Hard | Specific day and time | Financial services | Preventive maintenance plan
+Caller: Ioana Popescu    Objective: You lead platform reliability at a payments processor, and with a recent outage still fresh in the minds of your executives, you are considering Tarnwell and want to speak with a sales rep right away. What you are after is the Preventive maintenance plan, because keeping your critical systems running reliably matters more to you than anything else. When the assistant asks for your name, you say Ioana Popescu once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:14] CALLER: Hi. I’d like to talk to a sales rep as soon as possible about your preventive maintenance plans.
+[0:28] AGENT : Quick heads up. This call will be recorded.
+[0:31] CALLER: Sure, it's Ioana Popescu.
+[0:32] AGENT : I can help arrange that. May I have your full name?
+[0:49] CALLER: Popescu. That's p o, then p e, then s c u.
+[0:49] AGENT : Let me spell that back. I o a n a p I p e s c u. Is that correct?
+[1:11] CALLER: Yes, that's right.
+[1:12] AGENT : Thanks for clarifying. Let me spell it back. I o a n a p o p e s c u. Is that correct?
+[1:22] AGENT : Great, Ioana. What company are you with?
+[1:22] CALLER: I'm with Highland Financial.
+[1:34] CALLER: It's i p o p, then e s c u, at highland dot com.
+[1:34] AGENT : Got it. You're with Highland Financial. What's the best email for your meeting details?
+[1:58] CALLER: No, it's h i g h, then l a n d dot com.
+[1:58] AGENT : Let me spell that back. Ipopescu@hyland.com. Is that correct?
+[2:25] AGENT : Thanks for correcting that. Let me spell it back. Ipopescu@highland.com. Is that correct?
+[2:31] CALLER: Yes, that's correct.
+[2:43] AGENT : Give me a second. Just saving those details.
+[2:50] AGENT : Do you have a day and time in mind? Or would you like me to find the next available slot?
+[2:50] CALLER: Yes, I'd like to meet Thursday at 11 AM Eastern time if that's possible.
+[3:15] CALLER: Okay, let's do Friday at four PM Eastern.
+[3:16] AGENT : Let me see what times are open. Thursday isn't available. I have Friday at 4PM ET, 04:30PM ET, or 5PM ET. Which works best?
+[3:30] AGENT : Let me get that on the calendar for you.
+[3:38] CALLER: No, that's everything for now. I appreciate it.
+[3:38] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[3:55] AGENT : You're very welcome. We'll be ready to help, and I hope you have a great day.

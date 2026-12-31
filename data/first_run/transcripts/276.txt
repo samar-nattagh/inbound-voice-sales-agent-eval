@@ -1,0 +1,24 @@
+Call 276 | Talk to sales immediately | name Hard | Outside business hours | Healthcare | Preventive maintenance plan
+Caller: Sunita Chakraborty    Objective: As the clinical systems manager at a medical center, you cannot afford unexpected outages in patient monitoring and imaging, and you are considering Tarnwell. You want to be put through to a sales rep right away to ask about the Preventive maintenance plan. When the assistant asks for your name, you say Sunita Chakraborty once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:18] CALLER: Hi, I'd like to speak with a sales rep as soon as possible about the Preventive maintenance plan.
+[0:18] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:30] AGENT : Quick heads up. This call will be recorded.
+[0:35] CALLER: Sure, it's Sunita Chakraborty.
+[0:35] AGENT : I can help arrange that. May I have your full name?
+[0:54] CALLER: Yes, that's correct.
+[0:55] AGENT : Great. I'll help arrange that. Let me spell that back. S u n I t a c h a k r a b o r t y. Is that correct?
+[0:56] CALLER: Yes, you got it right.
+[1:02] AGENT : Great.
+[1:05] AGENT : I've got your name. What company are you with?
+[1:11] CALLER: I'm with Windmere Medical.
+[1:43] CALLER: Sure, it's s u n i t a, dot, c h a k r a b o r t y, at, w i n d m e r e, dot, c o m.
+[1:43] AGENT : Sales, record details, record type, field name, lead, Data, first nine, Sunita. Last nine, Chakraborty. Company, Windmere Medical. Emailing address, unknown. Got it. You're with Windmere Medical. What's the best email address for your meeting confirmation?
+[2:08] AGENT : Give me a second. Just saving those details. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:09] CALLER: Could I get something late in the evening, maybe around nine PM Eastern?
+[2:37] AGENT : Let me see what times are open. The latest available is December 18 at 04:30, 05:30, or 6PM eastern. Each slot is thirty minutes. Which works best?
+[2:43] CALLER: Let me take the six PM slot on December eighteenth, Eastern time.
+[2:57] AGENT : Let me get that on the calendar for you.
+[3:06] CALLER: No, that's all for now. Thanks for your help.
+[3:06] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[3:22] AGENT : You're very welcome. Have a great day, and we'll speak with you on the call.

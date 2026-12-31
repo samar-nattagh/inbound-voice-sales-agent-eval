@@ -1,0 +1,29 @@
+Call 309 | Research only | name Medium | No meeting | Media streaming | Preventive maintenance plan
+Caller: Aoife O'Brien    Objective: As the head of technical operations at a streaming company, you are considering Tarnwell, and your aim is to keep servers healthy through peak viewing periods without paying for emergency repairs. Today you are simply learning about the Preventive maintenance plan, and no decisions are being made. You give your name, Aoife O'Brien, plainly. If the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:21] CALLER (cut off): Hi, thanks. I'm
+[0:23] CALLER: Hi, thanks. I'm researching preventive maintenance. Can it help us avoid emergency work when viewing peaks?
+[0:30] AGENT : Quick heads up. This call will be recorded.
+[0:37] AGENT : It helps identify issues before
+[0:47] CALLER: Yes. If something does fail during a big release, are emergency repairs included?
+[0:47] AGENT : they turn into outages. Are repair costs the main concern?
+[1:11] CALLER: That'd be helpful. No meeting at this point though.
+[1:11] AGENT : I can't confirm that from what I have. Can I ask the sales team to check and email you?
+[1:27] CALLER: My name is Aoife O'Brien.
+[1:27] AGENT : Okay, email only. What's your full name?
+[1:43] AGENT : So I have Eva O'Brien. E v a. o apostrophe b r i e n. Is that right?
+[1:43] CALLER: First name, A o i f e. O apostrophe b r i e n.
+[1:56] AGENT : So that's
+[2:11] AGENT : Aoife O'Brien. A o i f e. o apostrophe b r i e n. Is that right?
+[2:11] CALLER: Yeah, that's correct.
+[2:22] CALLER: Westfield Studios.
+[2:22] AGENT : Who are you with, Aoife?
+[2:31] CALLER: Use aoife dot obrien at westfield dot com.
+[2:31] AGENT : And you're with Westfield Studios. What’s your email address?
+[2:55] CALLER: No, before the at it's A o i f e dot o b r i e n.
+[2:55] AGENT : Okay, that's A o i f e dot o b r i e y at w e s t f i e l d dot com. Is that right?
+[3:25] AGENT : So that's A o i f e dot o b r i e n at w e s t f i e l d dot com. Is that right?
+[3:29] CALLER: Right, thanks.
+[3:43] AGENT : Give me a second. Looks like you're already
+[3:54] AGENT : in our system. Our sales team will reach out to you directly. Is there anything else I can help with?

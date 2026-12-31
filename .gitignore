@@ -1,0 +1,18 @@
+# secrets and local settings
+.env
+.env.*
+
+# audio is never published
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+
+# local files
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+judges/results/new_*

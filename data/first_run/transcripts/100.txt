@@ -1,0 +1,28 @@
+Call 100 | Schedule meeting | name Medium | Rough window, asks what's open | Higher education | Priority Care program
+Caller: Sakura Nakamura    Objective: You are Sakura Nakamura, an associate vice president for information technology at a university, and you are under pressure to lower the energy costs of the campus data center without slowing down students or researchers. Tarnwell is on your list of options, and you want to get a meeting on the calendar with someone from sales to learn what the Priority Care program includes. You tell the assistant your name plainly, and only if it repeats it back wrongly do you correct it and spell it out letter by letter.
+
+[0:13] CALLER: Hi. I'd like to set up a meeting with someone from sales to learn more about your Priority Care program.
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:27] AGENT : Quick heads up. This call will be recorded.
+[0:32] AGENT : Absolutely. I can help arrange that. May I have your full name?
+[0:32] CALLER: Sure. My name is Sakura Nakamura.
+[0:53] CALLER: I'm with Marlowe Institute.
+[0:53] AGENT : Let me spell that back. Sakura, s a k u r a. Nakamura, n a k a m u r a. What company are you with?
+[1:06] CALLER: It's sakura dot nakamura at marlowe dot edu.
+[1:06] AGENT : Got it. You're with Marlowe Institute. What's the best email address for meeting details?
+[1:26] CALLER: Yes, that's right.
+[1:26] AGENT : Let me spell that back. Sakura.Nakamura@Marlowe.edu. Please confirm that's correct.
+[1:43] CALLER: Um, I'm pretty flexible, but late mornings or early afternoons work best for me. Can you tell me what's open in that window?
+[1:43] AGENT : Give me a second. Just saving those details. Great, Sakura. Do you have a day and time in mind, or should I find the next available slot?
+[2:03] AGENT : And what time zone are you in?
+[2:03] CALLER: I'm in Central time.
+[2:24] AGENT : Let me see what times are open. I found Thursday at 12PM or 12:30PM or 1PM central. Each slot is thirty minutes. Which works best?
+[2:25] CALLER: Thursday at 12:30PM works well for me.
+[2:38] AGENT : Let me get that on the calendar for you.
+[2:46] CALLER: Actually, could you give me a quick overview of what the Priority Care program covers before the meeting?
+[2:46] AGENT : Perfect, Sakura. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[3:12] CALLER: I already have the meeting set for Thursday at 12:30. But I'm just wondering if implementation support is included, or if that's something I'd need to ask about in the meeting.
+[3:12] AGENT : Priority Care helps organizations scale IT sustainably by improving performance while lowering energy use and supporting ESG goals. Wanna schedule a meeting with sales to see how this works?
+[3:37] AGENT : I don't have confirmation that implementation support is included. So that's a good topic to clarify during your meeting.
+[3:38] CALLER: Alright, I'll bring it up then. Thanks for your help today.
+[3:58] AGENT : You're welcome, Sakura. I hope the meeting is helpful and the team can clarify implementation support.

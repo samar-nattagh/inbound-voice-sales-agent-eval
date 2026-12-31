@@ -1,0 +1,32 @@
+Call 68 | Schedule meeting | name Medium | Rough window, asks what's open | Higher education | Servers
+Caller: Oksana Kovalenko    Objective: You are the data center manager at a small liberal arts college, and aging hardware plus rising cooling and power costs have you considering Tarnwell. Your aim for this call is to schedule a meeting with someone from sales to talk through Tarnwell Servers. When asked, you state your name, Oksana Kovalenko, plainly; if the assistant repeats it back wrongly, you set it straight by spelling it out letter by letter.
+
+[0:39] CALLER: Hi, I'd like to set up a meeting with someone from your sales team to talk about your servers.
+[0:39] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:53] AGENT : Quick heads up. This call will be recorded.
+[0:57] CALLER: Sure, it's Oksana Kovalenko.
+[0:57] AGENT : I can help with that. May I have your full name?
+[1:18] AGENT : Great. I'll help arrange that. Let me spell that back. O k s a n a. K o v o l e n k o. Is that correct?
+[1:18] CALLER: The last name is K o v a l e n k o.
+[1:40] AGENT : Thanks for correcting that. Let me spell the complete name back. O k s a n a k o v a l e n k o. Is that correct?
+[1:45] CALLER: Yes, that's right.
+[1:57] CALLER: I'm with Stonebridge College.
+[1:57] AGENT : Great. Thanks. What company are you with?
+[2:10] AGENT : Got it. You're with Stonebridge College. What's the best email address for your meeting details?
+[2:12] CALLER: It's oksana dot kovalenko at stonebridge dot e d u.
+[2:42] CALLER: The domain is stonebridge dot e d u.
+[2:43] AGENT : Let me spell that back. Oksana.kovalenko@stoneridge dot e d u. Is that correct?
+[3:03] CALLER: Sure, we can try again.
+[3:04] AGENT : Give me a second. Just saving those details. Something didn't go through on my end. I can't book a meeting without your complete info, but we can try again if you'd like.
+[3:18] AGENT : Absolutely. Let's try again. What's your full name?
+[3:25] CALLER: It's Oksana Kovalenko.
+[3:52] CALLER: The last name is K o v a l e n k o.
+[3:52] AGENT : Let me spell that back to make sure I have it right. O k s a n a k o v I l e n k o. Is that correct?
+[4:15] CALLER: Yes, that's correct.
+[4:16] AGENT : Thanks for correcting that. Let me spell the complete name back. O k s a n a k o v a l e n k o. Is that correct?
+[4:32] AGENT : Thanks. I've confirmed your name. What company are you with?
+[4:40] CALLER: I'm with Stonebridge College.
+[4:50] CALLER: Yes, I'm here.
+[4:50] AGENT : Hey. I'm sorry. Are you still
+[4:59] AGENT : Got it. You're with Stonebridge College. What's the best email address for your meeting details?
+[5:03] AGENT : Yes.

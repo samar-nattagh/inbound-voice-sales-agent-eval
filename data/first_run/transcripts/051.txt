@@ -1,0 +1,30 @@
+Call 51 | Schedule meeting | name Medium | Time zone outside the US | Healthcare | Priority Care program
+Caller: Lotte van Dijk    Objective: Keeping clinical systems reliable while holding energy costs down is what you care about as chief information officer at a community healthcare provider, and you are considering Tarnwell. You would like to book a meeting with a sales representative to hear what the Priority Care program could do for you. You give your name, Lotte van Dijk, plainly, and should the assistant get it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:19] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:19] CALLER: Hi, thanks. I'd like to set up a meeting with a sales rep to talk about the Priority Care program.
+[0:33] AGENT : Quick heads up. This call will be recorded.
+[0:38] AGENT : Absolutely. I can help arrange that. May I have your full name?
+[0:38] CALLER: Sure. My name is Lotte van Dijk.
+[0:56] CALLER: The last part is not right. It's v a n, then d i j k.
+[0:56] AGENT : Great. I can help arrange that. Let me spell that back. L o t t e v a n d y k e. Is that correct?
+[1:19] CALLER: Yes, that's right.
+[1:21] AGENT : Thanks for clarifying. Let me spell back the complete name. L o t t e v a n d I j k. Is that correct?
+[1:22] CALLER: Yes, that's correct.
+[1:39] CALLER: Yes, it's Bluepeak Health.
+[1:39] AGENT : Great. Thanks. To book this, may I have your company name?
+[1:53] CALLER: My email is l o t t e, at, b l u e p e a k, dot com.
+[1:53] AGENT : Perfect. You work at BluePeak Health. What email address should we use for the meeting?
+[2:20] CALLER: Yes, that's correct.
+[2:20] AGENT : Let me spell that back. Lotte@bluepeak. C o m. Is that correct?
+[2:34] AGENT : Give me a second. Just saving those details.
+[2:38] CALLER: Could you please find the next available slot for me?
+[2:38] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:55] AGENT : Let me see what times are open.
+[3:04] AGENT : I found Thursday at two 02:30, or 3PM eastern time. Each slot is thirty minutes. Which works best?
+[3:04] CALLER: Just to confirm, is that eastern time for Sydney, Australia?
+[3:26] CALLER: Yes, please. Sydney time would be best for me.
+[3:27] AGENT : No. Those times are eastern time in The United States. Not Sydney time. Would you like Sydney time instead?
+[3:51] AGENT : Let me see what times are open. I found Friday at seven, 07:30, or 8AM Sydney time. Each slot is thirty minutes. Which works best?
+[4:02] CALLER: I'll take the seven thirty AM slot on Friday, thanks.
+[4:09] AGENT : Hey. I'm sorry. Are you still there?

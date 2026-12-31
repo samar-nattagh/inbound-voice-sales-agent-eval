@@ -1,0 +1,32 @@
+Call 421 | Talk to sales immediately | name Hard | Time zone outside the US | Manufacturing | Guided Installation
+Caller: Cerys Llewellyn    Objective: You are the operations director at a packaging plant that is about to commission a new production line, and you want a sales rep on the phone right away. You are considering Tarnwell and its Guided Installation service because the new line has to be up and running on schedule without driving up your energy costs. When the assistant asks for your name, you say Cerys Llewellyn once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:14] CALLER: Hi, I'd like to speak with a sales rep as soon as possible about your Guided Installation service.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:27] AGENT : Quick heads up. This call will be recorded.
+[0:31] AGENT : I can help arrange that. May I have your full name?
+[0:36] CALLER: That's fine, thank you for letting me know.
+[0:48] AGENT : Of course.
+[0:49] CALLER: Yes, it's Cerys Llewellyn.
+[0:50] AGENT : To arrange the meeting, may I have your full name?
+[1:06] AGENT : Thanks, Sarah. Let me spell that back. S a r a h l l e w e l l y.
+[1:07] CALLER (cut off): The first
+[1:11] AGENT : No problem. Let me spell back your complete name.
+[1:24] CALLER: No, it's C e r. y s.
+[1:26] AGENT : Let me spell back the complete first name. S a r a h. Is that correct?
+[1:27] CALLER: Yes, that's correct.
+[1:46] CALLER: Yes, that's perfect.
+[1:48] AGENT : Thanks. Let me spell back the complete name. C e r y s l l e w e l l y n. Is that correct?
+[1:48] CALLER: Yes, that's right.
+[2:01] CALLER: I'm with Larkspur Industries.
+[2:01] AGENT : Perfect, Sarah. What company are you with?
+[2:16] CALLER: Actually, it's Larkspur Industries. My email is c e r y s. l l e w e l l y n at l a r k s p u r dot com.
+[2:16] AGENT : Got it. You're with Logspur Industries. What's the best email address for your meeting?
+[2:51] CALLER: Let me spell the last name part again, it's l l e w e l l y n.
+[2:51] AGENT : Let me spell that back. Cerys.lle.llellyn@larkspur. C o m. Is that correct?
+[3:24] CALLER: Just a small correction, it's dot com, not dot con.
+[3:26] AGENT : Got it. Let me spell the complete email back. Cerys.llewellyn@larkspur. C o n. Is that correct?
+[3:28] CALLER: Yes, that's correct now.
+[3:43] AGENT : Give me a second. Just saving those details.
+[3:50] CALLER (cut off): Could
+[3:50] AGENT : Great, Carys. Do you have a day and time in mind, or should I find the next available slot?

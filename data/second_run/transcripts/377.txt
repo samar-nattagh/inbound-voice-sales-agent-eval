@@ -1,0 +1,28 @@
+Call 377 | Schedule meeting | name Easy | Rough window, asks what's open | Media streaming | Servers
+Caller: Sam Cole    Objective: Your servers strain whenever a popular show drops, and as the engineering lead at a streaming startup you are considering Tarnwell. You would like to set up a meeting with someone from sales to talk about servers that keep streams running reliably during viewing spikes without driving up power costs. When the assistant asks, you say your name, Sam Cole, once and plainly.
+
+[0:18] AGENT : Hi there. I'm
+[0:30] CALLER: Hi, I'd like to schedule a meeting with someone from sales to discuss servers that can handle streaming spikes without driving up our power costs.
+[0:30] AGENT : an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:50] AGENT : Quick heads up. This call will be recorded.
+[1:02] AGENT : I'd be happy to set that up. What's your full name?
+[1:02] CALLER: Sam Cole.
+[1:19] AGENT : So I have Sam Cole. S a m. c o l e. Did I get that right?
+[1:19] CALLER: Right, thanks.
+[1:30] AGENT : Thanks. What company are you with?
+[1:31] CALLER: I'm with Riverbend Media.
+[1:44] AGENT : So you're with Riverbend Media. What's the best email address for you?
+[1:44] CALLER (cut off): Sure. sam dot
+[1:46] CALLER: Sure. sam dot cole at riverbend dot com.
+[2:10] CALLER: That's it, yes.
+[2:10] AGENT : So that's S a m dot c o l e at r i v e r b e n d dot com. Is that right?
+[2:18] AGENT : Thanks for confirming. Give me a second.
+[2:28] AGENT : What day and time would work best?
+[2:29] CALLER: Somewhere between one and four. What's available? I'm in Eastern time.
+[2:44] AGENT : Eastern time, okay. Let me see what times are open.
+[2:58] CALLER: Let's take 1:30 PM on Thursday.
+[2:58] AGENT : Thursday, 1:30 PM, 2 PM or 3:30 PM. These are half hour meetings. Which one works for you?
+[3:14] AGENT : You're booked for Thursday at 1:30 PM Eastern time. You'll get an invite by email.
+[3:22] AGENT : Anything else I can do for you?
+[3:22] CALLER: No, that'll do it. Thanks.
+[3:33] AGENT : You're welcome, Sam. Take care.

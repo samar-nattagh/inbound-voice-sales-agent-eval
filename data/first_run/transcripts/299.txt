@@ -1,0 +1,30 @@
+Call 299 | Research only | name Easy | No meeting | Manufacturing | SummitLink Router
+Caller: Molly Baker    Objective: Your role as sustainability manager at a manufacturing company is to shrink the energy footprint of its facilities, and Tarnwell is one option you are considering. You are only researching at this stage, so you want to learn how the SummitLink Router fits in, without committing to anything. If asked for your name, you answer Molly Baker, once and plainly.
+
+[0:15] CALLER: Hi, thanks. I'm just researching right now, and I wanted to learn a little more about the SummitLink router, if that's alright.
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:42] AGENT : Quick heads up. This call will be recorded. Let me look that up for you. One minute. I don't have verified details on SummitLink, but sales can walk you through it. Wanna schedule a meeting with sales to see how this works?
+[0:42] CALLER: Not just yet, if that's alright. I'm just trying to get a feel for what the SummitLink router actually does, and if it could help us with energy efficiency.
+[1:06] AGENT : I can't verify SummitLink's specific energy efficiency impact. Though Tarnwell's networking solutions are designed to reduce energy waste.
+[1:09] AGENT : Wanna schedule a meeting with sales to see how this works?
+[1:19] CALLER (cut off): Um, not yet. Could you maybe send me some information to my
+[1:26] CALLER: I'm here, sorry, I just wanted to ask if you could email me some info about your sustainability approach and the SummitLink router.
+[1:26] AGENT : Hey. I'm sorry. Are
+[1:55] AGENT : Absolutely. Tarnwell builds sustainability into its infrastructure. Using smart power management and life cycle reporting to reduce energy waste. I can have sales send SummitLink details.
+[2:04] AGENT : You're welcome.
+[2:12] CALLER: That sounds like what we're looking for. So, um, do you want my email address now?
+[2:12] AGENT : Tarnwell's approach helps organizations lower energy use while maintaining reliable, high performance IT infrastructure.
+[2:32] CALLER: Okay, my email is m o l l y . b a k e r at b l u e p e a k dot c o m.
+[2:35] AGENT : Yes. And it sounds like there's a fit. What's your full name?
+[2:41] CALLER: Molly Baker.
+[3:02] AGENT : Great, Molly. Let me spell that back. M o l l y b a k e r. Is that right?
+[3:09] CALLER: Yes, that's correct.
+[3:22] AGENT : Great, Molly. What company are you with?
+[3:23] CALLER: Bluepeak Fabrication.
+[3:43] CALLER: No, that's not necessary for now. Just the information by email is perfect, thank you.
+[3:43] AGENT : Got it. You're with Blue Peak Fabrication? I have your details. Would you like me to arrange a sales conversation?
+[4:01] CALLER (cut off): Great, I appreciate
+[4:12] AGENT : No problem. I'll send the information by email. Let me spell it back. Molly.baker@bluep
+[4:32] AGENT : Let me spell it back. Molly.baker@bluepeak.com. Thanks, Molly. I'll send the information to that email. Anything else you'd like included?
+[4:44] CALLER (cut off): Yes, that's correct. Thank you so much.
+[4:50] AGENT : Hey. I'm sorry. Are you still there?

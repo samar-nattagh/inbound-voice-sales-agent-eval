@@ -1,0 +1,33 @@
+Call 280 | Talk to sales immediately | name Medium | Outside business hours | Higher education | SummitLink Router
+Caller: Priya Venkataraman    Objective: Your university is choosing equipment for a campus network refresh, and as its associate CIO you want to reach a sales rep right away. You are considering Tarnwell and its SummitLink Router because you want to bring down the energy cost of keeping residence halls and labs connected. You say your name, Priya Venkataraman, plainly, but if the assistant repeats it back incorrectly, you correct it and spell it out letter by letter.
+
+[0:23] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:29] CALLER: Hi, thanks. We're looking at options for a campus network refresh at Ridgeline University, and I want to discuss energy efficiency and costs.
+[0:45] AGENT : Quick heads up. This call will be recorded.
+[0:58] AGENT : SummitLink is designed to lower network energy use while keeping performance steady. Wanna schedule a meeting with sales to see how this works?
+[1:00] CALLER: Yeah, can we get something scheduled?
+[1:13] CALLER: Yeah. Priya Venkataraman.
+[1:13] AGENT : Happy to connect you with sales. May I have your full name?
+[1:37] AGENT : Alright, that's Priya Venkataramanan. P r I y a. v e n k a t a r a m a n a n. Is that right?
+[1:37] CALLER: It's P r i y a. v e n k a t a r a m a n.
+[1:55] AGENT : Okay, Priya Venkataraman. P
+[2:09] AGENT : r I y a. v e n k a t a r a m a n. Is that right?
+[2:09] CALLER: Yep, you have it.
+[2:18] AGENT : Who are you with, Priya?
+[2:20] CALLER: Ridgeline University.
+[2:29] CALLER: It's priya dot venkataraman at ridgeline dot edu.
+[2:31] AGENT : And you're with Ridgeline University. Where should we email you?
+[2:57] AGENT : P r I y a dot v e n k a t a r a m a n@ridgelin.edu. Is that right?
+[2:57] CALLER: It's R i d g e l i n e, after the at.
+[3:31] CALLER: That's it, yes.
+[3:31] AGENT : Let me read that back. P r I y a dot v e n k a t a r a m a n@ridgeline.edu. Is that right?
+[3:54] AGENT : Thanks. Give me a second. Do you have a day in mind or should I look for the next opening?
+[4:00] CALLER (cut off): Oh,
+[4:05] CALLER: Oh, could you check this weekend?
+[4:11] AGENT : What time were you hoping for?
+[4:18] CALLER (cut off): Can you do Sunday
+[4:23] CALLER: Can you do Sunday at seven in the evening?
+[4:34] CALLER: Wednesday if you have anything after five. That's Eastern time.
+[4:34] AGENT : Meetings are usually Monday through Friday during business hours. Is there a weekday that works?
+[5:02] CALLER: Let's take 6:30 PM on Wednesday.
+[5:02] AGENT : Let me see what times are open. Wednesday, 5:30PM, 6 PM or 6:30PM. Want me to check another day?

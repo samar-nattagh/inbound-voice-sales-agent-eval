@@ -1,0 +1,33 @@
+Call 150 | Research only | name Medium | No meeting | Financial services | Preventive maintenance plan
+Caller: Kaitlyn Reilly    Objective: At a credit union where you are the infrastructure manager, you are considering Tarnwell, though right now you are only gathering information. You want to learn about Tarnwell and how its Preventive maintenance plan would keep your core banking systems running reliably, and you are not ready to commit to anything. You say your name, Kaitlyn Reilly, plainly, and if the assistant says it back wrongly you correct it and spell it out letter by letter.
+
+[0:14] CALLER: Hi, thanks for taking my call. I'm just gathering information right now, and I wanted to learn more about Tarnwell and how your Preventive maintenance plan might help keep our core banking systems running reliably.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:45] AGENT : Helps financial institutions scale reliable IT infrastructure while reducing energy consumption. Supporting continuity and sustainability goals. Wanna schedule a meeting with sales to see how this works?
+[0:55] CALLER: I'm not quite ready to schedule anything just yet. Could you maybe tell me a bit more about what types of proactive monitoring or support are included in the plan?
+[1:12] AGENT : Let me look that up for you. One minute.
+[1:26] AGENT : We support real time monitoring, proactive fault detection, and performance reporting to help prevent downtime. A sales specialist can explain plan coverage. What systems should we prior
+[1:37] CALLER: Thanks, that's helpful. For now, could you just send me the information on the maintenance plan to my email, and I can review it before deciding on a meeting?
+[1:37] AGENT : Tarnwell helps keep core systems reliable while lowering energy waste and operating costs. Wanna schedule a meeting with sales to see how this works?
+[1:57] AGENT : Absolutely. I can send that over. May I have your full name, please?
+[2:02] CALLER: Do you need my email address for that, or do you have it already?
+[2:18] AGENT : Yes. I'll need the email address to send the information. What's your full name and email address?
+[2:19] CALLER: My name is Kaitlyn Reilly, and the email is kaitlyn dot reilly at westfield dot com.
+[2:33] CALLER (cut off): Actually, it's Kaitlyn,
+[2:42] AGENT : Thanks, Caitlin. Let me spell that back. C a I t l I n r I l e y.
+[2:50] CALLER: No, that's not right. It's K a i, then t l y n. And the last name is R e i, then l l y.
+[2:51] AGENT : Got it, Kate. Let me spell that back. K a t e. What's your last name?
+[2:57] CALLER: No, it's not Kate. It's Kaitlyn, K a i, t l y n. Last name is Reilly, R e i, l l y.
+[3:23] AGENT : Let me spell that back. Caitlin, c a I t l I n. Reilly, r e I l l y. Is that correct?
+[3:24] CALLER: No, the first name starts with K, not C. K a i, t l y n.
+[3:48] CALLER (cut off): Almost,
+[3:51] CALLER: Yes, the last name is right. The first name is K a i, t l y n.
+[3:53] AGENT : Let me spell the complete name back. K I t l y n. R e I l l y. Is that correct?
+[3:56] CALLER: Yes, that's correct now.
+[4:21] CALLER: Westfield Trust.
+[4:21] AGENT : Let me spell that back. Caitlin, k a I t l y n. Reilly, r e I l l y. What company are you with?
+[4:29] CALLER: Just to confirm, it's Kaitlyn, not Caitlin.
+[4:31] AGENT : Thanks, Caitlin. What company are you with?
+[4:32] CALLER (cut off): Westfield Trust.
+[4:39] AGENT : Give me a second. Just saving those details.
+[4:53] AGENT : I have Westfield Trust noted. I can't change the save name here. Your contact is listed as Caitlin Riley.

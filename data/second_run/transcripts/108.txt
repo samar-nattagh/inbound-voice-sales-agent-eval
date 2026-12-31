@@ -1,0 +1,14 @@
+Call 108 | Research only | name Easy | No meeting | Manufacturing | Guided Installation
+Caller: Laura Cole    Objective: Production never stops at the food packaging plant where you work as an operations manager, so you want to know how a major infrastructure rollout could avoid disrupting it. You are considering Tarnwell, but this call is purely research: you want to learn about the company and its Guided Installation service, and you are not ready to commit to anything. You give your name, Laura Cole, once and plainly.
+
+[0:19] CALLER: Hi, thanks. Just looking for information on Guided Installation. How would a packaging plant that runs around the clock handle a changeover?
+[0:19] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:38] AGENT : Quick heads up. This call will be recorded.
+[0:52] AGENT : The idea is to bring the new equipment online with as little disruption as possible. Could you switch one line at a time?
+[0:57] CALLER (cut off): We share
+[1:02] CALLER: We share systems between lines. Can you guarantee we wouldn't have to stop them all?
+[1:14] CALLER: No, I'll leave it there for now. So I shouldn't assume zero downtime when I put this to the plant manager?
+[1:15] AGENT : With shared systems, I can see why you'd ask. I can't guarantee that. Could the sales team follow up on the changeover?
+[1:42] CALLER: Okay, that's useful. Thanks for your time.
+[1:42] AGENT : That's right. The goal is to limit the interruption. I can't promise there won't be one.
+[1:56] AGENT : You're welcome. Thanks for calling.

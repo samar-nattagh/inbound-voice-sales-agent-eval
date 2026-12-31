@@ -1,0 +1,29 @@
+Call 441 | Research only | name Medium | No meeting | Media streaming | Guided Installation
+Caller: Aoife Kavanagh    Objective: In your role as principal infrastructure architect at a streaming company planning several new edge locations, you are considering Tarnwell. You want to learn about Tarnwell and how Guided Installation could help you roll those sites out consistently, with energy-efficient builds at each one, though you are not ready to commit to anything. You state your name, Aoife Kavanagh, in a plain, natural way, but if the assistant repeats it back wrongly, you correct it and spell it out letter by letter.
+
+[0:14] CALLER: Great, thanks. So, could you tell me how Guided Installation works if we're aiming for consistent, energy-efficient builds at multiple sites?
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:30] AGENT : Quick heads up. This call will be recorded.
+[0:42] CALLER: Maybe, but could you tell me a little more about what the Guided Installation process looks like?
+[0:42] AGENT : Tarnwell standardizes efficient infrastructure across sites. Reducing energy waste while supporting reliable scale. Wanna schedule a meeting with sales to see how this works?
+[1:05] AGENT : It standardizes deployment across sites. With intelligent power management and life cycle reporting supporting reliable scale while reducing energy waste. Would a brief sales conversation be useful?
+[1:16] CALLER: I'm not ready to book a meeting yet. Could you share any case studies about how Guided Installation helped other companies roll out edge sites efficiently?
+[1:34] AGENT : Let me look that up for you. One minute.
+[1:53] AGENT : We have one documented example. Fernbrook Labs reduce data center energy use by 35% with Tarnwell servers. A sales specialist can share relevant edge site examples.
+[2:03] CALLER (cut off): Alright, could you send me any info you have by email?
+[2:09] AGENT : Hey. I'm sorry.
+[2:20] AGENT : Warm. Absolutely. I can send the information.
+[2:22] AGENT : Curious. What's your full name?
+[2:27] CALLER: Sure. It's Aoife Kavanagh.
+[2:54] CALLER: Just the last name—it's k a v a. n a g h.
+[2:54] AGENT : Let me spell that back. Aoife a o I f e, Kavanaugh, k a v a n a u g h. Is that correct?
+[3:17] CALLER: No, it's k a v a. n a g h.
+[3:18] AGENT : Let me spell the complete last name back. K a v a n a d o t n a g h. Is that correct?
+[3:20] CALLER: Yes, that's right.
+[3:39] CALLER: No, it's k a v a. n a g h.
+[3:39] AGENT : Got it. Your last name is k v a n a g g. What company are you with?
+[4:06] CALLER: No, it's k a v a. n a g h.
+[4:07] AGENT : Let me spell the complete last name back. K a v a d o t. N a j o s. Is that correct?
+[4:09] CALLER: Yes, that's correct now.
+[4:27] AGENT : Thanks for confirming. I have Aoife Kavanagh. What company are you with?
+[4:40] AGENT : I'd be glad to help with a meeting. What company are you with?

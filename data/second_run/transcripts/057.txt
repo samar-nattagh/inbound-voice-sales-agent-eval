@@ -1,0 +1,21 @@
+Call 57 | Schedule meeting | name Medium | Outside business hours | Media streaming | Priority Care program
+Caller: Mai Pham    Objective: Subscriber growth keeps pushing your streaming service to add capacity, and as head of infrastructure engineering you want to grow sustainably, so Tarnwell is one of the options you are weighing. Your goal for the call is to set up a meeting with a member of the sales team about the Priority Care program. Your name is Mai Pham; you give it plainly, but if the assistant repeats it back incorrectly, you correct it and spell it out letter by letter.
+
+[0:16] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:25] CALLER (cut off): Hi, I'd like
+[0:29] CALLER: Hi, I'd like to schedule a meeting with your sales team to discuss the Priority Care program.
+[0:38] AGENT : Quick heads up. This call will be recorded.
+[0:46] CALLER: Sure, it's Mai Pham.
+[0:46] AGENT : I'd be happy to set that up. What's your full name?
+[1:02] AGENT : So I have May Pham. M a y. p h a m. Is that correct?
+[1:05] CALLER (cut off): Oh,
+[1:10] CALLER: It's M a i. P h a m.
+[1:19] AGENT : Alright, Mai, M a i. And Pham, P h a m. Is that right?
+[1:25] CALLER: Yeah, that's correct.
+[1:34] AGENT : What's the name of your organization?
+[1:39] CALLER (cut off): Westfield
+[1:44] CALLER: Westfield Media.
+[1:55] AGENT : Okay, you're with Westfield Media. What email should we use for the meeting?
+[2:13] AGENT : I'm sorry. Are you still there?
+[2:15] CALLER: Yes, I'm here. Sorry, could you repeat that?
+[2:27] AGENT : What's the best email address for you?

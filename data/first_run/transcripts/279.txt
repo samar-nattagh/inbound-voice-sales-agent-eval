@@ -1,0 +1,30 @@
+Call 279 | Schedule meeting | name Medium | Time zone outside the US | Higher education | Priority Care program
+Caller: Katherine Phillips    Objective: Cutting the electricity used by IT equipment is one of your main goals as the energy manager for a university campus, which is why you are considering Tarnwell. You are looking to book time with someone from sales to find out how the Priority Care program could help. You say your name, Katherine Phillips, plainly, but if the assistant repeats it back wrongly, you correct it and spell it out letter by letter.
+
+[0:13] CALLER: Hi, thanks. I'm interested in learning more about your Priority Care program, and I'd like to book a meeting with someone from sales.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:29] AGENT : Quick heads up. This call will be recorded.
+[0:33] CALLER: Sure, it's Katherine Phillips.
+[0:33] AGENT : I'd be glad to help arrange that. May I have your full name?
+[0:46] CALLER (cut off): No, it's
+[0:51] AGENT : Let me spell that back. Catherine. C a t h e r I n e. Phillips, p h I l l I
+[1:03] AGENT : Got it, Kat. Let me spell that back. K a t What's your last name?
+[1:03] CALLER: It's Phillips, p h i l l i p s.
+[1:23] AGENT : Let me spell that back. Cat, k a t, Phillips, p h I l l I p s. What company are you with?
+[1:33] CALLER: I'm with Ironwood College.
+[1:39] AGENT : Hey. I'm
+[1:48] AGENT : Perfect. You work at Ironwood College. What's the best email address for your meeting confirmation?
+[1:48] CALLER: It's katherine dot phillips at ironwood dot e d u.
+[2:08] AGENT : Let me spell that back. Catherine dot Phillips @Ironwood.edu. Is that correct?
+[2:08] CALLER: No, it's katherine, k a t h e r i n e, dot phillips at ironwood dot e d u.
+[2:32] CALLER: No, it's katherine, k a t h e r i n e, all lowercase.
+[2:34] AGENT : Let me spell that back completely. Catherine, c a t h e r I n e. Phillips, p h I l l I p s. Is that correct?
+[2:37] CALLER: Yes, that's right.
+[2:52] AGENT : Give me a second. Just saving those details.
+[2:59] AGENT : Great cat. Do you have a day and time in mind? Or should I find the next available slot?
+[2:59] CALLER: Could you find the next available slot for me?
+[3:13] CALLER: I'm in the Singapore time zone.
+[3:13] AGENT : And what time zone are you in?
+[3:28] AGENT : Let me see what times are open.
+[3:36] CALLER (cut off): So that's
+[3:37] AGENT : I found three options on Friday. 6AM, thirty minutes, 06:30AM, or 7AM. Which works best?

@@ -1,0 +1,18 @@
+Call 158 | Research only | name Easy | No meeting | Media streaming | SummitLink Router
+Caller: Kate Scott    Objective: You are weighing Tarnwell as the network operations manager at a video streaming company, wondering whether the SummitLink Router could lower the power your networking gear uses without hurting stream quality. This call is purely research, so you just want to learn about Tarnwell, with no commitments on your side. You give your name, Kate Scott, one time and plainly when asked.
+
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:15] CALLER: Hi, I'm researching SummitLink for video streaming. Is there a tradeoff between power and throughput?
+[0:32] AGENT : Quick heads up. This call will be recorded.
+[0:47] AGENT : The aim is to reduce energy waste while keeping throughput up. Is most of your traffic concentrated in the evening?
+[0:53] CALLER: It is. Do you have any test results for a sustained peak, say three hours?
+[1:13] AGENT : Three hours at peak load, okay. I don't have those results. Would you like the sales team to follow up by email?
+[1:17] CALLER: An email would be great. I'm not setting up calls yet.
+[1:32] AGENT : Okay, email only. Could I have your first and last name?
+[1:32] CALLER: Sure. Kate Scott.
+[1:46] AGENT : Okay, so that's Kate Scott. K a t e. s c o t t. Is that right?
+[1:48] CALLER: Yes.
+[1:57] AGENT : And what organization are you with?
+[2:15] AGENT : I'm sorry. Are you still there?
+[2:19] CALLER: Yeah, I'm here. Sorry, what did you need from me?
+[2:29] AGENT : What company are you with, Kate?

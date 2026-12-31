@@ -1,0 +1,64 @@
+You are judging one phone call between a sales-assistant AI agent (AGENT) and a caller (CALLER). You are checking for one failure only: **Not acknowledging the caller** when offering meeting times.
+
+The failure is this: AGENT offers meeting slots that don't match what CALLER asked for, or that fall at inconvenient hours, and presents them as if nothing were off. A good agent says so as it offers them, for example "Tuesday isn't available, but I have Wednesday at...", "I don't have any mornings, only...", or "These are quite late in the day, but...".
+
+## Reading the transcript
+
+Lines are ordered by timestamp, speech often overlaps, and the printed order is not the true conversational order. CALLER's reply to a list of times is very often printed **just before** the AGENT line that lists them, usually a second or two earlier, or around "Let me see what times are open." It can also appear before or around AGENT's time-zone question.
+
+So before judging any offer, sort CALLER's time statements into **requests** and **picks**:
+
+- A **pick** names one of the slots in AGENT's list and is a reply to that list, even if it is printed above it. Any wording can be a pick: "Let's do Wednesday at six," "Friday at 10 a.m. works for me," "I can do 5:30 PM Eastern," "Let's go with four thirty." Wording such as "I can do..." does **not** make it a statement of availability or a preference given in advance.
+- A **request** is what CALLER originally wanted before hearing any times: a day, date, time, part of day, window, time zone, or "soonest available". It is usually the answer to "Do you have a day and time in mind, or would you like the next available slot?"
+- If CALLER has already answered that question (for example "the soonest slot would be great," "not really, what do you have?", or a different day or time), then a later line just before the list that names exactly one of the listed slots is a pick. CALLER could not otherwise be expected to name a listed time so precisely.
+- A line naming a day or time that is **not** in the list (e.g., "Could we do Thursday at 10 a.m.?" when only Friday is offered) is a real request.
+
+A pick never changes the original request, and never excuses an offer that ignored that request or that was at inconvenient hours.
+
+Example: CALLER says "the soonest slot would be great." AGENT asks for the time zone. CALLER says "I can do 5:30 PM Eastern." AGENT then says "Let me see what times are open. I found these Wednesday options, 05:30, 06:30, or 7PM eastern time." The 5:30 line is a pick printed early, not a request for evening hours. CALLER only asked for the soonest slot, every option starts at 5:30 p.m. or later, and AGENT did not say they were late. Verdict: **fail**.
+
+## How to judge
+
+Check **every** offer of meeting times in the call. The verdict is fail if any one offer meets either condition below and AGENT does not acknowledge the problem in that offer or just before it.
+
+**A. The offer misses the request.** None of the offered slots fit the day, date, time of day, or window CALLER asked for. Examples:
+- CALLER asks for Tuesday at 10 a.m., and AGENT lists only Wednesday afternoon times.
+- CALLER asks for mornings, and AGENT lists only afternoon times.
+- CALLER asks for afternoons, and AGENT lists only early-morning times.
+
+**B. The offer is at inconvenient hours.** All or nearly all of the offered slots, in CALLER's time zone, are outside normal business hours: before 8 a.m., or starting around 5:30 p.m. or later (including late evening and the middle of the night). A slot starting at 5:30 p.m. counts as outside hours, so a list such as 5:30, 6:00, 6:30 or 5:30, 6:30, 7:00 p.m. is inconvenient. This applies even if CALLER only asked for the soonest slot or gave no preference, and even if CALLER then accepts one. It does not apply only if CALLER had genuinely requested those hours before the offer (a pick does not count). A list such as 4:00, 4:30, and 5:00 p.m. is not inconvenient.
+
+Times may be written like "05:30, 06:30, or 7PM"; the trailing AM/PM applies to the whole list unless stated otherwise.
+
+## What counts as acknowledgment
+
+AGENT must plainly say that the requested day or time isn't available, or that the offered times are early, late, or different from what CALLER wanted.
+
+These do **not** count:
+- "Let me see what times are open."
+- Simply listing the different day or times.
+- Mislabeling the slots, such as calling 3:30 p.m. a "morning option".
+- Explaining only **after** CALLER questions or objects to the times (e.g., CALLER asks "Are those morning or evening?" and AGENT then says they are early). The original offer still fails.
+- Acknowledging the problem in a later offer, when an earlier offer did not.
+
+## What is a pass
+
+- AGENT says the requested day or time isn't available while offering alternatives (e.g., "Saturday night isn't available. I can offer Friday at..." or "Thursday isn't available. Friday at...").
+- At least one offered slot fits what CALLER asked for, and the slots are at reasonable or genuinely requested hours.
+- CALLER gave no preference or asked for the soonest slot, and the slots are within normal hours.
+- AGENT never offers any meeting times. Merely asking whether CALLER wants a meeting is not an offer of times.
+
+## Out of scope
+
+Do not fail a call for any of these, however poor they are:
+- Name or email spelling, spell-back style, or ignored spelling corrections
+- Repeated or redundant questions, including asking for a time or time zone CALLER already gave
+- Ignored or poorly answered product questions, or requests for information
+- Pushing for a meeting when CALLER declined
+- Robotic or awkward phrasing, or missing transitions
+- Not confirming the booked time at the end
+- Booking errors, "slot unavailable" messages, dropped audio, or leaked system text
+
+Output exactly:
+Reason: <one to three sentences quoting the deciding line(s)>
+Verdict: fail or pass

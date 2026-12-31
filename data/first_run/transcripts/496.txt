@@ -1,0 +1,29 @@
+Call 496 | Talk to sales immediately | name Easy | Next available slot | Healthcare | Preventive maintenance plan
+Caller: Ruth Cole    Objective: As the IT operations lead at a regional medical center, you want to talk to a sales rep right now. You are considering Tarnwell for its Preventive maintenance plan, so that critical systems keep running without surprise failures. Your name is Ruth Cole; you say it once, plainly.
+
+[0:14] CALLER: Hi. I'd like to talk to a sales rep about your preventive maintenance plan, as soon as possible.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:28] AGENT : Quick heads up. This call will be recorded.
+[0:32] AGENT : I can help arrange that. May I have your full name?
+[0:32] CALLER: Sure. My name is Ruth Cole.
+[0:51] CALLER: Yes, that's correct.
+[0:52] AGENT : Great, Ruth. Let me spell that back. R u t h c o l e. Is that correct?
+[1:04] CALLER: I'm with Pinecrest Medical.
+[1:04] AGENT : Thanks, Ruth. I'd be glad to arrange that. What company are you with?
+[1:16] CALLER: My email is r u t h, period, c o l e, at, p i n e c r e s t, period, c o m.
+[1:16] AGENT : Got it. You're with Pinecrest Medical. What email should I use to book the meeting?
+[1:48] AGENT : Let me spell that back. Ruthperiodcole@pinecres t p e r I o d c o m. Is that correct?
+[1:49] CALLER: It's r u t h, period, c o l e, at, p i n e c r e s t, period, c o m.
+[2:10] AGENT : Give me a second. Just saving those details.
+[2:15] CALLER: I don't have a specific day or time. The soonest available slot would be great.
+[2:15] AGENT : Great, Ruth. Do you have a day and time in mind, or should I find the next available slot?
+[2:29] CALLER: I'm in Pacific time.
+[2:29] AGENT : And what time zone are you in?
+[2:51] CALLER: Um, I can do Wednesday at three PM Pacific time.
+[2:52] AGENT : Let me see what times are open. The soonest options are Wednesday at thirty, three, or 03:30PM Pacific Each slot is thirty minutes. Which works best?
+[3:06] AGENT : Let me get that on the calendar for you.
+[3:14] CALLER: Could you send me some information about your preventive maintenance plan?
+[3:14] AGENT : That slot just became unavailable. The seller will follow-up to arrange another time. Is there anything else I can help with?
+[3:41] AGENT : Preventive maintenance plan helps prevent failures and downtime through early issue detection. Keeping data center operations reliable and energy efficient. Wanna schedule a meeting with sales to see how this works?
+[3:41] CALLER: I've already asked for a meeting, but if you could send some written information to my email, that would be helpful.
+[4:05] AGENT : Absolutely, Ruth. I'll have the team send written information about the preventive maintenance plan to your verified email.

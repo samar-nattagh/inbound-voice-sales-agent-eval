@@ -1,0 +1,29 @@
+Call 265 | Schedule meeting | name Medium | Specific day and time | Manufacturing | Guided Installation
+Caller: Folake Okafor    Objective: As digital transformation lead at an electronics manufacturer, you are considering Tarnwell to modernize the infrastructure behind your production lines while keeping energy costs in check. Your goal is to book a meeting with someone from sales who can explain how Guided Installation works and what payback to expect. You tell the assistant your name, Folake Okafor, plainly, and if it gets it wrong when repeating it back, you correct it and spell it out letter by letter.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:14] CALLER: Hi, thanks. I'm looking to book a meeting with someone from sales to talk about Guided Installation and payback expectations.
+[0:28] AGENT : Quick heads up. This call will be recorded.
+[0:32] CALLER: Sure, it's Folake Okafor.
+[0:32] AGENT : I can help with that. May I have your full name?
+[0:50] CALLER: No, that's not quite right. It's F o l a k e, O k a f o r.
+[0:50] AGENT : Great. I can help arrange that. Let me spell that back. F o e l a k e a k a f o r e. Is that correct?
+[1:11] AGENT : Let me spell that back. F o l a k e o k a f o r. Is that correct?
+[1:12] CALLER: Yes, that's right.
+[1:23] CALLER: I'm with Clearwater Manufacturing.
+[1:24] AGENT : Thanks. I have your name confirmed. What company are you with?
+[1:37] CALLER: It's folakeo at clearwater dot com.
+[1:37] AGENT : Got it. You're with Clearwater Manufacturing. What's the best email address for your meeting invitation?
+[2:01] AGENT : Let me spell that back. Folakeo@clearwater.com. Is that correct?
+[2:01] CALLER: Yes, that's correct.
+[2:15] AGENT : Give me a second. Just saving those details.
+[2:21] CALLER: Yes, I do. Could we do Thursday at 10 a.m.?
+[2:21] AGENT : Perfect. Thanks. Do you have a day and time in mind, or should I find the next available slot?
+[2:34] CALLER: Pacific time.
+[2:35] AGENT : And what time zone are you in?
+[2:55] CALLER: Let's do Friday at 10 a.m. Pacific time.
+[2:57] AGENT : Let me see what times are open. Thursday isn't available. Friday at nine, 09:30, or 10AM Pacific Time. Each slot is thirty minutes. Which works best?
+[2:59] CALLER: Friday at 10 a.m. works for me.
+[3:19] CALLER: No, that's everything for now. Thanks for your help.
+[3:19] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[3:36] AGENT : You're very welcome. Glad I could help. Have a great day.

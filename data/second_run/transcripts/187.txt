@@ -1,0 +1,33 @@
+Call 187 | Schedule meeting | name Hard | Specific day and time | Healthcare | Guided Installation
+Caller: Fatima Al-Rashid    Objective: Any new infrastructure at your hospital has to show a clear return on investment, so as chief information officer you are considering Tarnwell. You are hoping to line up a meeting with someone from sales about Guided Installation. When the assistant asks for your name, you say Fatima Al-Rashid once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:24] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:25] CALLER: Hi, I'd like to set up a call about Guided Installation for our hospital.
+[0:43] AGENT : Quick heads up. This call will be recorded.
+[0:52] AGENT : I'd be happy to set that up. What's your full name?
+[0:59] CALLER (cut off): Let me
+[1:01] CALLER: Sure, it's Fatima Al-Rashid.
+[1:18] AGENT : I heard Fatima Al Rashad. F a t i m a. a l. r a s h a d. Did I get that right?
+[1:18] CALLER: Just the last name. A l hyphen r a s h i d.
+[1:45] AGENT : Thanks for correcting me. Fatima Al-Rashid. F a t i m a. a l hyphen r a s h i d. Is that right?
+[1:53] CALLER: Yep, you have it.
+[2:01] AGENT : What's the name of your organization?
+[2:03] CALLER: It's Eastgate Medical.
+[2:14] CALLER: It's fatima dot alrashid at eastgate dot com.
+[2:14] AGENT : And you're with Eastgate Medical. What’s your email address?
+[2:38] AGENT : Okay, that's F a t i m a dot a l r a s h i d at e a s t g a t dot com. Is that right?
+[2:44] CALLER (cut off): It's E
+[2:49] CALLER: It's E a s t g a t e, after the at.
+[3:07] CALLER: That's it, yes.
+[3:07] AGENT : So that's F a t i m a dot a l r a s h i d at e a s t g a t e dot com. Is that right?
+[3:24] CALLER: How about Thursday at 10 AM?
+[3:24] AGENT : Thanks for confirming. Give me a second. What day and time would work best?
+[3:34] CALLER: Pacific time.
+[3:34] AGENT : And what time zone is that?
+[3:45] AGENT : Thursday at 10 AM is open for thirty minutes. Should I book that?
+[3:56] CALLER: Right, thanks.
+[4:11] AGENT : Let me get that on the calendar for you. Someone just took that opening. Let me see what else is free.
+[4:20] AGENT : Thursday's full now. How about Tuesday at 11:30 AM or 2:30 PM? Both are thirty minutes.
+[4:26] CALLER (cut off): Okay, 11:30 AM on
+[4:28] CALLER: Okay, 11:30 AM on Tuesday then.
+[4:39] AGENT : You're all set for Tuesday at 11:30AM Pacific time. You'll get an invite by email.

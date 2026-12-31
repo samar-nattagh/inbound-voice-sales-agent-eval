@@ -1,0 +1,30 @@
+Call 214 | Schedule meeting | name Hard | Next available slot | Media streaming | Servers
+Caller: Magdalena Wojcik    Objective: Every new release grows both the audience and the power bill at the video streaming service where you are head of platform engineering. You are considering Tarnwell for energy-efficient Servers that can scale your capacity sustainably, and you want to book a meeting with someone from sales. When the assistant asks for your name, you say Magdalena Wojcik once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:20] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:20] CALLER: Great, thanks. I'd like to set up a meeting with someone in sales.
+[0:43] AGENT : Quick heads up. This call will be recorded.
+[0:57] AGENT : I'd be happy to set that up. May I have your full name?
+[0:59] CALLER: Sure, it's Magdalena Wojcik.
+[1:20] AGENT : I heard Magdalena Voycheck. M a g d a l e n a. v o y c h e c k. Did I get that right?
+[1:28] CALLER (cut off): Just the last name. W
+[1:30] CALLER: Just the last name. W o j c i k.
+[1:37] AGENT : Okay, Magdalena. M a g d a l e n a.
+[1:45] CALLER: Yep, you have it.
+[1:45] AGENT : Wojcik. W o j c i k. Is that right?
+[1:55] CALLER: I'm with Kingsley Streaming.
+[1:55] AGENT : What's the name of your organization?
+[2:08] AGENT : You're with Kingsley Streaming. What's the best email address for you?
+[2:08] CALLER: That's M w o j c i k at kingsley dot com.
+[2:32] CALLER: No, before the at it's M w o j c i k.
+[2:32] AGENT : M w o j c i y at k i n g s l e y dot com. Is that right?
+[3:02] CALLER: Right, thanks.
+[3:02] AGENT : Let me read that back. M w o j c i k at k i n g s l e y dot com. Is that right?
+[3:21] CALLER: I can move things around. What's the earliest opening?
+[3:21] AGENT : Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[3:35] AGENT : And what time zone are you in?
+[3:41] CALLER: Eastern time.
+[3:58] CALLER: Could you put me down for 10:30 AM, please.
+[3:58] AGENT : The earliest openings are Friday at 10, 10:30AM or 11 AM. These are half hour meetings. Which one works for you?
+[4:20] AGENT : Let me get that on the calendar for you. Sorry, that time just got taken. Let me see what else is open.
+[4:32] AGENT : Friday's still open at 11 or 11:30 AM. Each slot is thirty minutes. Which works for you?

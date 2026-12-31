@@ -1,0 +1,36 @@
+Call 49 | Talk to sales immediately | name Medium | Outside business hours | Manufacturing | Preventive maintenance plan
+Caller: Mei Chen    Objective: You are Mei Chen, the plant IT manager at a manufacturer, and you are considering Tarnwell because unplanned downtime on the production line is something you cannot afford. You want a sales rep on the line right away to discuss the Preventive maintenance plan. You say your name plainly, and if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:22] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:22] CALLER: Hi. I need to speak with a sales rep about your Preventive maintenance plan as soon as possible.
+[0:39] CALLER: Sure. My name is Mei Chen.
+[0:39] AGENT : Absolutely. I can help arrange that. Could I get your full name first?
+[0:56] CALLER: No, it's M e i. Not M a y.
+[0:56] AGENT : Thanks, May. I'll help arrange that. Let me spell that back. M a y c e h e n. Is that correct?
+[1:09] CALLER (cut off): It's M
+[1:14] AGENT : Thanks for correcting me. Let me spell the complete name back. M e I c h e n. Is that right?
+[1:14] CALLER: Yes, that's correct.
+[1:20] AGENT : Got it. Let me spell the complete name back.
+[1:30] CALLER: I'm with Ironwood Manufacturing.
+[1:31] AGENT : Great. Mei Chen is confirmed. What company are you with? Great. Meichen is confirmed. What company are you with?
+[1:46] CALLER: Use mchen at ironwood dot com.
+[1:46] AGENT : Perfect. You work at Ironwood Manufacturing. What email should I use to arrange the meeting?
+[2:07] AGENT : Let me spell that back. Mccann@ironwood.com. Is that correct?
+[2:08] CALLER: No, it's m c h e n. At ironwood dot com.
+[2:35] CALLER (cut off): No,
+[2:38] AGENT : Let me spell the complete email back. Mchen@iron w o o d dot c o m. Is that correct?
+[2:38] CALLER: Yes, that's correct.
+[2:52] AGENT : Give me a second. Just saving those details.
+[2:57] CALLER: I'd like something late, maybe Sunday at 8 PM Central time.
+[2:57] AGENT : Great, May. Do you have a day and time in mind, or should I find the next available slot?
+[3:21] CALLER: Okay, which Thursday is that?
+[3:22] AGENT : Let me see what times are open. Sunday isn't available. I have Thursday at one, 01:30, or 2PM central. Each slot is thirty minutes. Which works best?
+[3:23] CALLER: Could you tell me the date for that Thursday?
+[3:43] CALLER: I'll take 2 PM Central, please.
+[3:45] AGENT : That's Thursday, December 17. The available times are one 01:30, or 2PM central. Which works best?
+[3:46] CALLER: Two PM Central is my choice.
+[4:02] CALLER (cut off): Great,
+[4:08] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[4:08] CALLER: No, that's all I needed. Have a good day.
+[4:19] AGENT : Glad to hear it. The team will speak with you at the scheduled
+[4:25] AGENT : Great. You're all set, Mae. Have a wonderful day.

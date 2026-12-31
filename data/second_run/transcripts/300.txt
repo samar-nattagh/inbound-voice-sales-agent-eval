@@ -1,0 +1,28 @@
+Call 300 | Schedule meeting | name Hard | Next available slot | Financial services | Priority Care program
+Caller: Shirin Moghaddam    Objective: As vice president of technology operations at a financial services company, you need core systems that keep performing as transaction volumes grow, and Tarnwell is one of the vendors you are considering. You plan to set up time with a sales representative to discuss the Priority Care program. When the assistant asks for your name, you say Shirin Moghaddam once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:18] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:18] CALLER: Hi, thanks. I'd like to schedule a meeting with a sales rep to discuss the Priority Care program.
+[0:38] AGENT : Quick heads up. This call will be recorded.
+[0:49] AGENT : I'd be happy to set that up. May I have your full name?
+[0:55] CALLER: Shirin Moghaddam.
+[1:15] AGENT : So I have Shireen Moghaddam. S h i r e e n. m o g h a d d a m. Is that correct?
+[1:15] CALLER: First name, S h i r i n.
+[1:38] CALLER: Yep, you have it.
+[1:38] AGENT : Okay, Shirin Moghaddam. S h i r i n. m o g h a d d a m.
+[1:49] CALLER: I'm with Foxhall Capital.
+[1:49] AGENT : Thanks. What company are you with?
+[2:02] AGENT : What's the best email address for you?
+[2:04] CALLER: Use shirin dot moghaddam at foxhall dot com.
+[2:17] AGENT : S h
+[2:36] CALLER: That's it, yes.
+[2:36] AGENT : i r i n dot m o g h a d d a m at f o x h a l l dot com. Is that right?
+[2:52] AGENT : Thanks. Give me a second. Do you have a
+[3:04] AGENT : day and time in mind, or should I look for the first opening?
+[3:04] CALLER: Could you look for the next one open? I'm in Eastern time.
+[3:30] CALLER: I can make 2:30 PM.
+[3:30] AGENT : Let me see what times are open. The earliest openings are Thursday at 2, 2:30 or 4 PM. Which of those works for a thirty minute call?
+[3:58] AGENT : Let me get that on the calendar for you. Great, you're booked. Look for an email with the invite.
+[4:06] AGENT : What else can I help you with?
+[4:10] CALLER: No, that'll do it. Thanks.
+[4:19] AGENT : Of course. Have a great afternoon.

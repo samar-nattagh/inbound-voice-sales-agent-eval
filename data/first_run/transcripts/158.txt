@@ -1,0 +1,30 @@
+Call 158 | Research only | name Easy | No meeting | Media streaming | SummitLink Router
+Caller: Kate Scott    Objective: You are weighing Tarnwell as the network operations manager at a video streaming company, wondering whether the SummitLink Router could lower the power your networking gear uses without hurting stream quality. This call is purely research, so you just want to learn about Tarnwell, with no commitments on your side. You give your name, Kate Scott, one time and plainly when asked.
+
+[0:22] CALLER: Hi, thanks. I'm looking into ways to cut down the power our networking gear uses, but we can't risk stream quality dropping. Can you tell me about the SummitLink router and how it manages that balance?
+[0:23] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:43] AGENT : Quick heads up. This call will be recorded.
+[0:57] CALLER: I'm not ready to schedule anything yet, just doing some research right now. Is there anything you can share, maybe a case study or some numbers on energy savings?
+[0:57] AGENT : Tarnwell's energy efficient networking solutions reduce power waste while maintaining reliable high speed connectivity. SummitLink isn't in my product details. Wanna schedule a meeting with sales to see how this works?
+[1:20] AGENT : Tarnwell customers have achieved energy reductions of up to 35% in data center use while maintaining enterprise grade reliability.
+[1:24] AGENT : What infrastructure are you evaluating?
+[1:25] CALLER: We're mostly looking at networking gear right now, since our streaming platform is pretty demanding on that side.
+[1:48] AGENT : That aligns well. Tarnwell helps demanding networks reduce energy use while preserving enterprise grade reliability and performance. What scale are you evaluating?
+[1:48] CALLER: We're a mid-sized streaming company, so we're talking about racks of networking gear across two data centers.
+[2:09] CALLER (cut off): Okay,
+[2:13] CALLER (cut off): Not just yet. I was hoping for a little more technical detail first. Can
+[2:13] AGENT : That's a meaningful footprint. Tarnwell help evaluate energy savings across both data centers while protecting streaming performance. Would a brief technical review be useful?
+[2:19] AGENT : Great. I can
+[2:38] AGENT : Tarnwell's energy efficient networking solutions can reduce energy waste while supporting high demand streaming performance. A technical review can validate results for your two data centers.
+[2:49] CALLER (cut off): Alright, I get it. Can you send me any documentation or case studies
+[2:56] CALLER: Yeah, I'm here. I'd just like to get some info sent over about SummitLink if that's possible.
+[2:56] AGENT : Hey. I'm sorry. Are you still there?
+[3:18] CALLER: Sure, you can pass my info along. What do you need from me?
+[3:18] AGENT : I don't have SummitLink documentation or case studies available. I can connect you with someone who can share the right materials.
+[3:25] AGENT : No problem. Can I grab your
+[3:35] CALLER: Alright, do you need my name or email, or do you have everything you need?
+[3:37] AGENT : Great? I'll pass your details along. Could I get your full name?
+[3:40] CALLER: Yeah, it's Kate Scott.
+[4:03] CALLER: Yes, that's correct.
+[4:04] AGENT : Let me spell that back. Kate, k a t e. Scott, s c o t t. What company are you with?
+[4:18] AGENT : Thanks, Kate. What company are you with?

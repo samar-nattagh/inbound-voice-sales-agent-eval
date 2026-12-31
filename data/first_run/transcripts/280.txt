@@ -1,0 +1,29 @@
+Call 280 | Talk to sales immediately | name Medium | Outside business hours | Higher education | SummitLink Router
+Caller: Priya Venkataraman    Objective: Your university is choosing equipment for a campus network refresh, and as its associate CIO you want to reach a sales rep right away. You are considering Tarnwell and its SummitLink Router because you want to bring down the energy cost of keeping residence halls and labs connected. You say your name, Priya Venkataraman, plainly, but if the assistant repeats it back incorrectly, you correct it and spell it out letter by letter.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:14] CALLER: Great, thanks. We're looking at options for a campus network refresh at Ridgeline University, and I want to discuss energy efficiency and costs.
+[0:31] AGENT : Quick heads up. This call will be recorded.
+[0:40] AGENT : We help campuses cut infrastructure, energy use, and operating costs while scaling reliably. Wanna schedule a meeting with sales to see how this works?
+[0:41] CALLER: Yes, I'd like to schedule a meeting.
+[0:52] CALLER: It's Priya Venkataraman.
+[0:52] AGENT : Great. I can help arrange that. What's your full name?
+[1:12] CALLER: Yes, that's correct.
+[1:13] AGENT : Let me spell that back. Priya. P r I y a, Venkataraman, v e n k a t a r a m a n. Did I get that right?
+[1:26] CALLER: Ridgeline University.
+[1:26] AGENT : Great. Thanks for confirming. What company or organization should I put on the meeting request?
+[1:39] CALLER: It's priya dot venkataraman at ridgeline dot e d u.
+[1:39] AGENT : Got it. You're with Ridgeline University. What's the best email address for the meeting request?
+[2:00] CALLER (cut off): Would you
+[2:07] AGENT : Let me spell that back. Priya.venkataraman@ridgelin
+[2:10] CALLER (cut off): I'll
+[2:36] CALLER: Yes, that's right.
+[2:36] AGENT : Let me spell that back. P r I y a dot v e n k a t a r a m a Let me spell that back. Priya.venkataraman@ridgeline. E d u. Is that correct?
+[2:55] CALLER: Could we do Sunday evening, maybe around 7 PM Eastern?
+[2:55] AGENT : Give me a second. Just saving those details. Hey, Priya. Do you have a day and time in mind, or would you like me to find the next available slot?
+[3:20] CALLER: I'll take the 6:30 PM slot on Wednesday.
+[3:21] AGENT : Let me see what times are open. Sunday evening isn't available. I can offer Wednesday at 06:30, seven, or 07:30PM eastern. Each slot is thirty minutes. Which works best?
+[3:35] AGENT : Let me get that on the calendar for you.
+[3:43] CALLER: That's all for now, thanks. I'll look out for the invite.
+[3:43] AGENT : Perfect, Priya. You're all set for Wednesday at six thirty PM. Is there anything else I can help with?
+[4:01] AGENT : You're welcome, Pria. The invite is heading to your email now. Have a great day.

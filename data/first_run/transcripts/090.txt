@@ -1,0 +1,31 @@
+Call 90 | Talk to sales immediately | name Medium | Time zone outside the US | Media streaming | Preventive maintenance plan
+Caller: Anya Nowak    Objective: Aging hardware keeps failing in your data center, so as the data center operations manager at a streaming company you are exploring Tarnwell to get ahead of the problem. You want a sales rep on the line right away to ask about the Preventive maintenance plan. When the assistant asks, you give your name, Anya Nowak, plainly, but if its read-back is wrong, you correct it and spell it out letter by letter.
+
+[0:21] CALLER: Hi, I'd like to talk to a sales rep about your Preventive maintenance plan, if that's possible.
+[0:22] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:35] AGENT : Quick heads up. This call will be recorded.
+[0:40] AGENT : Absolutely. I can help arrange that. May I have your full name?
+[0:47] CALLER: Sure, it's Anya Nowak.
+[1:01] CALLER: Yes, that's correct.
+[1:02] AGENT : Let me spell that back. A n y a n o w a k. Is that correct?
+[1:13] CALLER: I'm with Harborview Streaming.
+[1:13] AGENT : Great. I can help arrange that. What company are you with?
+[1:25] CALLER: It's a n o w a k at h a r b o r v i e w dot com.
+[1:25] AGENT : Got it. You're with Harborview Streaming. What's the best email for your meeting request?
+[1:49] AGENT : Let me spell that back. Anowak.@8arborview dot c o m. Is that correct?
+[1:56] CALLER: Are you still there?
+[2:17] CALLER: The company is h a r, b o r, v i e w dot com.
+[2:19] AGENT : Yes. I'm here. Let me spell that back. Anowak@8arborview.com. Is that correct?
+[2:23] CALLER: Yes, that's right.
+[2:35] AGENT : Give me a second. Just saving those details.
+[2:40] CALLER (cut off): Um,
+[2:44] CALLER: Yes, please find the next available slot for me.
+[2:44] AGENT : Thanks, Anya. Do you have a day and time in mind? Or would you like me to find the next available slot?
+[2:56] AGENT : And what time zone are you in?
+[2:59] AGENT : And what time zone are you in?
+[2:59] CALLER: Central European time, Berlin.
+[3:24] AGENT : Let me see what times are open. I found three options on Wednesday, ten, 10:30, or 11PM Berlin time. Each slot is thirty minutes. Which works best?
+[3:31] CALLER: Could you clarify if those are morning or evening times?
+[3:53] CALLER: If nothing earlier is available, I can do 10PM.
+[3:53] AGENT : Their evening times, ten, 10:30, or 11PM in Berlin. Each slot is thirty minutes. Which works best?
+[4:02] AGENT : Right. Those are later than expected.

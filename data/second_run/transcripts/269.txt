@@ -1,0 +1,27 @@
+Call 269 | Schedule meeting | name Medium | Next available slot | Media streaming | SummitLink Router
+Caller: Jiwoo Kang    Objective: Peak traffic from a heavy live-sports season is coming for the streaming service where you are a senior network architect, and you are considering the SummitLink Router from Tarnwell to carry it on less power. You would like to schedule a meeting with a sales representative to talk through how it would perform under load. You tell the assistant your name, Jiwoo Kang, in plain speech, and if the assistant repeats it back wrong, you correct it by spelling it out letter by letter.
+
+[0:20] CALLER: Great, thanks. I'd like to schedule a meeting with a sales rep to discuss the SummitLink router and how it would handle heavy streaming traffic.
+[0:20] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:40] AGENT : Quick heads up. This call will be recorded.
+[0:50] CALLER: Sure. Jiwoo Kang.
+[0:50] AGENT : I'd be happy to set that up. Could I have your first and last name?
+[0:57] AGENT : Alright, that's
+[1:07] CALLER: Yes, that's right.
+[1:07] AGENT : Jiwoo Kang. J i w o o. k a n g. Did I get that right?
+[1:17] CALLER: I'm with Cedarbrook Streaming.
+[1:17] AGENT : What's the name of your organization?
+[1:27] AGENT : And you're with Cedarbrook Streaming. What's the best email address for you?
+[1:34] CALLER (cut off): It's J i
+[1:36] CALLER: It's J i w o o dot k a n g at cedarbrook dot com.
+[1:52] AGENT : Okay. J i w o o dot k a n g at c e d a r b r o o k dot com. Is that right?
+[1:58] CALLER: Yes, that's right.
+[2:13] CALLER: Could you look for the next one open? I'm in Eastern time.
+[2:13] AGENT : Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:42] AGENT : Eastern time, okay. Let me see what times are open. Thursday, 2 PM, 2:30 PM or 4 PM. Each is thirty minutes. Which works best?
+[2:44] CALLER: I can make 2:30 PM.
+[3:08] AGENT : Let me get that on the calendar for you. You're booked for Thursday at 2:30 PM Eastern time. You'll get an invite by email.
+[3:18] AGENT : Anything else I can do for you?
+[3:24] CALLER (cut off): I think that
+[3:26] CALLER: I think that covers it. Thank you.
+[3:33] AGENT : You're welcome. Have a good day.

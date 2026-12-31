@@ -1,0 +1,25 @@
+Call 88 | Research only | name Medium | No meeting | Healthcare | SummitLink Router
+Caller: Priya Iyer    Objective: Your job is network administration at a multi-clinic healthcare organization, and Tarnwell is one of the suppliers you are considering. For now you are only researching: you want to learn about Tarnwell and how the SummitLink Router could lower network energy use across your clinics without hurting reliability, and you are not looking to commit to anything yet. Your name is Priya Iyer, which you say in plain speech; if the assistant reads it back wrongly, you correct it and spell it out letter by letter.
+
+[0:12] CALLER: Hi, thanks. I wanted to learn more about energy efficiency with the SummitLink router for our clinics.
+[0:12] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:30] AGENT : Quick heads up. This call will be recorded.
+[0:41] CALLER: Not yet. Do you have examples of other clinics that have reduced energy use with it?
+[0:41] AGENT : SummitLink is designed to use less power while keeping connections reliable. Wanna schedule a meeting with sales to see how this works?
+[1:04] CALLER: Yes, could they send me anything they have on that?
+[1:05] AGENT : I don’t have an example for a clinic here. Would you like the sales team to follow up by email?
+[1:20] AGENT : Of course. Could I have your first and last name?
+[1:20] CALLER: Yeah. Priya Iyer. I'm with Brightwave Medical.
+[1:37] CALLER: Yep, you have it.
+[1:37] AGENT : Okay, so that's Priya Iyer. P r i y a. i y e r. Is that right?
+[1:48] CALLER: That's it, yes.
+[1:50] AGENT : And I heard Brightwave Medical. Is that right?
+[2:00] CALLER: Sure. P r i y a dot i y e r at brightwave dot com.
+[2:01] AGENT : What email should I use?
+[2:13] AGENT : P r
+[2:30] CALLER: Yep, you have it.
+[2:31] AGENT : i y a dot i y e r at b r i g h t w a v e dot com. Is that right?
+[2:43] AGENT : Give me a second.
+[2:54] AGENT : I'll ask the sales team to follow up by email about healthcare examples. Anything else?
+[2:54] CALLER: That's all I needed, thank you.
+[3:06] AGENT : Anytime. Thanks for calling Tarnwell.

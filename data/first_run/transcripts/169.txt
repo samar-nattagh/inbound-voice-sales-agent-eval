@@ -1,0 +1,30 @@
+Call 169 | Research only | name Medium | No meeting | Manufacturing | Servers
+Caller: Anya Volkov    Objective: You are the plant IT lead at a manufacturer and are exploring Tarnwell because the factory-floor analytics you run are outgrowing your servers, and you want to grow capacity responsibly without a matching jump in energy use. At this point you are only gathering information about Tarnwell and its servers, and you have no intention of committing to anything yet. You introduce yourself as Anya Volkov, plainly, and should the assistant garble it on the read-back, you correct it and spell it out letter by letter.
+
+[0:29] CALLER: Hi. I'm just starting to look into your servers for our factory analytics, and I wanted to get a sense of what Tarnwell offers.
+[0:29] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:45] AGENT : Quick heads up. This call will be recorded.
+[0:59] CALLER: Um, not just yet. I'm mostly gathering information right now.
+[0:59] AGENT : Tarnwell provides energy efficient servers and data center infrastructure for data intensive operations, helping factories scale while reducing energy consumption. Wanna schedule a meeting with sales? To see how this works?
+[1:20] CALLER: Could you walk me through the main ways your servers save on power?
+[1:21] AGENT : Absolutely. Tarnwell helps factories run data intensive analytics. With high performance and lower energy consumption. While supporting sustainable growth. What would you like to understand first?
+[1:44] CALLER: Not yet. Could you maybe give me an example of what that power management looks like, or how it works day to day?
+[1:45] AGENT : Tarnwell saves power through intelligent power management and energy efficient infrastructure with customers seeing substantial reductions in data center energy use. Wanna schedule a meeting with sales to see how this works?
+[2:01] AGENT : Let me look that up for you. One minute.
+[2:13] CALLER: Um, maybe later. I just want to get a clearer picture for now.
+[2:14] AGENT : Day to day, Tarnwell can monitor usage. And adjust server power proactively, helping reduce waste. A specialist can show the workflow. Would a brief demo help?
+[2:38] CALLER: I'm wondering if you have real examples or data, maybe from other factories, showing the actual energy savings?
+[2:38] AGENT : Of course. Tarnwell combines intelligent power management with reliable infrastructure, helping data intensive factories cut energy waste without sacrificing performance. What would you like clarified?
+[3:05] AGENT : Yes. Fernbrook Labs reduce data center energy use by 35% with Tarnwell servers. Want to explore whether similar savings fit your factory?
+[3:16] CALLER (cut off): Not just yet. I'd really like to read through a case study if
+[3:22] AGENT : Hey. I'm sorry. Are you still there?
+[3:22] CALLER: Yes, I'm here. If you can send a case study to my email, that would be great.
+[3:45] CALLER: Sure. My name is Anya Volkov.
+[3:46] AGENT : Absolutely. I can arrange that. May I have your full name?
+[4:08] CALLER: Yes, that's correct.
+[4:08] AGENT : Let me spell that back. Anya. A n y a, Volkov, v o l k o v. What company are you with?
+[4:24] CALLER: I'm with Bluepeak Industries.
+[4:24] AGENT : Great. To send the case study, what company are you with?
+[4:42] CALLER: It's a v o l. k o v at b l u e. p e a k dot c o m.
+[4:42] AGENT : Perfect. You work at Blue Peak Industries. What email should I use to send the case study?
+[5:14] AGENT : Let me spell that back. Volkovtbluepeaka@kom. Is that correct?

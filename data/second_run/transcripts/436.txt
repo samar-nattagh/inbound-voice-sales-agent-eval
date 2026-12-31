@@ -1,0 +1,26 @@
+Call 436 | Research only | name Easy | No meeting | Healthcare | Preventive maintenance plan
+Caller: Alex Moore    Objective: As the practice administrator for a physician group, you need patient records to stay available around the clock, so you are considering Tarnwell. Today you only want to learn how its Preventive maintenance plan works, with no commitment to anything. You say your name, Alex Moore, once, plainly.
+
+[0:19] AGENT : Hi there. I'm an
+[0:32] CALLER: Hi. We're a physician group. I'm just checking how preventive maintenance would help us keep records available.
+[0:32] AGENT : AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:52] AGENT : Quick heads up. This call will be recorded.
+[0:58] AGENT : It's intended to
+[1:08] CALLER: No, we don't have IT on site then. Is overnight monitoring part of the price?
+[1:08] AGENT : find issues before they disrupt access. Do you have anyone handling alerts after hours?
+[1:31] AGENT : I don't have that information handy. Would it help if the sales team followed up on that?
+[1:31] CALLER: Yes please. I'm putting together a comparison, so something in writing would help.
+[1:49] CALLER: Sure, it's Alex Moore.
+[1:50] AGENT : Okay, email only. Could I have your first and last name?
+[2:07] CALLER: Yes, that's right.
+[2:07] AGENT : I heard Alex Moore. A l e x. m o o r e. Is that right?
+[2:17] CALLER: I'm with Maplewood Medical.
+[2:17] AGENT : What's the name of your organization?
+[2:29] AGENT : You're with Maplewood Medical. What’s your email address?
+[2:35] CALLER: That's A l e x m at maplewood dot com.
+[2:57] CALLER: Right, thanks.
+[2:57] AGENT : A l e x m@maplewood.com. Is that right?
+[3:07] AGENT : Okay. Give me a second.
+[3:18] CALLER: No, that'll do it. Thanks.
+[3:18] AGENT : Our sales team will get back to you by email about overnight monitoring. Anything else I can help with?
+[3:31] AGENT : Anytime. Thanks for calling Tarnwell.

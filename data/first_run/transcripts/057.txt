@@ -1,0 +1,29 @@
+Call 57 | Schedule meeting | name Medium | Outside business hours | Media streaming | Priority Care program
+Caller: Mai Pham    Objective: Subscriber growth keeps pushing your streaming service to add capacity, and as head of infrastructure engineering you want to grow sustainably, so Tarnwell is one of the options you are weighing. Your goal for the call is to set up a meeting with a member of the sales team about the Priority Care program. Your name is Mai Pham; you give it plainly, but if the assistant repeats it back incorrectly, you correct it and spell it out letter by letter.
+
+[0:33] CALLER: Great, thanks. I’d like to set up a meeting with your sales team to talk about the Priority Care program.
+[0:33] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:48] AGENT : Quick heads up. This call will be recorded.
+[0:52] AGENT : I'd be glad to help arrange that. May I have your full name?
+[1:03] AGENT : No problem. Please share your full name so I can spell it back accurately.
+[1:03] CALLER: Mai Pham.
+[1:16] CALLER: Mai Pham.
+[1:17] AGENT : I didn't catch your full name. What's your first and last name?
+[1:33] CALLER: Mai Pham.
+[1:33] AGENT : I'm not catching your name. Please share your first and last name so I can book the meeting.
+[1:48] AGENT : Got it. You're sharing your phone. What's the best phone number to reach you?
+[1:49] CALLER: Um, I actually prefer to use email for meeting details, if that's okay.
+[2:05] AGENT : Absolutely. Email works. What's your full name?
+[2:14] CALLER: Are you still there?
+[2:27] AGENT : Yes. I'm here.
+[2:30] AGENT : I'd like to help arrange your Priority Care meeting. What's your full name?
+[2:31] CALLER: My name is Mai Pham.
+[2:38] AGENT : Great. Let's get your meeting arranged.
+[2:50] AGENT : Let me spell that back. M a I s a m. What's your last name?
+[2:50] CALLER: No, it's Mai, M a i. And my last name is Pham, P h a m.
+[3:09] CALLER (cut off): No, it's
+[3:12] CALLER: Yes, that's right.
+[3:12] AGENT : Let me spell that back. M a I s a m p h a m. Did I get that right?
+[3:27] CALLER: Westfield Media.
+[3:27] AGENT : Great. I've got your full name confirmed. What's your company name?
+[3:43] AGENT : Got it. You're with Westfield Media. What email should we use for the meeting details?

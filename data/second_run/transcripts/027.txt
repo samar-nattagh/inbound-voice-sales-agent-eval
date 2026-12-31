@@ -1,0 +1,32 @@
+Call 27 | Schedule meeting | name Hard | Rough window, asks what's open | Healthcare | Guided Installation
+Caller: Yael Ben-David    Objective: Your health system is opening a new outpatient facility, and as its director of IT infrastructure you want the technology installed and running efficiently with energy costs kept low, which is why you are considering Tarnwell. You are calling to book time with someone from sales about Guided Installation. When the assistant asks for your name, you say Yael Ben-David once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:12] AGENT : Hi there. I'm an AI
+[0:24] CALLER: Hi, I'd like to book some time with sales to discuss Guided Installation for a new outpatient facility we're opening.
+[0:24] AGENT : sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:45] AGENT : Quick heads up. This call will be recorded.
+[0:53] CALLER: It's Yael Ben-David.
+[0:53] AGENT : I'd be happy to set that up. Can I get your full name?
+[1:13] AGENT : Okay, so that's Yael Ben Davis. Y a e l. b e n. d a v i s. Is that correct?
+[1:14] CALLER: Just the last name. B e n hyphen d a v i d.
+[1:35] AGENT : Okay, Yael Ben-David. Y a e l. b e n hyphen d a v i d. Is that right?
+[1:35] CALLER: That's it, yes.
+[1:44] AGENT : And the company name?
+[1:50] CALLER (cut off): I'm with
+[1:53] CALLER: I'm with Oakmont Health.
+[1:59] CALLER: It's y b e n d a v i d at o a k m o n t dot com.
+[1:59] AGENT : So you're with Oakmont Health. What email should I use?
+[2:18] AGENT : So that's Y b e n d a v i d at o a k m o n dot com. Is that right?
+[2:24] CALLER (cut off): Okay, so
+[2:27] CALLER: Let me give you that again. B e n dash d a v i d at o a k m o n t dot com.
+[2:40] AGENT : Okay, b e n dash d a v i d at o a k m o n t dot com. Is that right?
+[2:40] CALLER: Yeah, that's correct.
+[2:49] AGENT : So that's Ben-david@oakmont.com, right?
+[2:52] CALLER: Yes, that's right.
+[2:59] AGENT : Thanks for confirming. Give me a second.
+[3:18] AGENT : Hey. I'm sorry. Are you still there?
+[3:18] CALLER: Yeah, I'm here.
+[3:25] CALLER: Um, what do you have next week in the afternoon? That's Pacific time.
+[3:25] AGENT : Is there a particular time that works for you?
+[3:49] CALLER: Let's take 3:30 PM, please.
+[3:49] AGENT : Afternoons, okay. Let me see what times are open. I have a few in that window. Friday at 1:30, 2 or 3:30 PM. Each is thirty minutes. Which works best?

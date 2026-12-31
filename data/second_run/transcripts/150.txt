@@ -1,0 +1,31 @@
+Call 150 | Research only | name Medium | No meeting | Financial services | Preventive maintenance plan
+Caller: Kaitlyn Reilly    Objective: At a credit union where you are the infrastructure manager, you are considering Tarnwell, though right now you are only gathering information. You want to learn about Tarnwell and how its Preventive maintenance plan would keep your core banking systems running reliably, and you are not ready to commit to anything. You say your name, Kaitlyn Reilly, plainly, and if the assistant says it back wrongly you correct it and spell it out letter by letter.
+
+[0:17] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:18] CALLER: Hi, thanks. I'm gathering information for our credit union. What's the proactive part of your maintenance plan?
+[0:34] AGENT : Quick heads up. This call will be recorded.
+[0:45] AGENT : It's about catching problems before they take a system down. Are you mostly concerned about equipment failures?
+[0:53] CALLER (cut off): Yes, particularly disks. Would we get
+[0:58] CALLER: Yes, particularly disks. Would we get a warning directly or does someone at Tarnwell call us?
+[1:06] AGENT : I don't have that
+[1:17] CALLER: Yes please. I'm putting together a comparison, so something in writing would help.
+[1:17] AGENT : information handy. Would it help if the sales team followed up on that?
+[1:33] AGENT : Absolutely. What's your full name?
+[1:33] CALLER: My name is Kaitlyn Reilly. I'm with Westfield Trust.
+[1:53] CALLER: No, the first name is K a i t l y n. R e i l l y.
+[1:53] AGENT : So I have Caitlin Reilly. C a i t l i n. r e i l l y. Is that right?
+[2:17] AGENT : Sorry about that. K a i t l y n. Is that correct?
+[2:24] CALLER (cut off): That's it,
+[2:28] CALLER: That's it, yes.
+[2:37] CALLER: It's kaitlyn dot reilly at westfield dot com.
+[2:37] AGENT : What email should I use?
+[3:03] CALLER: No, before the at it's K a i t l y n dot r e i l l y.
+[3:03] AGENT : K a i t l y n dot r e i l l i at w e s t f i e l d dot com. Is that right?
+[3:32] CALLER: That's it, yes.
+[3:32] AGENT : K a i t l y n dot r e i l l y at w e s t f i e l d dot com. Is that right?
+[3:41] AGENT : And is that Caitlin with a C?
+[3:42] CALLER: No, K. K a i t l y n. That's the same as the email.
+[3:53] AGENT : Okay, Kaitlyn.
+[4:10] CALLER: Will they know I'm asking about disk alerts?
+[4:10] AGENT : Thanks. Give me a second. Perfect, we've got your info. Our sales team will reach out soon. Anything else I can help with?
+[4:24] AGENT : I can't confirm what they'll see. When the sales team gets in touch, ask specifically about disk alerts. Anything else?

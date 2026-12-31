@@ -1,0 +1,27 @@
+Call 330 | Talk to sales immediately | name Medium | Outside business hours | Financial services | SummitLink Router
+Caller: Stephanie Meyer    Objective: You are a network manager for a credit union, and you are weighing Tarnwell as a way to bring down the energy costs of your branch networking without sacrificing performance. Your aim is to reach a sales rep right away to ask about the SummitLink Router. When asked, you simply say that you are Stephanie Meyer, and if the assistant gets the name wrong on the read-back, you correct it and spell it out letter by letter.
+
+[0:14] CALLER: Hi, I'd like to talk to a sales rep about the SummitLink router.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:25] AGENT : Quick heads up. This call will be recorded.
+[0:29] AGENT : I'd be glad to help arrange that. May I have your full name?
+[0:35] CALLER: Sure, it's Stephanie Meyer.
+[0:56] CALLER: Yes, that's right.
+[0:57] AGENT : Great, Stephanie. Let me spell that back. S t e p h a n I e. M e y e r. Did I get that right?
+[1:06] AGENT : Thanks, Stephanie. What company are you with?
+[1:11] CALLER: I'm with Highland Partners.
+[1:23] CALLER: You can use stephanie at highland dot com.
+[1:24] AGENT : Got it. You're with Highland Partners. What email should I use to book your meeting?
+[1:35] AGENT : Give me a second. Just saving those details.
+[1:41] CALLER: Could I get something for Sunday at 7PM Mountain time?
+[1:42] AGENT : Thanks, Stephanie. Do you have a day and time in mind, or should I find the next available slot?
+[1:55] AGENT : Let me see what times are open.
+[2:05] AGENT : Sunday isn't available. I have Wednesday at 02:30, three, or 03:30PM mountain time. Each is thirty minutes. Which works best?
+[2:05] CALLER: Alright, what other days and times do you have open this week?
+[2:28] AGENT : Let me see what times are open. This week, I have Wednesday at 02:30, three, or 03:30PM mountain time. Each slot is thirty minutes. Which works best?
+[2:33] CALLER: Three PM on Wednesday works for me.
+[2:45] AGENT : Let me get that on the calendar for you.
+[2:51] CALLER: Thank you. I'll keep an eye out for it.
+[2:53] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[2:54] CALLER: No, that's all I needed for now. Thanks again.
+[3:11] AGENT : You're very welcome, Stephanie. Have a great day, and we'll talk soon.

@@ -1,0 +1,32 @@
+Call 73 | Schedule meeting | name Hard | Time zone outside the US | Higher education | Guided Installation
+Caller: Tigist Bekele    Objective: A new research computing cluster has to come online at your university without straining the campus power budget, and as director of research computing you are considering Tarnwell to help you scale capacity sustainably. You want to book time with someone from sales to talk through Guided Installation. When the assistant asks for your name, you say Tigist Bekele once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:13] CALLER: Hi, thanks. I'd like to book some time with someone from sales to talk through Guided Installation for a research cluster.
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:32] AGENT : Quick heads up. This call will be recorded. I'd be glad to help arrange that. May I have full name?
+[0:37] CALLER: Sure, it's Tigist Bekele.
+[0:47] CALLER (cut off): No,
+[0:54] CALLER (cut off): No, it's t
+[0:54] AGENT : Great, Tejas. Let me spell that back. T e g I s b e k e l e. Is that correct?
+[0:58] AGENT : No worries. Please say your
+[1:13] AGENT : Got it. Let me spell the complete name back. T I g b e k e l e. Is that correct?
+[1:19] CALLER: Yes, that's right.
+[1:29] CALLER: I'm with Riverbend Institute.
+[1:29] AGENT : Thanks for confirming. What company are you with?
+[1:43] AGENT : Got it. You're with Riverbend Institute. What's the best email address for your meeting invitation?
+[1:51] CALLER: It's t b e k. e l e at r i v e r. b e n d dot e d u.
+[2:28] AGENT : Let me spell that back. To make sure I have it right. Tbekele@driverbend.edu. Is that correct? Give me a second. Just saving those details. Thanks, Tig. Do you have a day and time in
+[2:36] AGENT : No problem. Do you have a day and time in mind, or should I find the next available slot?
+[2:36] CALLER: Could you please find the next available slot?
+[2:48] CALLER: I'm in Central European time, Berlin.
+[2:50] AGENT : And what time zone are you in? And what time zone are you in?
+[2:51] CALLER: Central European time.
+[3:05] AGENT : Let me see what times are open.
+[3:18] AGENT : I found three options on December 18. 09:30PM or 10PM or 10:30PM Berlin time. Each is thirty minutes. Which works best?
+[3:23] CALLER: Actually, none of those times work for me. Could you check for any morning or early afternoon slots, maybe later in the week?
+[3:53] CALLER: So nothing before 6PM at all?
+[3:54] AGENT : Let me see what times are open. I found December 21 at 6PM. 06:30PM, or 7PM Berlin time. Each is thirty minutes. Which works?
+[4:02] CALLER: Alright, then let's go with 6PM on December 21.
+[4:02] AGENT : Yes.
+[4:11] CALLER (cut off): If
+[4:12] AGENT : Right. Nothing earlier is available for that day. Would another weekday work better?

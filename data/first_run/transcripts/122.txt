@@ -1,0 +1,25 @@
+Call 122 | Talk to sales immediately | name Medium | Time zone outside the US | Financial services | Servers
+Caller: Sofia Ramirez    Objective: You are the head of infrastructure engineering at a regional bank. The servers that process your transactions draw a lot of power and the energy bill keeps rising, so you are weighing Tarnwell. You want to speak with a sales rep right away about servers that can handle the same load, or more, for less energy. Your name is Sofia Ramirez; you say it plainly, and if the assistant repeats it back wrongly, you correct it and then spell it out letter by letter.
+
+[0:29] CALLER: Hi. I'd like to talk with a sales rep about your servers, especially ones that can handle heavy transaction loads but use less energy.
+[0:30] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:49] CALLER: Great. What do you need from me to set that up?
+[0:51] AGENT : Absolutely. I can help arrange that. May I have your full name?
+[0:52] CALLER: Sure. My name is Sofia Ramirez.
+[1:13] CALLER: I'm with Tamarack Trust.
+[1:13] AGENT : I'd be glad to arrange that. Let me spell that back. Sofia, s o f I a. Ramirez, r a m I r e z. What company are you with?
+[1:29] CALLER: Use sofia dot ramirez at tamarack dot com.
+[1:29] AGENT : Perfect. You work at Tamarac Trust. What email should I use to arrange your conversation with a sales representative?
+[1:43] AGENT : Give me a second. Just saving those details.
+[1:50] CALLER (cut off): Let me
+[1:56] AGENT : Great, Sofia. Do you have a day and time in mind, or should I find the next
+[1:57] CALLER (cut off): Could you just find the next available slot for me?
+[2:03] AGENT : Of course.
+[2:11] CALLER: I'm in the Australian Eastern time zone, Sydney.
+[2:11] AGENT : What time zone are you in?
+[2:33] AGENT : Let me see what times are open. I found December 17 at 06:30AM or 7AM Sydney time. Each slot is thirty minutes. Which works best?
+[2:33] CALLER: Six thirty works for me.
+[2:45] AGENT : Let me get that on the calendar for you.
+[2:53] CALLER: No, that's everything. Thank you, goodbye.
+[2:54] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[3:08] AGENT : You're welcome, Sofia. Goodbye, and have a great day.

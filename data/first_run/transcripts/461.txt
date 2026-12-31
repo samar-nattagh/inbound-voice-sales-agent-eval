@@ -1,0 +1,29 @@
+Call 461 | Research only | name Medium | No meeting | Manufacturing | SummitLink Router
+Caller: Jing Chen    Objective: Factory-floor connectivity has to stay reliable, and that is your responsibility as an industrial network engineer at a manufacturer. You are considering Tarnwell for ways to cut power use without losing that reliability, and for now you simply want to learn about the SummitLink Router; you will not be committing to anything on this call. You say your name, Jing Chen, plainly, and if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:13] CALLER: Hi, I'm looking to learn more about your SummitLink router.
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:27] AGENT : Quick heads up. This call will be recorded.
+[0:38] CALLER: Um, not yet. I'm just researching for now and wanted to get a better idea of what SummitLink offers.
+[0:38] AGENT : I'd be glad to help with SummitLink. It helps organizations connect infrastructure efficiently while reducing energy waste. Wanna schedule a meeting with sales to see how this works?
+[1:03] CALLER: Not right now, thanks. Could you maybe send me any information you have on SummitLink or case studies about reliability?
+[1:03] AGENT : SummitLink isn't covered in my current product information, but Tarnwell helps organizations scale IT sustainably while reducing energy use. Wanna schedule a meeting with sales to see how this works?
+[1:19] AGENT : Let me look that up for you. One minute.
+[1:31] CALLER: That sounds interesting. Could you send that Fernbrook Labs case study to my email?
+[1:32] AGENT : I couldn't find SummitLink materials or reliability case studies. Fernbrook Labs reported a thirty five percent energy reduction with Tarnwell servers. Would a sales specialist help?
+[1:36] CALLER: No, just the case study for now would be great, thanks.
+[1:56] CALLER: Sure, that's fine if a sales specialist needs to send it.
+[1:56] AGENT : The Fernbrook Labs case study shows a 35% in data center energy use after deploying Tarnwell servers. Would you like a sales specialist to share it?
+[2:14] AGENT : Great. I'll have a specialist follow-up about the case study. May I have your full name?
+[2:14] CALLER: Yes, it's Jing Chen.
+[2:31] CALLER: Actually, that's J i n g, and then C h e n.
+[2:33] AGENT : Let me spell that back. J I n g c h e n. What's your last name?
+[2:35] CALLER: Chen.
+[2:58] CALLER: Lakeshore Industries.
+[2:58] AGENT : Let me spell that back. J I n g c h e n, Chen. C h e n. What company are you with?
+[3:14] CALLER: It's jing dot chen at lakeshore dot com.
+[3:15] AGENT : Got it. You're with Lakeshore Industries. What's the best email for sending the case study?
+[3:40] CALLER: Yes, that's right.
+[3:41] AGENT : Give me a second. Just saving those details. Let me spell that back. Jing.chen@lakes h o r e dot c o m. Is that correct?
+[3:56] CALLER: Alright, thanks for your help.
+[3:57] AGENT : Perfect. A specialist will follow-up with the Fernbrook Labs case study. Thanks, Jing Chen.

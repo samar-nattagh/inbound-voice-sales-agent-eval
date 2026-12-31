@@ -1,0 +1,30 @@
+Call 214 | Schedule meeting | name Hard | Next available slot | Media streaming | Servers
+Caller: Magdalena Wojcik    Objective: Every new release grows both the audience and the power bill at the video streaming service where you are head of platform engineering. You are considering Tarnwell for energy-efficient Servers that can scale your capacity sustainably, and you want to book a meeting with someone from sales. When the assistant asks for your name, you say Magdalena Wojcik once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:13] CALLER: Hi, I'd like to book a meeting with someone from your sales team.
+[0:25] AGENT : Quick heads up. This call will be recorded.
+[0:30] CALLER: Magdalena Wojcik.
+[0:30] AGENT : I'd be glad to help book that. What's your full name?
+[0:51] CALLER: Wojcik—it's w o j c i k.
+[0:53] AGENT : Thanks for your interest in meeting. Let me spell that back. Magdalena, m a g d a l e n a. Wojcick, w o j c I c k. Is that correct?
+[0:54] CALLER: Yes, that's right.
+[1:00] AGENT : Let me spell
+[1:05] AGENT : Thanks for confirming. What company are you with?
+[1:05] CALLER: Kingsley Streaming.
+[1:19] AGENT : Got it. You're with Kingsley Streaming. What email should we use for your meeting?
+[1:20] CALLER: It's m w o j c i k, at, k i n g s l e y, dot com.
+[1:47] AGENT : Let me spell that back. Mwojcik@kingsley.com. Is that correct?
+[1:47] CALLER: k i n g s l e y, dot com.
+[2:12] CALLER: Yes, that's correct.
+[2:12] AGENT : Let me spell that back completely. Mwojcik.@kings l e y dot c o m. Is that correct?
+[2:29] AGENT : Give me a second. Just saving those details. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:29] CALLER: I'd like the soonest slot you have, please.
+[2:52] CALLER: Let's do Friday at 4PM Eastern.
+[2:53] AGENT : Let me see what times are open. The soonest options are Friday at 4PM or 04:30PM. Or 5PM eastern. Each is thirty minutes. Which works best?
+[2:55] CALLER: Four PM is perfect.
+[3:11] AGENT : Let me get that on the calendar for you.
+[3:19] AGENT : That slot just became unavailable. The sales team will follow-up to arrange another time. Anything else I can help with?
+[3:20] CALLER: No, that's all for now. Thanks for your help.
+[3:35] CALLER (cut off): Have a good
+[3:39] AGENT : You're welcome. Thanks for your time, Magdalena. Have a great day.

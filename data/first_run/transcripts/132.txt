@@ -1,0 +1,31 @@
+Call 132 | Talk to sales immediately | name Medium | Time zone outside the US | Manufacturing | Guided Installation
+Caller: Amira Mansour    Objective: The monitoring and control systems at your plant are due for new infrastructure, and as the vice president of operations at a mid-sized chemical manufacturer, you want to reach a sales rep right away. You are considering Tarnwell and its Guided Installation service to get that infrastructure in place without interrupting production. You give your name, Amira Mansour, plainly; if the assistant repeats it back wrongly, you correct it and spell it out letter by letter.
+
+[0:21] CALLER: Hi, thanks. I'm looking to talk to a sales rep about new infrastructure for our plant.
+[0:21] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:35] AGENT : Quick heads up. This call will be recorded.
+[0:40] AGENT : I'd be glad to connect you with sales. What's your full name?
+[0:40] CALLER: Sure. My name is Amira Mansour.
+[0:59] CALLER: Yes, that's correct.
+[1:00] AGENT : Great, Amira. Let me spell that back. A m I r a m a n s o u r. Is that correct?
+[1:01] CALLER: Yes, you spelled it right.
+[1:13] CALLER: Cedarbrook Industries.
+[1:13] AGENT : Great, Amira. What company should I associate with your meeting?
+[1:27] CALLER: It's amira dot mansour at cedarbrook dot com.
+[1:27] AGENT : Got it. You're with Cedarbrook Industries. What's the best email for your meeting details?
+[1:50] CALLER: The last name is m a n s o u r, not m a n s u r.
+[1:51] AGENT : Let me spell that back. Amira.mansur@cedarbroo k dot c o m. Is that correct?
+[2:20] CALLER: Yes, that's right.
+[2:22] AGENT : Thanks for catching that. Let me spell the complete email back. Amira.mansour@cedarbrook.com. Is that correct?
+[2:23] CALLER: Yes, that's correct.
+[2:37] AGENT : Thanks, Samira. I have your details confirmed.
+[2:44] CALLER: Yes, please try again.
+[2:44] AGENT : The meeting request didn't go through because a matching record already exists. Would you like me to try again?
+[3:07] CALLER: Yes, could you send me information on the Guided Installation service?
+[3:07] AGENT : Give me a second. Just saving those details. Something didn't go through on my end. I can't book a meeting without your complete info, but we can try again later. Would you like product information instead?
+[3:32] CALLER: If you can get someone to reach out by email, that would be helpful.
+[3:32] AGENT : Our guided installation service helps you scale infrastructure sustainably with lower energy consumption and reliable performance. Wanna schedule a meeting with sales to see how this works?
+[3:49] AGENT : Absolutely, Amira. I'll have someone reach out by email.
+[3:51] AGENT : What would you like us to cover?
+[3:52] CALLER: I'd like details on deployment, minimizing downtime, and how you support critical infrastructure upgrades.
+[4:16] AGENT : Absolutely. I'll note deployment, minimizing downtime, and critical infrastructure upgrades for the email follow-up.

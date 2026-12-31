@@ -1,0 +1,27 @@
+Call 404 | Schedule meeting | name Easy | Specific day and time | Higher education | SummitLink Router
+Caller: Chris Hall    Objective: As the telecommunications manager at a university adding a satellite campus, you need its connection to the main campus to stay dependable for students and staff, so you are considering Tarnwell. You would like to book a meeting with someone from sales about the SummitLink Router. You say Chris Hall just once, in a plain voice, when giving your name.
+
+[0:17] CALLER: Great, thanks. I'd like to schedule a meeting with someone in sales to discuss the SummitLink router.
+[0:18] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:36] AGENT : Quick heads up. This call will be recorded.
+[0:44] AGENT : I'd be happy to set that up. What's your full name?
+[0:51] CALLER (cut off): I was
+[0:54] CALLER: Yeah. Chris Hall.
+[1:05] CALLER: That's it, yes.
+[1:05] AGENT : Chris Hall. C h r i s. h a l l. Is that right?
+[1:15] AGENT : Thanks. What company are you with?
+[1:15] CALLER: Oakmont University.
+[1:26] AGENT : Okay, you're with Oakmont University. What’s your email address?
+[1:33] CALLER (cut off): Sorry, can
+[1:35] CALLER: Sure. C h r i s dot h a l l at oakmont dot edu.
+[1:51] AGENT : So that's C h r i s dot h a l l at o a k m o n t dot edu. Is that right?
+[1:51] CALLER: Yeah, that's correct.
+[2:01] AGENT : Give me a second.
+[2:16] CALLER: I was hoping for Tuesday at 10 AM? I'm in Pacific time.
+[2:16] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:44] AGENT : I don't have Tuesday at 10 AM. The closest I can find is Wednesday. 1 PM, 1:30 PM or 3 PM. These are half hour meetings. Which one works for you?
+[2:44] CALLER: I'll go with 1 PM.
+[2:58] AGENT : That's confirmed for Wednesday at 1 PM Pacific time. Look for an email with the invite.
+[3:06] AGENT : Is there anything else you need?
+[3:06] CALLER: No, that's everything. Thanks.
+[3:18] AGENT : You're welcome, Chris. Take care.

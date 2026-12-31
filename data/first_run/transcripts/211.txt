@@ -1,0 +1,32 @@
+Call 211 | Research only | name Easy | No meeting | Manufacturing | Guided Installation
+Caller: Alex Green    Objective: As an operations excellence manager at a manufacturer, you are thinking about working with Tarnwell because your company wants to modernize its infrastructure without halting production. Right now you only want to learn what Guided Installation involves, and you are not ready to commit to anything. When asked, you say your name, Alex Green, once and plainly.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:14] CALLER: Hi. I was hoping you could tell me what Guided Installation actually involves.
+[0:27] AGENT : Quick heads up. This call will be recorded.
+[0:40] AGENT : Guided installation means implementing Tarnwell infrastructure across on premises or cloud environments to improve performance and reduce energy use. Wanna schedule a meeting with sales to see how this works?
+[0:51] CALLER (cut off): Um, not just yet. I’m just looking to understand what’s
+[0:57] CALLER: Sorry, I got cut off. I just want to know what’s included in Guided Installation—like, what steps are involved?
+[0:57] AGENT : Hey. I'm
+[1:13] AGENT : Let me look that up for you. One minute.
+[1:27] CALLER: I’m not quite ready to book a meeting yet. Is there anything you can share about what’s typically involved?
+[1:27] AGENT : I don't have the exact steps for guided installation, but a sales specialist can walk you through the process and expected outcomes. Wanna schedule a meeting with sales to see how this works?
+[1:52] AGENT : Typically, it involves assessing your environment, planning deployment, implementing infrastructure, validating performance, and providing ongoing support. Interested in exploring how this could fit your organization?
+[1:52] CALLER: I am interested, yeah, but we’re still in the research phase. I just want to know if Tarnwell manages the deployment process from start to finish, or if it’s more of a partnership with our own IT team.
+[2:25] AGENT : Tarnwell partners with your IT team. Combining hands on expertise with collaboration to deliver scalable infrastructure and lower energy use. Want to explore that partnership with a specialist?
+[2:36] CALLER (cut off): Not quite yet, but I appreciate the info. Could you send me some more
+[2:43] CALLER: Yeah, I’m here. If you could send me some info on Guided Installation, that would be great.
+[2:43] AGENT : Hey. I'm sorry. Are you still there?
+[3:04] AGENT : Absolutely. I can have someone send details. What's your full name?
+[3:05] CALLER: Alex Green.
+[3:20] CALLER: Yes, that's right.
+[3:22] AGENT : Let me spell that back. A l e x g r e e n. Did I get that right?
+[3:22] CALLER: Yeah, you got it.
+[3:38] AGENT : Great. Thanks for confirming. What company are you with?
+[3:45] CALLER: Westfield Fabrication.
+[4:03] CALLER: Sure. It's alex dot green at westfield dot com.
+[4:03] AGENT : Got it. You're with Westfield Fabrication. What email should I send the guided installation information to?
+[4:29] CALLER: Yes, that's correct.
+[4:29] AGENT : Let me spell that back. Alex.green@west f I e l d dot c o m. Is that correct?
+[4:46] AGENT : Give me a second. Just saving those details.
+[4:50] AGENT : Great, Alex. Do

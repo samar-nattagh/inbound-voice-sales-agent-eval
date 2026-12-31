@@ -1,0 +1,30 @@
+Call 496 | Talk to sales immediately | name Easy | Next available slot | Healthcare | Preventive maintenance plan
+Caller: Ruth Cole    Objective: As the IT operations lead at a regional medical center, you want to talk to a sales rep right now. You are considering Tarnwell for its Preventive maintenance plan, so that critical systems keep running without surprise failures. Your name is Ruth Cole; you say it once, plainly.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:16] CALLER: Hi. I'd like to talk to a sales rep about your preventive maintenance plan, as soon as you can.
+[0:39] AGENT : Quick heads up. This call will be recorded.
+[0:48] CALLER: Sure. Ruth Cole.
+[0:49] AGENT : Happy to connect you with sales. What's your full name?
+[1:02] AGENT : Okay, so that's Ruth Cole. R u t h. c o l e. Is that right?
+[1:05] CALLER (cut off): That's it,
+[1:08] CALLER: That's it, yes.
+[1:13] AGENT : What's the name of your organization?
+[1:13] CALLER: It's Pinecrest Medical.
+[1:21] AGENT : You're with Pinecrest Medical. Where should we email you?
+[1:21] CALLER: Sure. ruth dot cole at pinecrest dot com.
+[1:45] AGENT : Okay, that's R u t h dot c o l e at p i n e c r e s dot com. Is that right?
+[1:45] CALLER: It's P i n e c r e s t, after the at.
+[2:10] CALLER: Yes, that's right.
+[2:10] AGENT : Okay. R u t h dot c o l e at p i n e c r e s t dot com. Is that right?
+[2:41] AGENT : Okay. Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:41] CALLER: Could you look for the next one open? That's Pacific time.
+[3:10] CALLER: Could you put me down for 3 PM.
+[3:10] AGENT : Let me see what times are open. The earliest openings are Thursday at 1, 1:30PM or 3 PM. Each is thirty minutes. Which works best?
+[3:34] AGENT : Let me get that on the calendar for you. Sorry, I couldn't get that one. I'll look for another time.
+[3:43] CALLER: Okay, 11:30 AM on Tuesday then.
+[3:43] AGENT : The next openings are Tuesday at 11:30 AM or 2:30 PM. Each is thirty minutes. Which works best?
+[3:53] AGENT : Sorry, are you still there?
+[3:53] CALLER: Yeah, I said eleven thirty on Tuesday.
+[4:06] AGENT : Let me get that on the calendar for you. I've got
+[4:17] AGENT : you down for Tuesday at 11:30AM Pacific time. Your invite's on the way.

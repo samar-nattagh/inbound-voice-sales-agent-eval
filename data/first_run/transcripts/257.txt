@@ -1,0 +1,30 @@
+Call 257 | Talk to sales immediately | name Hard | Rough window, asks what's open | Financial services | SummitLink Router
+Caller: Roisin Fitzpatrick    Objective: With dozens of branches depending on the network you run as network engineering manager at a retail bank, you want to speak with a sales rep right away. You are considering Tarnwell and its SummitLink Router to cut the energy your branch and data center networking consumes while keeping connections dependable for customers. When the assistant asks for your name, you say Roisin Fitzpatrick once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:19] CALLER: Hi. I'd like to speak with a sales rep about the SummitLink router and how it can help us lower network energy use across our branches.
+[0:19] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:35] AGENT : Quick heads up. This call will be recorded.
+[0:45] CALLER: That sounds promising. Could you get me set up to talk with a sales rep?
+[0:45] AGENT : Tarnwell can help reduce branch network energy use while supporting reliable, scalable performance. Wanna schedule a meeting with sales to see how this works?
+[0:59] AGENT : Great. I can help arrange that. What's your full name?
+[1:04] CALLER: Roisin Fitzpatrick.
+[1:25] CALLER: The first name is R o i. s i n.
+[1:26] AGENT : Great. I'll get you set up. Let me spell that back. R o s h I n e f I t z p a t r I c k. Is that right?
+[1:29] CALLER: Yes, that's correct.
+[1:34] AGENT : Let
+[1:42] AGENT : Great. Thanks for confirming. What company are you with?
+[1:43] CALLER: Cedarbrook Partners.
+[1:56] CALLER: It's roisin dot fitzpatrick at cedarbrook dot com.
+[1:56] AGENT : Perfect. You work at Cedarbrook Partners. What email should I use for the meeting invitation?
+[2:20] CALLER: The first part is r o i s i n dot fitzpatrick.
+[2:21] AGENT : Let me spell that back. Roshine.patrick@cedarbrook dot com. Is that correct?
+[2:24] CALLER: Yes, that's right.
+[2:43] AGENT : Give me a second. Just saving those details. Great, Roshine. Do you have a day and time in mind, or should I find the next available slot?
+[2:43] CALLER: I'm in Pacific time, and I could do late morning or early afternoon most weekdays. What open slots do you have in that window?
+[3:10] CALLER: Two o'clock on Friday works for me.
+[3:11] AGENT : Let me see what times are open. I found Friday afternoon openings, 01:30, two, or 02:30 Pacific time. Each slot is thirty minutes. Which works best?
+[3:13] CALLER: Let's go with two o'clock, Friday afternoon.
+[3:22] AGENT : Let me get
+[3:37] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[3:37] CALLER: No, that's all for now. Thanks for your help.
+[3:54] AGENT : You're welcome. Your meeting is set, and we're here whenever you need us.

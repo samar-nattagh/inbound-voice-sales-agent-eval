@@ -1,0 +1,32 @@
+Call 473 | Schedule meeting | name Hard | Outside business hours | Financial services | Priority Care program
+Caller: Grainne Donnelly    Objective: Your fintech lender is growing fast and its energy spending is growing right along with it, so as chief technology officer you are considering Tarnwell and its Priority Care program. You want to meet with someone from sales to see how it would help you scale sustainably. When the assistant asks for your name, you say Grainne Donnelly once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:20] CALLER: Hi, thanks for taking my call. I'm hoping to talk with someone from sales about your Priority Care program.
+[0:21] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:41] AGENT : Quick heads up. This call will be recorded.
+[0:57] AGENT : I'd be happy to set that up. Could I have your first and last name?
+[1:01] CALLER (cut off): It's
+[1:03] CALLER: It's Grainne Donnelly.
+[1:17] AGENT : Alright, that's Grainne Donnely. G r a i n n e. d o n n e l y. Is that right?
+[1:21] CALLER: Just the last name. D o n n e l l y.
+[1:46] CALLER: Yep, you have it.
+[1:46] AGENT : Thanks for correcting me. Grainne Donnelly. G r a i n n e. d o n n e l l y. Is that right?
+[1:56] AGENT : Thanks. What company are you with?
+[1:56] CALLER: It's Copperfield Financial.
+[2:05] CALLER: It's grainne dot donnelly at copperfield dot com.
+[2:05] AGENT : Okay, you're with Copperfield Financial. What’s your email address?
+[2:29] CALLER: It's C o p p e r f i e l d, after the at.
+[2:30] AGENT : I have G r a i n n e dot d o n n e l l y at c o p p e r f i e l dot c o m. Is that right?
+[3:04] CALLER: That's it, yes.
+[3:04] AGENT : So that's G r a i n n e dot d o n n e l l y at c o p p e r f i e l d dot c o m. Is that right?
+[3:28] AGENT : Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[3:28] CALLER: Saturday evening would be ideal. Around eight?
+[3:45] CALLER: Friday might work, later in the day.
+[3:45] AGENT : We normally meet during business hours on weekdays. Which weekday could you do?
+[3:59] AGENT : And what time zone are you in?
+[4:05] CALLER: Pacific time.
+[4:29] CALLER: I can make 4 PM on Friday.
+[4:29] AGENT : Pacific time, okay. Let me see what times are open. The latest I can get is four thirty. Friday, 4 PM or 4:30 PM. These are half hour meetings. Which one works for you?
+[4:49] AGENT : Let me get that on the calendar for you. Someone just took that opening. Let me see what else is free.
+[5:03] CALLER: Nothing else, thanks.
+[5:03] AGENT : There's nothing else open right now. The sales team will follow up to arrange a time. Anything else I can do?

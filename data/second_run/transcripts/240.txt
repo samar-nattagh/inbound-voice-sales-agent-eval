@@ -1,0 +1,21 @@
+Call 240 | Research only | name Medium | No meeting | Higher education | SummitLink Router
+Caller: Katarzyna Szymanski    Objective: As a network architect at a university putting up a new science building, you are considering Tarnwell. You are calling to learn about Tarnwell, particularly whether the SummitLink Router could scale the wired network for the new building sustainably, and you are not ready to commit to anything. When you give your name, you say Katarzyna Szymanski plainly, and if the assistant repeats it back incorrectly, you correct it and spell it out letter by letter.
+
+[0:17] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:21] CALLER: Hi, thanks. We're adding a science building at Pinecrest Institute. How would SummitLink help us expand our wired network sustainably?
+[0:39] AGENT : Quick heads up. This call will be recorded.
+[0:52] AGENT : Tarnwell focuses on adding network capacity efficiently. Are you planning for more labs later on?
+[0:59] CALLER (cut off): Another
+[1:03] CALLER: Another floor eventually. How many labs can we add before we'd need a second router?
+[1:12] AGENT : Wanna schedule a meeting with sales to see how this works?
+[1:16] CALLER: No, we're still planning the building. Is there a sizing guide?
+[1:27] CALLER: Yes please. I'm putting together a comparison, so something in writing would help.
+[1:27] AGENT : I don't have that detail here. Could I have the sales team follow up with an answer?
+[1:44] AGENT : Absolutely. Can I get your full name?
+[1:44] CALLER: Katarzyna Szymanski.
+[2:02] AGENT : I heard Katarzyna Shimanski. K a t a r z y n a. s h i m a n s k i. Is that correct?
+[2:06] CALLER: It's K a t a r z y n a. s z y m a n s k i.
+[2:29] AGENT : So I have Katarzyna, K a t a r z y n a. And Szymanski, S z y m a n s k i. Is that right?
+[2:36] CALLER (cut off): Let me
+[2:38] CALLER: That's correct.
+[2:50] AGENT : And you're with Pinecrest Institute. What email should I use?

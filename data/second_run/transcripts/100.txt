@@ -1,0 +1,29 @@
+Call 100 | Schedule meeting | name Medium | Rough window, asks what's open | Higher education | Priority Care program
+Caller: Sakura Nakamura    Objective: You are Sakura Nakamura, an associate vice president for information technology at a university, and you are under pressure to lower the energy costs of the campus data center without slowing down students or researchers. Tarnwell is on your list of options, and you want to get a meeting on the calendar with someone from sales to learn what the Priority Care program includes. You tell the assistant your name plainly, and only if it repeats it back wrongly do you correct it and spell it out letter by letter.
+
+[0:20] CALLER: Hi, thanks. I'd like to schedule a meeting with someone from sales to learn more about your Priority Care program.
+[0:20] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:42] AGENT : Quick heads up. This call will be recorded.
+[0:50] CALLER: It's Sakura Nakamura.
+[0:50] AGENT : I'd be happy to set that up. May I have your full name?
+[1:06] CALLER: Yep, you have it.
+[1:12] AGENT : I heard Sakura Nakamura. S a k u r a. n a k a m u r a. Is that right?
+[1:25] AGENT : What's the name of your organization?
+[1:25] CALLER: I'm with Marlowe Institute.
+[1:34] AGENT : You're with Marlowe Institute. Can I get your email?
+[1:34] CALLER (cut off): It's S a
+[1:34] CALLER: It's S a k u r a dot n a k a m u r a at marlowe dot edu.
+[2:06] CALLER: Right, thanks.
+[2:06] AGENT : So that's S a k u r a dot n a k a m u r a@marlowe.edu. Is that right?
+[2:14] AGENT : Thanks. Give me a second.
+[2:23] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:23] CALLER: Could you check late morning or just after noon? I'm in Central time.
+[2:42] CALLER: I'll go with 11 AM.
+[2:42] AGENT : I have a few in that window. Thursday at 11 AM, 11:30AM or 12:30PM. Each is thirty minutes. Which works best?
+[2:51] AGENT : Let me get that on the calendar for you.
+[3:05] AGENT : You're all set for Thursday at 11 AM Central time. You'll get an invite by email.
+[3:11] AGENT : What else can I help you with?
+[3:13] CALLER: Is implementation included in Priority Care?
+[3:30] AGENT : I don't have that detail. The sales team can go over what's included when you meet on Thursday. Anything else?
+[3:30] CALLER: No, that'll do it. Thanks.
+[3:39] AGENT : Anytime. Thanks for calling Tarnwell.

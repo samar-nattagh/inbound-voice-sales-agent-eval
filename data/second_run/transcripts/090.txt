@@ -1,0 +1,32 @@
+Call 90 | Talk to sales immediately | name Medium | Time zone outside the US | Media streaming | Preventive maintenance plan
+Caller: Anya Nowak    Objective: Aging hardware keeps failing in your data center, so as the data center operations manager at a streaming company you are exploring Tarnwell to get ahead of the problem. You want a sales rep on the line right away to ask about the Preventive maintenance plan. When the assistant asks, you give your name, Anya Nowak, plainly, but if its read-back is wrong, you correct it and spell it out letter by letter.
+
+[0:17] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:21] CALLER: Hi, thanks. I'd like to talk to a sales rep about your Preventive maintenance plan, if that's possible.
+[0:38] AGENT : Quick heads up. This call will be recorded.
+[0:52] CALLER: Yeah. Anya Nowak.
+[0:52] AGENT : Happy to connect you with sales. May I have your full name?
+[1:06] AGENT : I heard Anna Nowak. A n n a. n o w a k. Is that right?
+[1:10] CALLER (cut off): Oh,
+[1:14] CALLER: First name, A n y a. N o w a k.
+[1:24] AGENT : Okay, Anya Nowak. A n y a. n o w a k. Is that right?
+[1:28] CALLER (cut off): That's it,
+[1:32] CALLER: That's it, yes.
+[1:40] AGENT : Thanks. What company are you with?
+[1:40] CALLER: It's Harborview Streaming.
+[1:51] CALLER: A n o w a k at harborview dot com.
+[1:51] AGENT : What's the best email address for you?
+[2:02] AGENT : A n o
+[2:15] AGENT : w a k at h a r b o r v i e dot c o m. Is that right?
+[2:18] CALLER (cut off): Okay, so
+[2:21] CALLER: It's H a r b o r v i e w, after the at.
+[2:37] AGENT : A n o w a k at h a r b o r v i e w dot c o m. Is that right?
+[2:41] CALLER: That's it, yes.
+[2:51] AGENT : Thanks. Give me a second.
+[3:07] AGENT : Sorry, are you still there?
+[3:07] CALLER: Yes, I'm still here.
+[3:12] AGENT : Do you have a day and time
+[3:24] AGENT : in mind, or should I check the next available slot?
+[3:27] CALLER (cut off): Um, I
+[3:29] CALLER: Um, I could take the first one.
+[3:34] AGENT : And what time zone are you in?

@@ -1,0 +1,31 @@
+Call 232 | Talk to sales immediately | name Medium | Next available slot | Media streaming | SummitLink Router
+Caller: Xiaoling Zhou    Objective: Streaming traffic on your music and podcast platform never lets up, so as its director of network operations you want to reach a sales rep right away about the SummitLink Router. You are considering Tarnwell because you need to cut the energy cost of running your network without adding latency for listeners. Your name is Xiaoling Zhou, which you say plainly, and when the assistant confirms it back incorrectly, you correct it and spell it out letter by letter.
+
+[0:19] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:19] CALLER: Hi. Is anyone in sales available now to talk about the SummitLink router?
+[0:40] AGENT : Quick heads up. This call will be recorded.
+[0:50] CALLER: My name is Xiaoling Zhou.
+[0:50] AGENT : Happy to connect you with sales. What's your full name?
+[1:08] AGENT : Okay, so that's Shaoling Zhou. S h a o l I n g. z h o u. Is that right?
+[1:08] CALLER: No, the first name is X i a o l i n g. Z h o u.
+[1:32] AGENT : So that's Xiaoling Zhou. X I a o l I n g. z h o u. Is that right?
+[1:37] CALLER (cut off): Okay, so
+[1:42] CALLER: That's correct.
+[1:48] AGENT : What's the name of your organization?
+[1:54] CALLER: It's Westfield Broadcasting.
+[2:03] AGENT : Okay, you're with Westfield Broadcasting. Where should we email you?
+[2:03] CALLER: Use X i a o l i n g dot z h o u at westfield dot com.
+[2:32] CALLER: Yep, you have it.
+[2:32] AGENT : Okay, that's X I a o l I n g dot z h o u at w e s t f I e l d dot c o m. Is that right?
+[3:09] CALLER: Whatever you have first, please. That's Eastern time.
+[3:09] AGENT : Thanks for confirming. Give me a second. When would you like to meet?
+[3:33] AGENT : Let me see what times are open. The earliest openings are Thursday at 1, 1:30PM or 3 PM. Which of those works for a thirty minute call?
+[3:38] CALLER (cut off): Could you put me down for
+[3:41] CALLER: Could you put me down for 3 PM.
+[3:54] AGENT : Let me get that on the calendar for you. Sorry, that time just went. I'll check again.
+[4:04] CALLER: Yes, Friday at ten works.
+[4:04] AGENT : My next opening is Friday at 10 AM. It's half an hour. Would that work?
+[4:23] AGENT : Let me get that on the calendar for you. You're all set for Friday at 10 AM Eastern time. Your invite's on the way.
+[4:32] CALLER: No, that'll do it. Thanks.
+[4:32] AGENT : What else can I help you with?
+[4:41] AGENT : You're welcome, Xiaoling. Take care.

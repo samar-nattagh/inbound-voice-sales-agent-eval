@@ -1,0 +1,29 @@
+Call 40 | Talk to sales immediately | name Hard | Rough window, asks what's open | Manufacturing | Servers
+Caller: Chiara Esposito    Objective: As plant IT manager at an automotive parts maker, you want to reach a sales representative right away. You are considering Tarnwell Servers to run production analytics on the factory floor with less power draw. When the assistant asks for your name, you say Chiara Esposito once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:21] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:21] CALLER: Hi, is there a sales rep I could speak to now about servers for our factory analytics?
+[0:41] AGENT : Quick heads up. This call will be recorded.
+[0:54] AGENT : Happy to connect you with sales. Could I have your first and last name?
+[0:54] CALLER: It's Chiara Esposito.
+[1:13] AGENT : Alright, that's Kiara Esposito. K I a r a. e s p o s I t o. Is that right?
+[1:17] CALLER: Just the first part, C h i a r a.
+[1:35] AGENT : So I have Chiara, C h i a r a. And Esposito, E s p o s i t o. Is that right?
+[1:39] CALLER: Right, thanks.
+[1:47] CALLER: It's Riverbend Fabrication.
+[1:47] AGENT : What's the name of your organization?
+[1:58] AGENT : And you're with Riverbend Fabrication. What's the best email address for you?
+[1:58] CALLER: It's chiara dot esposito at riverbend dot com.
+[2:27] AGENT : Let me read that back. C h I a r a dot e s p o s I t o@riverbend.com. Is that right?
+[2:31] CALLER: Yes.
+[2:49] CALLER: What do you have this week?
+[2:49] AGENT : Thanks. Give me a second. Do you have a day and time in mind, or should I find the next available slot?
+[3:01] CALLER: Could you check afternoons this week? That's Central time.
+[3:01] AGENT : Mornings or afternoons?
+[3:30] AGENT : Let me see what times are open. Wednesday, 1:30PM, 2 PM or 3:30PM. Which of those works for a thirty minute call?
+[3:30] CALLER: Could you put me down for 1:30 PM on Wednesday.
+[3:59] AGENT : Let me get that on the calendar for you. Sorry, I couldn't get that one. I'll look for another time.
+[4:08] CALLER: Could we take the three thirty instead?
+[4:08] AGENT : There's still Wednesday at 2 or 3:30 PM. They're thirty minutes each. Which works better?
+[4:23] AGENT : You're all set for Wednesday at 3:30PM Central time. Look for an email with the invite.
+[4:30] AGENT : Anything else I can do for you?

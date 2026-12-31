@@ -1,0 +1,31 @@
+Call 350 | Schedule meeting | name Easy | Rough window, asks what's open | Financial services | Preventive maintenance plan
+Caller: Holly Baker    Objective: You direct data center operations at a financial services firm and are evaluating Tarnwell. Because your transaction and risk systems have to stay up and performing at all times, you want to schedule a meeting with someone from sales about the Preventive maintenance plan. You give your name, Holly Baker, one time and in plain speech.
+
+[0:20] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:20] CALLER: Hi, I'd like to schedule a meeting with someone from sales to talk about your Preventive maintenance plan.
+[0:35] AGENT : Quick heads up. This call will be recorded.
+[0:37] CALLER: Sure. My name is Holly Baker.
+[0:37] AGENT : I can help with that. May I have your full name?
+[0:51] CALLER: Yes, that's correct.
+[0:53] AGENT : Let me spell that back. H o l l y b a k e r. Did I get that right?
+[0:53] CALLER: Yes, you got it right.
+[1:04] CALLER: I'm with Maplewood Capital.
+[1:04] AGENT : Great, Holly. I'll get that meeting started. What company are you with?
+[1:17] CALLER: It's holly dot baker at maplewood dot com.
+[1:17] AGENT : Got it. You're with Maplewood Capital. What's the best email address for the meeting details?
+[1:39] CALLER: Yes, that's correct.
+[1:39] AGENT : Let me spell that back. Holly.baker@maplewood.com. Did I get it right?
+[1:50] AGENT : Give me a second. Just saving those details.
+[1:56] CALLER: I'm pretty flexible, but mornings next week work well for me. Can you tell me what times are open then?
+[1:56] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:12] AGENT : Absolutely. What time zone are you in?
+[2:17] CALLER: I'm in Central time.
+[2:40] AGENT : Let me see what times are open. I found three morning options next week, Wednesday at 03:30, four, or 04:30PM central. Each is thirty minutes. Which works best?
+[2:51] CALLER: I'm looking for a morning slot, if that's possible.
+[2:58] AGENT : Hey. I'm sorry.
+[3:14] CALLER: Alright, let's go with three thirty PM central on Wednesday.
+[3:16] AGENT : Let me see what times are open. I found afternoon availability Wednesday at 03:30, 04:30, or 5PM central. Each slot is thirty minutes. Which works best?
+[3:19] CALLER: Three thirty PM works for me.
+[3:39] CALLER: Thanks, that's all I needed for now. Have a good day.
+[3:39] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[3:57] AGENT : You're welcome, Holly. Have a great day. Reach out anytime if you need anything else.

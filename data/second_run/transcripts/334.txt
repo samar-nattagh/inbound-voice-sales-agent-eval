@@ -1,0 +1,20 @@
+Call 334 | Schedule meeting | name Medium | Time zone outside the US | Healthcare | Preventive maintenance plan
+Caller: Thanh Hoang    Objective: Hardware failures keep interrupting patient scheduling at your group of outpatient clinics, and as the IT and facilities coordinator you are considering Tarnwell. You want to book a meeting with someone from sales about the Preventive maintenance plan to catch problems before they reach patients. Your name is Thanh Hoang, which you say plainly; should the assistant get it wrong on repeating it back, you correct it and spell it out letter by letter.
+
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:19] CALLER (cut off): Great, thanks. I'd
+[0:24] CALLER: Great, thanks. I'd like to set up a meeting with your sales team to discuss preventive maintenance plans.
+[0:34] AGENT : Quick heads up. This call will be recorded.
+[0:48] CALLER: My name is Thanh Hoang.
+[0:49] AGENT : I'd be happy to set that up. Could I have your first and last name?
+[1:05] AGENT : Tan Hoang. T a n. h o a n g. Did I get that right?
+[1:05] CALLER: First name, T h a n h. H o a n g.
+[1:19] AGENT : Sorry, I heard Tang. T a n g?
+[1:22] CALLER (cut off): Okay, so
+[1:26] CALLER: No, T h a n h. There's an h after the t.
+[1:35] AGENT : T h a n. And Hoang, h o a n g. Is that right?
+[1:37] CALLER: No, it's Thanh Hoang. T h a n h. H o a n g.
+[1:55] AGENT : Let me try that again. T a n h. H o a n g. Is that correct?
+[1:58] CALLER (cut off): Oh,
+[2:02] CALLER: No, T h a n h. H o a n g.
+[2:21] AGENT : I'm sorry, I didn't quite catch that. Could you say that again?

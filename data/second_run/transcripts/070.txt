@@ -1,0 +1,28 @@
+Call 70 | Schedule meeting | name Medium | Time zone outside the US | Healthcare | Servers
+Caller: Divya Iyer    Objective: You are a senior systems engineer at a hospital group, and the servers hosting your patient records are aging and expensive to power, so you are considering Tarnwell. You want to book time with someone from sales to look at servers that keep those critical systems reliable while cutting the energy bill. You say your name, Divya Iyer, plainly; if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:12] CALLER: Hi, thanks. I'm looking to talk with someone from sales about upgrading our servers for better reliability and lower energy costs.
+[0:12] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:30] AGENT : Quick heads up. This call will be recorded.
+[0:43] CALLER: Sure, it's Divya Iyer.
+[0:43] AGENT : I'd be happy to set that up. Could I have your first and last name?
+[0:57] AGENT : Okay, so that's Divya Iyer. D i v y a. i y e r. Is that right?
+[0:57] CALLER: Right, thanks.
+[1:07] CALLER: It's Copperfield Clinics.
+[1:07] AGENT : And what organization are you with?
+[1:20] CALLER: Use divya dot iyer at copperfield dot com.
+[1:20] AGENT : So you're with Copperfield Clinics. Can I get your email?
+[1:48] AGENT : Let me read that back. D i v y a dot i y e r@copperfield.com. Is that right?
+[1:48] CALLER: That's it, yes.
+[2:08] CALLER: Could you check what's open in India time?
+[2:08] AGENT : Thanks. Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:20] AGENT : Sorry, these are pretty
+[2:35] CALLER: Could you look for something earlier in the day?
+[2:35] AGENT : late for you. Wednesday, 9 PM, 9:30PM or 10 PM. Should I check for something closer to midday?
+[2:48] AGENT : Let me check another day.
+[2:59] AGENT : Monday I can do 4 PM or 4:30PM. Both are thirty minutes. Would either work?
+[2:59] CALLER: I'll go with 4 PM on Monday.
+[3:19] AGENT : Let me get that on the calendar for you. That's confirmed for Monday at 4 PM India time. Your invite's on the way.
+[3:27] AGENT : Is there anything else you need?
+[3:27] CALLER: No, that'll do it. Thanks.
+[3:39] AGENT : You're welcome. Have a good day.

@@ -1,0 +1,26 @@
+Call 140 | Research only | name Hard | No meeting | Healthcare | Servers
+Caller: Despina Georgiou    Objective: You are a data center architect at a health system, and you are considering Tarnwell as you plan a server refresh that has to be both reliable and energy efficient. For now you only want to get to know Tarnwell and what its servers offer, and you are not ready to commit to anything. When the assistant asks for your name, you say Despina Georgiou once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:13] CALLER: Hi, thanks. I'm just starting to look at Tarnwell for a data center refresh, and I wanted to learn more about your servers, especially around energy efficiency and reliability.
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:33] AGENT : Quick heads up. This call will be recorded.
+[0:33] CALLER (cut off): That's
+[0:40] AGENT : Tarnwell servers help reduce energy consumption while maintaining enterprise grade reliability for data and
+[0:52] AGENT : Yeah. I'm here. Tarnwell servers deliver strong performance with substantially lower energy use and enterprise grade reliability.
+[0:55] AGENT : Wanna schedule a meeting with sales to see how this works?
+[0:55] CALLER: Um, not just yet. I'm mostly doing early research, so I'd appreciate any details you can share now about your approach to energy savings.
+[1:21] AGENT : Tarnwell builds efficiency into its servers and power management, helping organizations cut energy use while preserving enterprise grade reliability. What workloads are you planning to refresh?
+[1:22] CALLER: Yeah, so, we're a health system, so it's a mix of electronic medical records, imaging, and some analytics workloads.
+[1:46] AGENT : That mix is a strong fit. Tarnwell helps health systems run data intensive workloads with dramatically lower energy use. While maintaining reliable performance.
+[1:48] CALLER: For us, it's really a balance between reliability and energy efficiency.
+[1:49] AGENT : What matters most in your refresh?
+[2:16] AGENT : Tarnwell balances reliability and efficiency through intelligent power management, helping health systems reduce energy waste without compromising critical workloads. Would a brief evaluation with sales be useful?
+[2:34] AGENT : Right. That balance is exactly where Tarnwell helps. Reducing energy waste while supporting reliable, data intensive health care workloads. Would a brief evaluation with sales help?
+[2:49] AGENT : Oh, absolutely. Tarnwell sustainability approach helps reduce energy use while maintaining reliable performance for critical health care workloads.
+[2:50] CALLER: Great. Can you send me any product sheets or case studies about your servers and energy reductions?
+[3:07] AGENT : Let me look that up for you. One minute.
+[3:17] AGENT : I can't send materials directly, but Tarnwell can share server information and a documented example showing a 35% energy reduction. Would you like a sales walk through?
+[3:17] CALLER: No, just the information by email for now, please.
+[3:34] AGENT : I can email product information.
+[3:35] CALLER (cut off): Okay. What do
+[3:36] AGENT : What's your full name?

@@ -1,0 +1,30 @@
+Call 452 | Schedule meeting | name Hard | Rough window, asks what's open | Manufacturing | Priority Care program
+Caller: Zeynep Yilmaz    Objective: You are a sustainability and facilities technology manager at a plastics manufacturer, and you are considering Tarnwell for the Priority Care program as part of your push to cut energy use across the plant. You would like to schedule a meeting with someone from sales to find out what the program involves. When the assistant asks for your name, you say Zeynep Yilmaz once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:17] CALLER: Hi, I'd like to schedule a meeting with someone from sales to discuss the Priority Care program.
+[0:17] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:39] AGENT : Quick heads up. This call will be recorded.
+[0:48] CALLER: Zeynep Yilmaz.
+[0:49] AGENT : I'd be happy to set that up. What's your full name?
+[1:07] AGENT : Okay, so that's Zayne Yilmaz. Z a y n e. y i l m a z. Did I get that right?
+[1:14] CALLER (cut off): It's Z e
+[1:17] CALLER: It's Z e y n e p.
+[1:33] CALLER: Right, thanks.
+[1:35] AGENT : Thanks for correcting me. Zeynep Yilmaz. Z e y n e p. y i l m a z. Is that right?
+[1:43] AGENT : What's the name of your organization?
+[1:47] CALLER (cut off): Sorry, can
+[1:50] CALLER: It's Maplewood Fabrication.
+[1:56] CALLER: Sure. Z y i l m a z at maplewood dot com.
+[1:56] AGENT : So you're with Maplewood Fabrication. Where should we email you?
+[2:10] AGENT : Okay. Z y
+[2:25] CALLER: Yes, that's right.
+[2:25] AGENT : i l m a z at m a p l e w o o d dot com. Is that right?
+[2:41] CALLER: What have you got around eleven or twelve? That's Mountain time.
+[2:41] AGENT : Give me a second. When would you like to meet?
+[3:05] AGENT : Let me see what times are open. I have a few in that window. Wednesday at 11 AM, 11:30 AM or 12:30 PM. Each is thirty minutes. Which works best?
+[3:05] CALLER: Let's take 12:30 PM, please.
+[3:21] AGENT : Let me get that on the calendar for you. That's confirmed for Wednesday
+[3:33] AGENT : at twelve thirty. You'll get an invite by email.
+[3:40] CALLER: Nothing else, thanks.
+[3:40] AGENT : Anything else I can do for you?
+[3:50] AGENT : You're very welcome.

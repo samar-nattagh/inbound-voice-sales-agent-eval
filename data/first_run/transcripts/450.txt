@@ -1,0 +1,30 @@
+Call 450 | Schedule meeting | name Medium | Specific day and time | Higher education | Priority Care program
+Caller: Ewa Dvorak    Objective: Server rooms are scattered across departments on your university campus, and as executive director of IT services you want to consolidate them into a more efficient footprint, which is why you are considering Tarnwell. You would like to arrange a meeting with someone from sales to discuss the Priority Care program. Your name is Ewa Dvorak, and you say it plainly unless the assistant repeats it back wrongly, in which case you correct it and spell it out letter by letter.
+
+[0:14] CALLER: Hi, thanks for taking my call. I'd like to set up a meeting with someone from sales to talk about your Priority Care program.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:29] AGENT : Quick heads up. This call will be recorded.
+[0:34] CALLER: Sure, my name is Ewa Dvorak.
+[0:34] AGENT : I'd be glad to help arrange that. May I have your full name?
+[0:51] CALLER: The first name is E w a.
+[0:53] AGENT : Great. I'll help arrange that. Let me spell that back. I w a d v o r a k. Did I get that right?
+[0:55] CALLER: Yes, that's right now.
+[1:10] CALLER: Yes, that's correct.
+[1:12] AGENT : Thanks for clarifying. Let me spell that back. E w a v o r a k. Is that correct?
+[1:12] CALLER: Yes, you got it right.
+[1:19] AGENT : Thank
+[1:23] AGENT : Zeva. What company should I associate with your meeting request?
+[1:24] CALLER: It's Larkspur Institute.
+[1:38] CALLER: You can use ewa at larkspur dot e d u.
+[1:38] AGENT : Perfect. You work at Larkspur Institute. What email should we use for your meeting request?
+[2:00] AGENT : Let me spell that back. Ewa@larkspur dot e d u. Is that correct?
+[2:00] CALLER: Yes, that's correct.
+[2:12] AGENT : Give me a second. Just saving those details.
+[2:21] CALLER: Yes, I was hoping for next Tuesday at ten in the morning, Central time.
+[2:22] AGENT : Do you have a day and time in mind? Would you like me to find the next available slot?
+[2:44] CALLER: Alright, let's go with five PM on Wednesday, Central time.
+[2:45] AGENT : Let me see what times are open. I found three thirty minute options on Wednesday. 04:30, five, or 05:30PM central. Which works best?
+[2:48] CALLER: Five PM is best for me.
+[3:09] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[3:09] CALLER: That's all for now, thank you. I'll look out for the invite.
+[3:28] AGENT : You're very welcome, Ava. I hope the conversation goes well. I hear whenever you need us.

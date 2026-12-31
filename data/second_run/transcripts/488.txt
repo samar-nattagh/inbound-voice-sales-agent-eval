@@ -1,0 +1,28 @@
+Call 488 | Talk to sales immediately | name Medium | Specific day and time | Manufacturing | Servers
+Caller: Aiko Yamamoto    Objective: You are the chief information officer of an industrial manufacturer, and you are considering Tarnwell because the servers running your production control systems are driving up your energy costs. You want to get a sales rep on the phone right away to ask about servers that cut power use without sacrificing performance. Aiko Yamamoto is your name, and you say it plainly; only if the assistant gets it wrong on the read-back do you correct it and spell it out letter by letter.
+
+[0:18] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:20] CALLER: Hi, thanks for taking my call. I'd like to talk to a sales rep as soon as possible about energy-efficient servers for our production control systems.
+[0:38] AGENT : Quick heads up. This call will be recorded.
+[0:49] AGENT : I can help you reach the sales team. May I have your full name?
+[0:53] CALLER: Yeah. Aiko Yamamoto.
+[1:00] AGENT : I heard
+[1:11] CALLER: That's it, yes.
+[1:11] AGENT : Aiko Yamamoto. A i k o. y a m a m o t o. Is that right?
+[1:19] AGENT : What's the name of your organization?
+[1:21] CALLER: It's Alder Fabrication.
+[1:32] AGENT : So you're with Alder Fabrication. What's the best email address for you?
+[1:32] CALLER (cut off): Use A i
+[1:32] CALLER: Use A i k o dot y a m a m o t o at alder dot com.
+[2:02] CALLER: Yes, that's right.
+[2:06] AGENT : Let me read that back. A i k o dot y a m a m o t o at a l d e r dot com. Is that right?
+[2:14] AGENT : Give me a second.
+[2:33] CALLER: How about Thursday at 10 AM? That's Central time.
+[2:33] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:50] CALLER: Yep, you have it.
+[2:50] AGENT : Thursday at 10 AM is open for thirty minutes. Should I book that?
+[3:00] AGENT : Let me get that on the calendar for you.
+[3:12] AGENT : You're all set for Thursday at 10 AM Central time. Look for an email with the invite.
+[3:20] CALLER: I think that covers it. Thank you.
+[3:20] AGENT : Anything else I can do for you?
+[3:33] AGENT : You're welcome, Aiko. Take care.

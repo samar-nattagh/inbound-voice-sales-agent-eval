@@ -1,0 +1,33 @@
+Call 112 | Schedule meeting | name Easy | Outside business hours | Healthcare | SummitLink Router
+Caller: Sara Green    Objective: You are Sara Green, the technology manager for a group of community clinics, and you are considering Tarnwell because you are opening new locations and want a network that can grow without adding much to the energy bill. You would like to book a meeting with someone from sales about the SummitLink Router. When the assistant asks for your name, you say it once, plainly.
+
+[0:19] CALLER: Hi, I wanted to see about booking a meeting with someone from sales to talk about the SummitLink router.
+[0:19] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:33] CALLER (cut off): That's fine,
+[0:34] AGENT : Quick heads up. This call will be recorded.
+[0:40] AGENT : I can help with that. May I have your full name? May I have your full name?
+[0:40] CALLER: Sara Green.
+[0:49] CALLER (cut off): It's actually Sara,
+[0:55] AGENT : Great, Sarah. Let me spell that back. S a r a h
+[1:02] CALLER: No, it's s a r a. Just those four letters.
+[1:04] AGENT : Let me spell the complete name back. S a r a h. What's your last name?
+[1:06] CALLER: Green.
+[1:21] CALLER: I'm with Eastgate Health.
+[1:21] AGENT : Got it. Your full name is s a r a g r e e n. What company are you with?
+[1:31] CALLER: That's right.
+[1:33] CALLER: Sure, it's s a r a, at, e a s t g a t e, dot, c o m.
+[1:33] AGENT : Got it. You're with Eastgate Health. What's your email address?
+[1:49] AGENT : Give me a second. Just saving those details.
+[1:54] CALLER: Could I do Sunday evening, around 7PM?
+[1:56] AGENT : Do you have a day and time in mind, or should I find the next available slot? What time zone are you in?
+[1:58] CALLER: Eastern time zone.
+[2:05] AGENT : Sure.
+[2:20] CALLER: Okay, what other options do you have outside of normal business hours?
+[2:22] AGENT : Let me see what times are open. Sunday evening isn't available. I found Thursday at six thirty PM or Friday at 12:30 or 01:30PM eastern. Which works best?
+[2:26] CALLER: Actually, I was hoping for something after 6PM on a weekday, or maybe early morning.
+[2:34] AGENT : I can check e
+[2:44] AGENT : Let me see what times are open.
+[2:55] AGENT : I found Thursday at 06:30PM, or Friday at 12:30 or 01:30PM eastern. Each slot is thirty minutes. Which works best?
+[2:55] CALLER: Thursday at six thirty PM would work for me.
+[3:10] AGENT : Let me get that on the calendar for you.
+[3:14] AGENT : Perfect. You're all set. The meeting invite is

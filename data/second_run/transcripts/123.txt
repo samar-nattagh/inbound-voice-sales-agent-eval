@@ -1,0 +1,19 @@
+Call 123 | Talk to sales immediately | name Hard | Time zone outside the US | Higher education | Priority Care program
+Caller: Eleni Papadopoulos    Objective: Your technology budget is tight, and as dean of technology services at a college you are considering Tarnwell as a way to get more performance out of every dollar and every kilowatt. Curious about the Priority Care program, you want to be connected to a sales rep right away. When the assistant asks for your name, you say Eleni Papadopoulos once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:12] CALLER: Hi, thanks for taking my call. I'd like to talk with a sales rep about your Priority Care program.
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:34] AGENT : Quick heads up. This call will be recorded.
+[0:47] CALLER: Sure. Eleni Papadopoulos.
+[0:48] AGENT : Happy to connect you with sales. Could I have your first and last name?
+[1:09] AGENT : Got it, that's Eleni Papadopulos. E l e n i. p a p a d o p u l o s. Did I get that right?
+[1:09] CALLER: Just the last name. P a p a d o p o u l o s.
+[1:32] CALLER: Yes, that's right.
+[1:32] AGENT : So I have Eleni, E l e n i. And Papadopoulos, P a p a d o p o u l o s. Is that right?
+[1:42] CALLER: I'd rather leave that off. Can you book it without the company?
+[1:42] AGENT : Thanks. What company are you with?
+[2:04] AGENT : I need that to book your meeting with the right person. Can you share the name of your organization?
+[2:05] CALLER: I'd prefer not to give that out. I'll check with our team first.
+[2:27] AGENT : No problem. I can't book a meeting without it, but I'm happy to answer questions about the Priority Care program if that helps?
+[2:33] CALLER: No, that'll do it. Thanks.
+[2:42] AGENT : You're very welcome.

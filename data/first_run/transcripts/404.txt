@@ -1,0 +1,29 @@
+Call 404 | Schedule meeting | name Easy | Specific day and time | Higher education | SummitLink Router
+Caller: Chris Hall    Objective: As the telecommunications manager at a university adding a satellite campus, you need its connection to the main campus to stay dependable for students and staff, so you are considering Tarnwell. You would like to book a meeting with someone from sales about the SummitLink Router. You say Chris Hall just once, in a plain voice, when giving your name.
+
+[0:14] CALLER: Hi, I'd like to schedule a meeting with someone from your sales team to talk about the SummitLink router.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:31] AGENT : Quick heads up. This call will be recorded.
+[0:33] CALLER: That sounds good.
+[0:34] AGENT : I'd be glad to arrange that. May I have your full name?
+[0:35] CALLER: Chris Hall.
+[0:49] AGENT : Let me spell that back. C h r I s h a l l. Is that correct?
+[0:49] CALLER: Yes, that's right.
+[1:00] AGENT : Great, Chris. To book this, what company are you with?
+[1:00] CALLER: Oakmont University.
+[1:19] CALLER: chris dot hall at oakmont dot e d u.
+[1:19] AGENT : Perfect. You work at Oakmont University. What email should we use for the meeting?
+[1:43] CALLER: Yes, that's correct.
+[1:43] AGENT : Let me spell that back. Chris.hall.@oakmont dot e d u. Is that correct?
+[1:56] AGENT : Give me a second. Just saving those details.
+[2:02] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:02] CALLER: Yeah, I was hoping for next Tuesday at 10 a.m.
+[2:15] CALLER: Pacific time.
+[2:15] AGENT : And what time zone are you in?
+[2:36] CALLER: Okay, can I take the Wednesday at two thirty slot?
+[2:37] AGENT : Let me see what times are open. I found Wednesday at 02:30, 03:30, or 4PM Pacific Time. Each slot is thirty minutes. Which works best?
+[2:40] CALLER: Two thirty on Wednesday works for me.
+[2:53] AGENT : Let me get that on the calendar for you.
+[3:01] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[3:01] CALLER: No, that's all I needed today.
+[3:15] AGENT : Thanks for your time today, Chris. Have a great day.

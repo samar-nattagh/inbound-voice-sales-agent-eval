@@ -1,0 +1,28 @@
+Call 266 | Schedule meeting | name Medium | Rough window, asks what's open | Higher education | Guided Installation
+Caller: Eunji Yoon    Objective: You are the technology planning manager for a new science building at a university, and you are looking into Tarnwell to get its computing infrastructure deployed efficiently and sustainably. Your goal for the call is to get a meeting booked with someone from sales to discuss Guided Installation. Your name is Eunji Yoon, which you say plainly; if the assistant's read-back is wrong, you correct it and spell it out letter by letter.
+
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:15] CALLER: Hi, thanks. I'd like to schedule a meeting with someone from your sales team to discuss guided installation options for a new science building we're planning.
+[0:36] CALLER: Sure, it's Eunji Yoon.
+[0:37] AGENT : Absolutely. I can help arrange that. May I have your full name?
+[0:53] AGENT : Absolutely. I'd be glad to help arrange that. Let me spell it back once you share your full name.
+[0:54] CALLER: It's Eunji Yoon. E-U-N-J-I and then Y-O-O-N.
+[1:14] CALLER: Yes, that's correct.
+[1:14] AGENT : Let me spell that back. E u n j I y o o n. Is that correct?
+[1:24] CALLER: It's actually Eunji, not Anji. The company is Cedarbrook Institute.
+[1:25] AGENT : Great, Anji. What company will you be representing?
+[1:43] AGENT : Thanks for correcting me. Let me spell it back. U n j I y o o n. Is that right?
+[1:43] CALLER: Yes, that's right.
+[1:56] CALLER: Sure, it's e u n j i y at cedarbrook dot e d u.
+[1:56] AGENT : Perfect. You work at Cedar Brook Institute. What email address should we use to arrange the meeting?
+[2:22] AGENT : Let me spell that back. Eunjiy@cedarbrook.edu. Is that correct?
+[2:22] CALLER: Yes, that's correct.
+[2:36] AGENT : Give me a second. Just saving those details.
+[2:41] CALLER: I'm looking for something next week, preferably in the afternoon, Eastern time. Can you tell me what slots are open then?
+[2:41] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[3:11] AGENT : Let me see what times are open. I found Thursday at 06:30PM or Friday at 01:30 or 2PM eastern. Each slot is thirty minutes. Which works best?
+[3:11] CALLER: Friday at two p m works best for me.
+[3:25] AGENT : Let me get that on the calendar for you.
+[3:33] CALLER: No, that's all for now. Have a good day.
+[3:33] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[3:49] AGENT : Thanks, Angie. Have a great day, and we look forward to the conversation.

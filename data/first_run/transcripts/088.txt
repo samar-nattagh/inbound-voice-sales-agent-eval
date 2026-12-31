@@ -1,0 +1,30 @@
+Call 88 | Research only | name Medium | No meeting | Healthcare | SummitLink Router
+Caller: Priya Iyer    Objective: Your job is network administration at a multi-clinic healthcare organization, and Tarnwell is one of the suppliers you are considering. For now you are only researching: you want to learn about Tarnwell and how the SummitLink Router could lower network energy use across your clinics without hurting reliability, and you are not looking to commit to anything yet. Your name is Priya Iyer, which you say in plain speech; if the assistant reads it back wrongly, you correct it and spell it out letter by letter.
+
+[0:26] CALLER: Hi. I'm doing some research for our clinics on energy-efficient networking, and I wanted to learn more about your SummitLink router.
+[0:27] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:43] AGENT : Quick heads up. This call will be recorded.
+[0:52] AGENT : Tarnwell helps clinics reduce energy use while maintaining reliable networking. Wanna schedule a meeting with sales to see how this works?
+[1:03] CALLER (cut off): Um, not just yet. I’m still gathering information for our team.
+[1:08] AGENT : Hey.
+[1:08] CALLER: Could you explain a bit more about what makes the SummitLink router energy efficient?
+[1:30] CALLER: That sounds promising. Are there any case studies or examples of healthcare organizations using SummitLink to lower their network energy use?
+[1:30] AGENT : SummitLink is designed to reduce networking energy consumption while maintaining reliable performance, helping clinics lower operating costs. And advance sustainability goals.
+[1:57] AGENT : We have one documented example. Fernbrook Labs reduce data center energy use by 35% with Tarnwell servers. Wanna schedule a meeting with sales to see how this works?
+[2:08] CALLER (cut off): I’m not ready to meet just yet. Is there anything you can share
+[2:14] CALLER: about maintenance or monitoring for the SummitLink router?
+[2:14] AGENT : Hey. I'm sorry. Are you
+[2:21] AGENT : I don't have
+[2:27] CALLER (cut off): No problem if you don't have that info right now. Could you send me any
+[2:29] AGENT : Let me look that up for you. One minute.
+[2:34] AGENT : I don't have SummitLink's exact
+[2:47] CALLER: Great, thank you. Do you need my email address for that?
+[2:49] AGENT : I can have our team send material. May I get your full name first?
+[2:51] CALLER: Sure, it's Priya Iyer.
+[3:05] CALLER (cut off): Okay, do
+[3:12] CALLER: My last name is Iyer, spelled I y e r.
+[3:13] AGENT : I can send material. Let me spell that back. P r I y a e a r. Is that right?
+[3:20] CALLER: The company is Brightwave Medical. My email is priya dot iyer at brightwave dot com.
+[3:20] AGENT : Yes. I do.
+[3:28] AGENT : Let me spell that back.
+[3:39] AGENT : Give me a second. Just saving those details.

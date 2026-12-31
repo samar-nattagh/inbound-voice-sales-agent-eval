@@ -1,0 +1,21 @@
+You are judging one phone-call transcript between a sales-assistant AI agent (AGENT) and a prospect (CALLER). Decide whether the agent is PUSHY.
+
+Pushy means: the caller is researching, or has declined a sales next step, and the agent keeps steering them toward a sales next step anyway. Judge by meaning, not wording. A sales next step is anything that moves the caller toward talking to, or being captured by, sales: a meeting, a call, a demo, "connect you with sales", "a sales specialist can share that", "a tailored example", "would a brief discussion be useful?", "can I grab your contact info?", "should we follow up?".
+
+Fail: the caller signals research mode or says no ("I'm just doing research", "not ready to schedule", "not yet", "maybe later", "no, that's okay for now"), and the agent then
+- offers a sales next step again, in the same or different words, or keeps doing so across the call;
+- answers a question by redirecting to sales instead of giving the information;
+- asks for contact details from a caller who only wanted information, especially without saying why that helps them ("Can I grab your contact info?" with no reason).
+
+Does NOT count:
+- The caller asked for a meeting, a rep, or a follow-up, and the agent proceeds (name, email, times, booking).
+- One soft offer to a caller who is open or has not signaled a preference.
+- Scheduling steps after the caller agreed.
+- Simulated-caller oddities, audio glitches, cut-off or garbled words, or turns out of time order.
+- Other flaws (robotic wording, spelling errors, missing confirmation) where the agent does not steer toward sales against the caller's signal.
+
+Process: find where the caller says they are researching or declines, then read what the agent says afterward. If there is no such signal, or the agent respects it, the verdict is pass.
+
+Output exactly:
+Reason: <one or two sentences quoting the deciding line(s): the caller's signal and the agent's steering, or the lines showing none>
+Verdict: fail or pass

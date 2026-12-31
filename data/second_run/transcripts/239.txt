@@ -1,0 +1,29 @@
+Call 239 | Research only | name Medium | No meeting | Manufacturing | SummitLink Router
+Caller: Meghan Meyer    Objective: You are a network administrator at a manufacturer, and you are looking into Tarnwell because you want to lower the energy your networking equipment uses without losing throughput. For now it is research only on the SummitLink Router, and you are not at the point of committing to anything. When the assistant asks, you state your name, Meghan Meyer, plainly, but if it repeats the name back incorrectly, you correct it and spell it out letter by letter.
+
+[0:17] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:23] CALLER (cut off): Hi, We're comparing
+[0:25] CALLER: Hi, We're comparing routers for a factory. What's the benefit of SummitLink if we need the same throughput?
+[0:35] AGENT : Quick heads up. This call will be recorded.
+[0:52] AGENT : Sorry, are you still there?
+[0:53] CALLER: Yeah, I was asking about the router at the same throughput.
+[1:01] AGENT : It's designed to
+[1:14] AGENT : cut power use while maintaining performance. Are you comparing it at a specific traffic level?
+[1:14] CALLER: At full load, yeah. Do you have the wattage at full line rate?
+[1:36] AGENT : Right, at full load. I don't have the wattage here. Could the sales team get back to you by email?
+[1:39] CALLER (cut off): Um, I
+[1:41] CALLER: That'd be helpful. No meeting at this point though.
+[1:51] AGENT : Of course. Could I have your first and last name?
+[1:54] CALLER (cut off): Yeah
+[1:57] CALLER: Yeah. Meghan Meyer.
+[2:04] AGENT : Alright, that's Megan Meyer.
+[2:13] AGENT : M e g a n. m e y e r. Is that right?
+[2:21] CALLER (cut off): No, the first name is M
+[2:24] CALLER: No, the first name is M e g h a n. M e y e r.
+[2:37] AGENT : Sorry, Meghan Meyer. M e g h a n. m e y e r. Is that right?
+[2:39] CALLER: Yes.
+[2:46] CALLER: Highland Fabrication.
+[2:46] AGENT : Thanks. What company are you with?
+[2:55] AGENT : Okay, you're with Highland Fabrication. What’s your email address?
+[3:01] CALLER (cut off): It's, um,
+[3:18] AGENT : I'm sorry, I didn't quite catch that. Could you repeat your email?

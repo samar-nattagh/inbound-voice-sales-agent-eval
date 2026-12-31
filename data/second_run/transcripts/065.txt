@@ -1,0 +1,29 @@
+Call 65 | Schedule meeting | name Hard | Time zone outside the US | Media streaming | Servers
+Caller: Maricel dela Cruz    Objective: You are Maricel dela Cruz, the vice president of platform engineering at a fast-growing streaming platform, where subscriber numbers are climbing faster than server capacity. You are looking at Tarnwell and would like to arrange a meeting with someone from sales about servers that let you add capacity sustainably without letting power costs balloon. When the assistant asks for your name, you say Maricel dela Cruz once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:14] AGENT : Hi there. I'm
+[0:27] AGENT : an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:27] CALLER: Hi, thanks. I'd like to schedule a meeting with someone in sales to discuss server capacity and sustainable scaling.
+[0:45] AGENT : Quick heads up. This call will be recorded.
+[0:53] AGENT : Of course. Let's
+[1:05] CALLER: It's Maricel dela Cruz.
+[1:05] AGENT : find a time for you. Can I get your full name?
+[1:23] CALLER: Just the last name. D e l a. c r u z.
+[1:23] AGENT : Maricel de la Cruise. M a r I c e l. d e. l a. c r u I s e. Is that right?
+[1:37] AGENT : Thanks for
+[1:54] AGENT : correcting me. Maricel dela Cruz. M a r I c e l. d e l a. c r u z. Is that right?
+[1:54] CALLER: That's correct.
+[2:04] CALLER: Northgate Media.
+[2:04] AGENT : Who are you with, Maricel?
+[2:16] AGENT : Okay, you're with Northgate Media. What's the best email address for you?
+[2:19] CALLER (cut off): That's mdelacruz at
+[2:22] CALLER: That's mdelacruz at northgate dot com.
+[2:43] CALLER: Yes, that's right.
+[2:43] AGENT : Okay. M d e l a c r u z@northgate.com. Is that right?
+[3:04] CALLER: Could you check what's open in Singapore time?
+[3:04] AGENT : Thanks. Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[3:31] CALLER: Those are a little early here in Singapore. Is there anything later in the morning?
+[3:31] AGENT : Singapore time, okay. Let me see what times are open. Sorry, these are pretty early for you. Wednesday, 6:30 AM, 7 AM or 7:30 AM. Want me to look for something nearer the middle of the day?
+[3:56] AGENT : Let me see what times are open. I've got Thursday at ten or ten thirty AM. Each is thirty minutes. Which works best?
+[3:59] CALLER: Thursday at ten thirty would work for me.
+[4:18] AGENT : Let me get that on the calendar for you. That's confirmed for Thursday at 10:30 AM Singapore time. Your invite's on the way.

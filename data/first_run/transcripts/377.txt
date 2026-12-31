@@ -1,0 +1,23 @@
+Call 377 | Schedule meeting | name Easy | Rough window, asks what's open | Media streaming | Servers
+Caller: Sam Cole    Objective: Your servers strain whenever a popular show drops, and as the engineering lead at a streaming startup you are considering Tarnwell. You would like to set up a meeting with someone from sales to talk about servers that keep streams running reliably during viewing spikes without driving up power costs. When the assistant asks, you say your name, Sam Cole, once and plainly.
+
+[0:14] CALLER: Hey, thanks. I'd like to set up a meeting with someone from sales to talk about servers that can handle streaming spikes without driving up our power costs.
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:34] CALLER: Yeah, it's Sam Cole.
+[0:35] AGENT : Absolutely. We can arrange that. Could I get your full name, please?
+[0:48] CALLER: Yeah, that's right.
+[0:48] AGENT : Let me spell that back. S a m c o l e. Is that correct?
+[0:58] AGENT : Great, Sam. What company are you with?
+[1:04] CALLER: I'm with Riverbend Media.
+[1:17] AGENT : Got it. You're with Riverbend Media. What's the best email address for your meeting invitation?
+[1:17] CALLER: Sure, it's sam dot cole at riverbend dot com.
+[1:42] AGENT : Let me spell that back. Sam.cole@riverbend dot c o m. Is that correct?
+[1:42] CALLER: Yeah, that's correct.
+[1:53] AGENT : Give me a second. Just saving those details.
+[1:59] CALLER: I'm pretty flexible, but afternoons work best for me, Eastern time. What do you have open then?
+[1:59] AGENT : Perfect, Sam. Do you have a day and time in mind, or should I find the next available slot?
+[2:16] AGENT : Let me see what times are open.
+[2:26] CALLER: Let's go with four thirty PM, Eastern time.
+[2:26] AGENT : I found December 17 at 4PM or 04:30PM or 5PM eastern. Each is thirty minutes. Which works best?
+[2:40] AGENT : Let me get that on the calendar for you.
+[2:49] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?

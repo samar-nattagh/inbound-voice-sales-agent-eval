@@ -1,0 +1,30 @@
+Call 309 | Research only | name Medium | No meeting | Media streaming | Preventive maintenance plan
+Caller: Aoife O'Brien    Objective: As the head of technical operations at a streaming company, you are considering Tarnwell, and your aim is to keep servers healthy through peak viewing periods without paying for emergency repairs. Today you are simply learning about the Preventive maintenance plan, and no decisions are being made. You give your name, Aoife O'Brien, plainly. If the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:13] CALLER: Hi. I'm just looking to learn a bit about your Preventive maintenance plan for servers.
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:26] AGENT : Quick heads up. This call will be recorded.
+[0:37] CALLER: Um, not right now. I'm just in research mode today.
+[0:37] AGENT : Our preventive maintenance helps protect data continuity and reduce energy waste across on premise and cloud environments. Wanna schedule a meeting with sales to see how this works?
+[0:51] CALLER: Sure, that's fine.
+[0:51] AGENT : No problem. Can I grab your contact info so we can follow-up when you're ready?
+[1:03] CALLER: It's Aoife O'Brien.
+[1:03] AGENT : Great. I'd be glad to help. What's your full name?
+[1:21] CALLER: Yes, that's correct. I'm with Westfield Studios.
+[1:21] AGENT : Let me spell that back. A o I f e o apostrophe b r I e n. What company are you with?
+[1:39] CALLER: It's aoife dot obrien at westfield dot com.
+[1:39] AGENT : Got it. You're with Westfield Studios. What's the best email address for follow-up?
+[2:06] AGENT : Let me spell that back. Oisa.oapostrophebrien@westfield. C o m. Is that correct?
+[2:07] CALLER: No, that's not right. I'll spell it again. a o i f e, period, o b r i e n, at, w e s t f i e l d, period, c o m.
+[2:46] CALLER: No, it's c o m at the end, not c m.
+[2:47] AGENT : Let me spell that back. Aoife.obrien@west f I e l d dot c o m. Is that correct?
+[2:49] CALLER: Yes, that's right now.
+[3:04] AGENT : Give me a second. Just saving those details.
+[3:11] CALLER: Oh, no meeting for now. I just wanted to learn about the maintenance plan today.
+[3:11] AGENT : Perfect. I have your details. Do you have a day and time in mind, or should I find the next available slot?
+[3:29] AGENT : No problem. Can I grab your contact info, we can follow-up when you're ready?
+[3:34] CALLER: Could you tell me a bit more about what the Preventive maintenance plan actually covers?
+[3:58] AGENT : It helps prevent data loss and support business continuity through proactive protection for both on premise and cloud environments.
+[4:01] AGENT : Wanna schedule a meeting with sales to see how this works?
+[4:12] CALLER (cut off): Not right now, but, um, can you send me something by email with
+[4:19] AGENT : Hey. I'm sorry. Are you still there?

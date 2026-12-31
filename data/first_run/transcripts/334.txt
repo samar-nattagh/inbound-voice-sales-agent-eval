@@ -1,0 +1,27 @@
+Call 334 | Schedule meeting | name Medium | Time zone outside the US | Healthcare | Preventive maintenance plan
+Caller: Thanh Hoang    Objective: Hardware failures keep interrupting patient scheduling at your group of outpatient clinics, and as the IT and facilities coordinator you are considering Tarnwell. You want to book a meeting with someone from sales about the Preventive maintenance plan to catch problems before they reach patients. Your name is Thanh Hoang, which you say plainly; should the assistant get it wrong on repeating it back, you correct it and spell it out letter by letter.
+
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:13] CALLER: Hi, I'd like to book a meeting with your sales team to talk about preventive maintenance plans.
+[0:27] AGENT : Quick heads up. This call will be recorded.
+[0:32] CALLER: Sure, it's Thanh Hoang.
+[0:32] AGENT : Absolutely. I can help arrange that. May I have your full name?
+[0:46] AGENT : Let me spell that back. V a n h u a n g.
+[0:47] CALLER: No, it's Thanh Hoang. T h a n h. H o a n g.
+[0:47] AGENT : What company are you with?
+[1:08] CALLER: That's my full name, Thanh Hoang.
+[1:08] AGENT : Let me spell that back. T h a n h h o a n g. Is that your full name, or should I include a last name?
+[1:14] AGENT : Let me spell that back. T h
+[1:25] AGENT : Let me spell that back. S a n j u a n.
+[1:26] CALLER: No, it's Thanh Hoang. T h a n h. H o a n g.
+[1:27] AGENT : What company are you with?
+[1:45] AGENT : Thanks for clarifying. Let me spell that back. B e n h u a n g.
+[1:45] CALLER (cut off): No,
+[1:48] AGENT : What company are you with?
+[2:02] AGENT : No problem. Let's get your name right first. What's your full name?
+[2:07] CALLER: Thanh Hoang. T h a n h. H o a n g.
+[2:30] CALLER: No, that's not right. T h a n h. H o a n g.
+[2:32] AGENT : Let me spell that back. T I a n h w a n. T h a n h h o a n g. Is that correct?
+[2:34] CALLER: No, that's still not correct. It's T h a n h. H o a n g.
+[2:56] AGENT : Let me spell that back. T h a n h h o a n g.
+[2:58] AGENT : Is that your complete name?

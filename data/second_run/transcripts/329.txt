@@ -1,0 +1,27 @@
+Call 329 | Talk to sales immediately | name Easy | Time zone outside the US | Media streaming | Priority Care program
+Caller: Anna Hall    Objective: A surge in subscribers has the fast-growing streaming startup where you are chief operating officer looking to expand capacity without letting energy costs run away, and you are considering Tarnwell. You want to be put through to a sales rep right now to hear what the Priority Care program offers. Your name is Anna Hall; you say it just once, in a plain, clear voice.
+
+[0:23] AGENT : Hi there. I'm an
+[0:35] CALLER: Great, thanks. um, I'd like to speak with a sales rep about the Priority Care program.
+[0:35] AGENT : AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:56] AGENT : Quick heads up. This call will be recorded.
+[1:04] AGENT : I can help you reach
+[1:14] AGENT : the sales team. Can I get your full name?
+[1:14] CALLER: Yeah. Anna Hall. I'm with Silverline Media.
+[1:31] AGENT : So I have Anna Hall. A n n a. h a l l. Is that right?
+[1:34] CALLER (cut off): That's
+[1:37] CALLER: That's it, yes.
+[1:45] AGENT : Okay, you're with Silverline Media. Can I get your email?
+[1:47] CALLER: Sure. A n n a h at silverline dot com.
+[2:10] CALLER: Yes.
+[2:10] AGENT : I have A n n a h at s i l v e r l i n e dot com. Is that right?
+[2:37] AGENT : Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:39] CALLER: Can you give me the first few times in Singapore time?
+[3:08] CALLER: Just checking, is that in Singapore time?
+[3:08] AGENT : Singapore time, okay. Let me see what times are open. Sorry, these are pretty early for you. Friday, 6:30 AM, 7 AM or 7:30 AM. Want me to look for something nearer the middle of the day?
+[3:21] CALLER: Let's take 7 AM.
+[3:22] AGENT : Yes, those are your local times.
+[3:42] AGENT : Let me get that on the calendar for you. I've got you down for Friday at seven. Look for an email with the invite.
+[3:48] CALLER: I think that covers it. Thank you.
+[3:48] AGENT : Anything else I can do for you?
+[4:02] AGENT : You're welcome, Anna. Take care.

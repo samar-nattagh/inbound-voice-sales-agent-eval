@@ -1,0 +1,30 @@
+Call 49 | Talk to sales immediately | name Medium | Outside business hours | Manufacturing | Preventive maintenance plan
+Caller: Mei Chen    Objective: You are Mei Chen, the plant IT manager at a manufacturer, and you are considering Tarnwell because unplanned downtime on the production line is something you cannot afford. You want a sales rep on the line right away to discuss the Preventive maintenance plan. You say your name plainly, and if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:19] AGENT : Hi there.
+[0:32] AGENT : I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:34] CALLER: Great, thanks. I need to speak with a sales rep about your Preventive maintenance plan as soon as you can.
+[0:54] AGENT : Quick heads up. This call will be recorded.
+[1:02] AGENT : Happy to connect you with sales. Can I get your full name?
+[1:02] CALLER: Sure. Mei Chen.
+[1:18] AGENT : Okay, so that's Mei Chen. M e i. c h e n. Is that right?
+[1:18] CALLER: Yep, you have it.
+[1:30] CALLER: Ironwood Manufacturing.
+[1:30] AGENT : And what organization are you with?
+[1:40] CALLER: It's M c h e n at ironwood dot com.
+[1:40] AGENT : And you're with Ironwood Manufacturing. Can I get your email?
+[1:52] AGENT : M c
+[2:03] AGENT : h i n at i r o n w o o d dot com. Is that right?
+[2:07] CALLER: No, before the at it's M c h e n.
+[2:27] CALLER: That's it, yes.
+[2:27] AGENT : Okay. M c h e n at i r o n w o o d dot com. Is that right?
+[2:52] AGENT : Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:56] CALLER: Could we do Sunday evening, around eight?
+[3:11] AGENT : We normally meet during business hours on weekdays. Which weekday could you do?
+[3:15] CALLER (cut off): Yeah,
+[3:17] CALLER: Friday might work, later in the day. I'm in Central time.
+[3:34] CALLER: I'll go with 5:30 PM, please.
+[3:34] AGENT : Central time, okay. Let me see what times are open. Friday, 5:30PM, 6 PM or 6:30PM. Should I check for something closer to midday?
+[3:58] AGENT : Let me get that on the calendar for you. I've got you down for Friday at 5:30PM Central time. Your invite's on the way.
+[4:04] CALLER: That's all I needed, thank you.
+[4:04] AGENT : Is there anything else you need?

@@ -1,0 +1,30 @@
+Call 120 | Schedule meeting | name Medium | Next available slot | Media streaming | Preventive maintenance plan
+Caller: Salma Aziz    Objective: Big premiere nights are what worry you most as the site reliability engineering manager at a video streaming service, since any buffering or outage shows immediately, and you are weighing Tarnwell as a vendor. Your reason for calling is to book a meeting with a sales representative about how the Preventive maintenance plan could keep your critical systems running reliably. Your name is Salma Aziz and you say it in plain speech; if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:14] CALLER: Hi, I'd like to set up a meeting with a sales rep to talk about your Preventive maintenance plan.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:28] AGENT : Quick heads up. This call will be recorded.
+[0:33] CALLER: Sure, it's Salma Aziz.
+[0:33] AGENT : Great. I can help set that up. May I have your full name?
+[0:47] AGENT : Let me spell that back. S e l m a a z I z.
+[0:49] CALLER: Yes, that's correct.
+[0:50] AGENT : What company are you with?
+[0:59] CALLER: I'm with Lakeshore Media.
+[0:59] AGENT : Thanks, Selma. What company are you with?
+[1:11] CALLER: It's salma dot aziz at lakeshore dot com.
+[1:11] AGENT : Got it. You're with Lakeshore Media. What email should I use to book the meeting?
+[1:34] CALLER (cut off): Would
+[1:37] CALLER: No, it's s a l m a dot a z i z at lakeshore dot com.
+[1:37] AGENT : Let me spell that back. Soma.aziz@lakeshore.com. Did I get that right?
+[2:01] CALLER (cut off): I'm
+[2:02] CALLER: It's l a k e s h o r e dot com.
+[2:03] AGENT : Let me spell that back. Alma.aziz@lakesh o r e dot c o m. Is that correct?
+[2:07] CALLER: Yes, that's right.
+[2:27] CALLER: I'm in Pacific time, and I don't have a day in mind. So, the soonest slot you have would be great.
+[2:27] AGENT : Give me a second. Just saving those details. Do you have a day and time in mind, or should I find the next available slot? And what time zone are you in?
+[2:55] CALLER: I'll take the 11AM slot.
+[2:55] AGENT : Let me see what times are open. The soonest openings are December 17 at 11AM or 11:30AM or 12PM Pacific. Each is thirty minutes. Which works best?
+[3:08] AGENT : Let me get that on the calendar for you.
+[3:16] CALLER: No, that's all I needed today. Have a good one.
+[3:16] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[3:33] AGENT : You too, Selma. Have a great day, and we look forward to speaking with you.

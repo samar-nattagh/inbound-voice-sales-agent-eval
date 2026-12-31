@@ -1,0 +1,30 @@
+Call 97 | Schedule meeting | name Medium | Time zone outside the US | Financial services | Servers
+Caller: Divya Chaudhary    Objective: The power and cooling bill for the analytics servers at the mid-sized asset management firm where you are technology director has climbed every quarter, and you are considering Tarnwell. You want to schedule a meeting with someone from sales to find out whether Tarnwell Servers can lower those energy costs without costing you any performance. Your name is Divya Chaudhary, which you say plainly; if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:23] CALLER: Hi, I'd like to schedule a meeting with someone from sales to discuss lowering our data center energy costs, but without losing performance.
+[0:23] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:42] AGENT : Quick heads up. This call will be recorded.
+[0:50] AGENT : I'd be happy to
+[0:57] AGENT : set that up. May I have your full name?
+[0:57] CALLER: It's Divya Chaudhary.
+[1:15] AGENT : So I have Divia Chaudhary. D i v i a. c h a u d h a r y. Is that right?
+[1:19] CALLER: It's D i v y a. C h a u d h a r y.
+[1:41] AGENT : So that's Divya Chaudhary. D i v y a. c h a u d h a r y. Is that right?
+[1:45] CALLER (cut off): That's
+[1:48] CALLER: That's it, yes.
+[1:56] AGENT : Thanks. What company are you with?
+[1:56] CALLER: I'm with Silverline Trust.
+[2:07] AGENT : So you're with Silverline Trust. What's the best email address for you?
+[2:13] CALLER: Use divya dot chaudhary at silverline dot com.
+[2:26] AGENT : Let me
+[2:45] CALLER: That's it, yes.
+[2:45] AGENT : read that back. D i v y a dot c h a u d h a r y at s i l v e r l i n e dot com. Is that right?
+[3:02] AGENT : Thanks for confirming. Give me a second. When would you like to meet?
+[3:06] CALLER: Could you check what's open in Sydney time?
+[3:32] CALLER: Just checking, is that in Sydney time?
+[3:32] AGENT : Sydney time, okay. Let me see what times are open. Friday at six thirty AM, seven or 07:30AM. Which works best?
+[3:45] CALLER: Could you put me down for 7 AM on Friday.
+[3:45] AGENT : Yes, those are your local times.
+[4:07] AGENT : Let me get that on the calendar for you. You're booked for Friday at 7 AM Sydney time. Look for an email with the invite.
+[4:17] CALLER: That's all I needed, thank you.
+[4:18] AGENT : Anything else I can do for you?

@@ -1,0 +1,24 @@
+Call 96 | Schedule meeting | name Hard | Rough window, asks what's open | Higher education | Preventive maintenance plan
+Caller: Lakshmi Narayanan    Objective: Registration and the learning platform at your college can never be allowed to go down, and as the data center manager you are considering Tarnwell to help catch aging hardware before it fails. You are hoping to arrange a meeting with someone from sales about the Preventive maintenance plan. When the assistant asks for your name, you say Lakshmi Narayanan once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:14] AGENT : Hi there.
+[0:26] AGENT : I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:26] CALLER: Hi. I'm interested in talking with someone about your preventive maintenance plan for data center hardware.
+[0:45] AGENT : Quick heads up. This call will be recorded.
+[0:53] CALLER: It's Lakshmi Narayanan.
+[0:53] AGENT : I'd be happy to set that up. What's your full name?
+[1:12] CALLER: Just the last name. N a r a y a n a n.
+[1:12] AGENT : I heard Lakshmi Narayan. L a k s h m i. n a r a y a n. Is that right?
+[1:23] AGENT : Okay, the
+[1:37] CALLER: That's correct.
+[1:37] AGENT : last name is N a r a y a n a n. Is that right?
+[1:46] AGENT : Who are you with, Lakshmi?
+[1:46] CALLER: Thornfield Institute.
+[1:56] CALLER: Use lnarayanan at thornfield dot edu.
+[1:56] AGENT : Thanks. Can I get your email?
+[2:19] AGENT : Let me read that back. L n a r a y a n a n@thornfield.edu. Is that right?
+[2:25] CALLER: Yes, that's right.
+[2:32] AGENT : Okay. Give me a second.
+[2:45] CALLER: That's all I needed, thank you.
+[2:45] AGENT : I'm sorry, I couldn't finish that on my end. Our sales team will reach out to you directly. I'm happy to answer questions about the preventive maintenance plan in the meantime?
+[2:55] AGENT : You're welcome, Lakshmi. Take care.

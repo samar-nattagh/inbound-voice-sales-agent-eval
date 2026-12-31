@@ -1,0 +1,30 @@
+Call 445 | Schedule meeting | name Medium | Time zone outside the US | Financial services | Guided Installation
+Caller: Layla Mansour    Objective: A move to a new office means the infrastructure has to be installed without interrupting client services, and as head of IT at a wealth management firm, you are considering Tarnwell for the job. You want to set up a meeting with a sales representative about Guided Installation. You say your name, Layla Mansour, plainly, and if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:14] CALLER: Hi, I'd like to set up a meeting with a sales rep to talk about Guided Installation for a new office move.
+[0:34] AGENT : Quick heads up. This call will be recorded. Great. I can help arrange that. May I have your full name?
+[0:40] CALLER: Sure, it's Layla Mansour.
+[0:57] CALLER: Actually, it's L a y l a, M a n s o u r.
+[0:58] AGENT : Let me spell that back. L e I l a m a n s o u r. Is that correct?
+[1:01] CALLER: Yes, that's correct.
+[1:12] AGENT : Great. Thank you. What company are you with?
+[1:17] CALLER: I'm with Alder Partners.
+[1:30] AGENT : Perfect. You work at Alder Partners. What email should I use for the meeting?
+[1:34] CALLER: It's layla dot mansour at alder dot com.
+[1:48] AGENT : Give me a second. Just saving those details.
+[1:54] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[1:54] CALLER: Could you find the next available slot, please?
+[2:07] AGENT : And what time zone are you in?
+[2:09] AGENT : And what time zone are you in?
+[2:09] CALLER: Central European time, Berlin.
+[2:27] AGENT : Let me see what times are open.
+[2:34] CALLER: Um, those times sound very late for me.
+[2:34] AGENT : I found three thirty minute slots, Thursday at twenty three thirty PM or Friday at 12AM or 12:30AM. Which works best?
+[2:56] AGENT : Let me see what times are open. You're right. Those are late. The available times are limited. What daytime window works better for you?
+[3:04] CALLER: Anytime between nine and five would be best for me.
+[3:13] AGENT : Hey. I'm sorry.
+[3:30] CALLER: Is there any option next week during normal business hours?
+[3:32] AGENT : Let me see what times are open. The available slots still fall outside your preferred window. Friday at midnight, 12:30AM, or 06:30PM. Would you like the seller to follow-up directly?
+[3:34] CALLER: Yes, that would be helpful if they can reach out and suggest some better times.
+[3:59] AGENT : Absolutely. The seller will follow-up directly to suggest daytime options next week. Is there anything else I can help with?

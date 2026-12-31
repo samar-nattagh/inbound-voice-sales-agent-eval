@@ -1,0 +1,32 @@
+Call 175 | Research only | name Medium | No meeting | Higher education | Servers
+Caller: Sofia Hernandez    Objective: The servers in the data center at your university are getting old, and as a senior systems administrator you want to find out whether newer ones could deliver the same performance for less energy, so you are considering Tarnwell. You are calling to learn about Tarnwell and its servers, though you are not ready to commit to anything yet. You tell the assistant your name, Sofia Hernandez, plainly, and if it repeats the name back wrongly, you correct it and spell it out letter by letter.
+
+[0:13] CALLER: Hi, thanks for taking my call. I'm looking into options for updating our servers at Larkspur College, and I wanted to learn more about Tarnwell's offerings, especially around energy efficiency.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:46] AGENT : Absolutely. Milo provides energy efficient servers and data infrastructure that can reduce energy use while maintaining enterprise grade performance. One customer achieved a 35% reduction Wanna schedule a meeting with sales to see how this works?
+[0:52] CALLER: Wow, that's a big improvement. Do you have any details on what kinds of workloads those servers were running, or how they compared to what they replaced?
+[1:12] AGENT : I don't have workload or replacement benchmark details for that example.
+[1:19] CALLER: That could be helpful, yeah. What would that evaluation involve?
+[1:19] AGENT : A sales specialist can compare your workloads directly, Would a brief evaluation be useful?
+[1:40] AGENT : We'd review your workloads, current servers, capacity needs, and energy goals, then recommend an efficient modernization path. Would you like to explore that with sales?
+[1:40] CALLER: Sure, I think that would be useful.
+[1:52] CALLER: Yes, it's Sofia Hernandez.
+[1:53] AGENT : Great. To book that meeting, may I have your full name?
+[2:12] CALLER: Yes, that's correct.
+[2:14] AGENT : Great, Sofia. Let me spell that back. S o f I a h e r n a n d e z. Did I get that right?
+[2:15] CALLER: Yes, you did.
+[2:30] CALLER: It's s h e r n, a n d e z, at l a r k s p u r, dot e d u.
+[2:30] AGENT : Great, Sofia. I've got your name confirmed. What's the best email address for the meeting invitation?
+[3:02] AGENT : Let me spell that back. Shernandez@larkspur dot e d u. Is that correct?
+[3:03] CALLER: Yes, that's right.
+[3:23] AGENT : Give me a second. Just saving those details. Something didn't go through on my end. I can't book a meeting without your complete info. But we can try again if you'd like.
+[3:25] CALLER: Sure, that's fine. What do you need me to repeat?
+[3:48] AGENT : Thanks for trying again. Your name and email are already confirmed. I only need to verify your company. Is it Larksburg College?
+[3:49] CALLER: It's actually Larkspur College.
+[4:14] AGENT : Give me a second. Just saving those details. Great, Sofia. Do you have a day and time in mind, or should I find the next available slot?
+[4:14] CALLER: Could you just find the next available slot for me?
+[4:30] CALLER: I'm in Pacific time.
+[4:30] AGENT : And what time zone are you in?
+[4:48] AGENT : Let me see what times are open.
+[5:08] CALLER (cut off): Sure, you can try again.
+[5:10] AGENT : The scheduling system isn't returning availability right now. Would you like me to try again, or should we pause here?

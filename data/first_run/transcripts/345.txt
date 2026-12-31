@@ -1,0 +1,32 @@
+Call 345 | Schedule meeting | name Medium | Time zone outside the US | Manufacturing | SummitLink Router
+Caller: Haruka Kobayashi    Objective: You want to schedule a meeting with someone from sales because you are considering Tarnwell and its SummitLink Router for the plant network at the appliance manufacturer where you work as a controls engineer. Your goal is to keep machine-to-machine connectivity dependable while lowering the energy the network uses. You say your name, Haruka Kobayashi, plainly, and if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:14] CALLER: Hi. I'd like to set up a meeting with someone from your sales team.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:25] AGENT : Quick heads up. This call will be recorded.
+[0:30] CALLER: Sure. My name is Haruka Kobayashi.
+[0:30] AGENT : I'd be happy to help arrange that. May I have your full name?
+[0:48] AGENT : Let me spell that back. H a r u k a. K o b a y a s h I Is that correct?
+[0:49] CALLER: The last name is actually K o b a y a. b a y a s h i.
+[1:11] CALLER: It's K o b a y a s h i.
+[1:12] AGENT : Let me spell back the complete name. H a r u k a k o b a y b a y a s h I. Is that correct?
+[1:14] CALLER: Yes, that's right.
+[1:28] AGENT : Great. Haruka Kobayashi. To book your meeting, what company are you with?
+[1:29] CALLER: I'm with Cedarbrook Works.
+[1:42] AGENT : Got it. You're with Cedar Brook Works. What email address should I use for the meeting?
+[1:42] CALLER: It's h k o b a. y a s h i at cedarbrook dot com.
+[2:06] CALLER: I'll spell that part again. It's h k o b a y a s h i at cedarbrook dot com.
+[2:07] AGENT : Let me spell that back. Hkobaiashi@cedarbrook. C o n. Is that correct?
+[2:13] CALLER: Yes, that's correct.
+[2:26] AGENT : Give me a second. Just saving those details.
+[2:34] CALLER: I don't have a specific time in mind. Could you let me know what slots are open?
+[2:34] AGENT : Great. Your details are confirmed. Do you have a day and time in mind, or should I find the next available slot?
+[2:49] CALLER: I'm in Central European time, Berlin.
+[2:50] AGENT : And what time zone are you in?
+[3:11] CALLER (cut off): Just
+[3:13] CALLER: Sorry, just to check, are those times in the afternoon or early morning?
+[3:13] AGENT : Let me see what times are open. I found Thursday at 12:30, one, or 01:30AM. Berlin time. Each slot is thirty minutes. Which works best?
+[3:37] CALLER: I think those are too early for me. Could you check for something later in the day or maybe on a different day?
+[3:38] AGENT : They're early morning. 12:30, one, or 01:30AM Berlin time. Would one of those work?
+[3:46] AGENT : I
+[4:06] AGENT : Let me see what times are open. I found Friday at 06:30, 07:30, or 8PM Berlin time. Each slot is thirty minutes. Which works best?

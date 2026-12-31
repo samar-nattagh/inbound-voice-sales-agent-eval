@@ -1,0 +1,30 @@
+Call 301 | Schedule meeting | name Easy | Specific day and time | Media streaming | SummitLink Router
+Caller: Paula Smith    Objective: You are the technical operations manager at a growing podcast and video streaming company, and you are considering Tarnwell because your two data centers run hot and the cooling bill keeps rising. You want to arrange a meeting with someone from sales to find out whether the SummitLink Router could cut your networking power draw and the cooling load that comes with it. Your name is Paula Smith, and you give it once, plainly.
+
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:13] CALLER: Hi, thanks. I was hoping to set up a meeting with someone from your sales team to talk about the SummitLink Router.
+[0:34] CALLER: Paula Smith.
+[0:34] AGENT : Absolutely. I can help arrange that. What's your full name?
+[0:49] CALLER: Yes, that's right.
+[0:49] AGENT : Thanks, Paula. Let me spell that back. P a u l a s m I t h. Is that correct?
+[0:59] AGENT : Great, Paula. What company are you with?
+[1:05] CALLER: I'm with Tamarack Broadcasting.
+[1:19] CALLER: It's p s m i t h, at, t a m a r a c k, dot, c o m.
+[1:19] AGENT : Perfect. You work at Tamarac Broadcasting. What email should we use to arrange the meeting?
+[1:36] AGENT : Give me a second. Just saving those details.
+[1:43] CALLER: Yeah, I was hoping for next Tuesday at 10 a.m.
+[1:43] AGENT : Great, Paula. Do you have a day and time in mind or should I find the next available slot?
+[1:55] AGENT : And what time zone are you in?
+[1:55] CALLER: Central time zone.
+[2:17] AGENT : Let me see what times are open. Tuesday isn't available. I have Thursday at 4PM, 04:30PM, or 5PM central, each thirty minutes. Which works best?
+[2:17] CALLER: I'll take the 4 p.m. slot, please.
+[2:30] AGENT : Let me get that on the calendar for you.
+[2:37] CALLER: Great, thank you. While I have you, could you tell me if the SummitLink Router could help reduce our networking power usage and cooling costs?
+[2:38] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[2:47] CALLER: Um, did you catch my question about the SummitLink Router and energy savings?
+[2:56] AGENT : Yes. SummitLink.
+[3:13] AGENT : Yes. Tarnwell's energy efficient can reduce networking power use and related cooling demand. And sales can assess your environment. Wanna schedule a meeting with sales to see how this works?
+[3:13] CALLER: I'm already booked for Thursday at 4 p.m., so I think I'm all set.
+[3:36] CALLER: Will do. Thanks, have a good day.
+[3:36] AGENT : Excellent, Paula. You're all set for Thursday at 4PM CST. Bring your energy questions, and the team can assess your setup.
+[3:54] AGENT : You're welcome, Paula. Have a great day. And we look forward to speaking Thursday.

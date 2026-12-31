@@ -1,0 +1,23 @@
+Call 311 | Research only | name Hard | No meeting | Healthcare | Preventive maintenance plan
+Caller: Siobhan McCarthy    Objective: Patient record systems must stay available around the clock, and as the infrastructure operations lead for a hospital group you are exploring Tarnwell. What you want from this call is to learn about Tarnwell and its Preventive maintenance plan, though you are not ready to commit to anything. When the assistant asks for your name, you say Siobhan McCarthy once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:21] AGENT : Hi there. I'm an
+[0:35] AGENT : AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:35] CALLER: Hi, I'm just checking what your preventive maintenance plan does for hospital servers.
+[0:50] AGENT : Quick heads up. This call will be recorded.
+[1:00] AGENT : Tarnwell offers proactive protection for your systems. Can I set up time with sales?
+[1:03] CALLER: No, I just wanted to know how it works first.
+[1:16] AGENT : It focuses on finding problems early so you can plan repairs. Is this for a particular system?
+[1:16] CALLER: Our patient records. How fast would you replace a failing part if we flagged it overnight?
+[1:40] CALLER: Sure, just email for now please.
+[1:41] AGENT : Understood. I don't have a replacement time for overnight faults. Can the sales team follow up by email?
+[1:54] CALLER: My name is Siobhan McCarthy.
+[1:54] AGENT : Of course. May I have your full name?
+[2:12] CALLER: Just the last name. M c c a r t h y.
+[2:13] AGENT : I heard Siobhan McCarty. S I o b h a n. m c c a r t y. Did I get that right?
+[2:38] AGENT : Okay, Siobhan McCarthy. S I o b h a n. m c c a r t h y. Is that right?
+[2:40] CALLER: Yep, you have it.
+[2:50] AGENT : What company are you with?
+[2:55] CALLER (cut off): It's, um,
+[3:05] CALLER: Sorry, did you need my email address?
+[3:17] AGENT : Yes, and the name of the organization. Which hospital group are you with?

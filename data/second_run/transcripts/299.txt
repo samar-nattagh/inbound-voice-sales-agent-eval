@@ -1,0 +1,31 @@
+Call 299 | Research only | name Easy | No meeting | Manufacturing | SummitLink Router
+Caller: Molly Baker    Objective: Your role as sustainability manager at a manufacturing company is to shrink the energy footprint of its facilities, and Tarnwell is one option you are considering. You are only researching at this stage, so you want to learn how the SummitLink Router fits in, without committing to anything. If asked for your name, you answer Molly Baker, once and plainly.
+
+[0:19] AGENT : Hi there. I'm
+[0:30] CALLER: Hi, I'm looking at energy use across our factories. How would SummitLink fit into that?
+[0:30] AGENT : an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:47] AGENT : Quick heads up. This call will be recorded.
+[0:52] AGENT : It's intended to
+[1:06] AGENT : bring down network power use. Are you measuring individual devices or the building as a whole?
+[1:15] CALLER (cut off): The whole building, which is the
+[1:20] CALLER: The whole building, which is the problem. Can you give me an annual estimate per router?
+[1:30] AGENT : I don't have those specifics. Would you like the sales team to get back to you by email?
+[1:38] CALLER (cut off): Yes, could they send
+[1:40] CALLER: Yes, could they send me anything they have on that?
+[1:47] AGENT : Okay, email only. Can I get your full name?
+[1:52] CALLER (cut off): Sorry, can
+[1:56] CALLER: Yeah. Molly Baker.
+[2:07] CALLER: That's it, yes.
+[2:08] AGENT : I heard Molly Baker. M o l l y. b a k e r. Is that right?
+[2:17] AGENT : And what organization are you with?
+[2:18] CALLER: I'm with Bluepeak Fabrication.
+[2:28] CALLER: Sure. molly dot baker at bluepeak dot com.
+[2:28] AGENT : And you're with Bluepeak Fabrication. What email should I use?
+[2:53] AGENT : Okay. M o l l y dot b a k e r at b l u e p e a k dot c o m. Is that right?
+[2:53] CALLER: Yes.
+[3:03] AGENT : Give me a second.
+[3:24] AGENT : Hey. I'm sorry. Are you still there?
+[3:26] CALLER: Yes, I'm here. Just the email, thanks.
+[3:33] AGENT : The sales team will get
+[3:43] CALLER: I think that covers it. Thank you.
+[3:43] AGENT : back to you at that address. Any other questions?

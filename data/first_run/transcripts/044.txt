@@ -1,0 +1,33 @@
+Call 44 | Talk to sales immediately | name Hard | Outside business hours | Healthcare | SummitLink Router
+Caller: Nkechi Okeke    Objective: Your job as the lead network engineer at a hospital system is to keep clinical systems connected around the clock, and you are considering Tarnwell to help you do that while trimming the power your network equipment draws. You want to reach a sales rep right away to ask about the SummitLink Router. When the assistant asks for your name, you say Nkechi Okeke once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:13] CALLER: Great, thanks. I'd like to schedule some time with a sales rep if possible.
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:25] AGENT : Quick heads up. This call will be recorded.
+[0:29] AGENT : I'd be happy to help schedule that. May
+[0:34] AGENT : I have your full name?
+[0:34] CALLER: Sure, it's Nkechi Okeke.
+[0:46] AGENT : Great. I'll help arrange that. Could you share your full name, including your last name?
+[0:47] CALLER: Yeah, it's Nkechi Okeke.
+[1:02] CALLER: No, it's the first part that's not right. N k e. c h i.
+[1:04] AGENT : Let me spell that back. K e t c h y o k e k I. Is that correct?
+[1:07] CALLER: Yes, that's right.
+[1:24] CALLER (cut off): Yes, that's correct.
+[1:27] CALLER: Yes, that's right too.
+[1:29] AGENT : Let me spell the complete name back. N k e c h I. O k e k I. Is that correct?
+[1:30] CALLER (cut off): Yeah, that's
+[1:33] AGENT : Thanks for confirming.
+[1:36] AGENT : What company are you with?
+[1:36] CALLER (cut off): I'm
+[1:38] AGENT : What company are you with?
+[1:50] AGENT : I'd be glad to help schedule that. What company are you with?
+[1:50] CALLER: Tamarack Medical.
+[2:03] CALLER: It's Nkechi Okeke.
+[2:03] AGENT : Got it. You're with Tamarac Medical. What's your full first and last name?
+[2:19] CALLER: Yes, that's correct.
+[2:21] AGENT : Let me spell that back to make sure I have it right. N k e c h I. What's your last name?
+[2:22] CALLER: Okeke.
+[2:39] AGENT : Let me spell that back. First name, k e t c h I o k e k e. Is that correct?
+[2:40] CALLER: No, it's the first part that's not right again. N k e. c h i.
+[3:04] CALLER (cut off): No, it's c h i at the end,
+[3:06] AGENT : Let me spell the complete name back. N k e c h I. K e y. Is that correct?

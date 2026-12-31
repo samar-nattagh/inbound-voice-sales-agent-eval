@@ -1,0 +1,28 @@
+Call 345 | Schedule meeting | name Medium | Time zone outside the US | Manufacturing | SummitLink Router
+Caller: Haruka Kobayashi    Objective: You want to schedule a meeting with someone from sales because you are considering Tarnwell and its SummitLink Router for the plant network at the appliance manufacturer where you work as a controls engineer. Your goal is to keep machine-to-machine connectivity dependable while lowering the energy the network uses. You say your name, Haruka Kobayashi, plainly, and if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:23] CALLER: Hi, thanks. I'd like to schedule a meeting with someone in sales.
+[0:24] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:40] AGENT : Quick heads up. This call will be recorded.
+[0:50] AGENT : I'd be happy to set that up. Can I get your full name?
+[0:50] CALLER: It's Haruka Kobayashi.
+[1:10] CALLER: No, the first name is H a r u k a. K o b a y a s h i.
+[1:10] AGENT : Okay, so that's Harooka Kobayashi. H a r o o k a. k o b a y a s h i. Is that correct?
+[1:29] AGENT : Sorry, Haruka Kobayashi. H
+[1:40] AGENT : a r u k a. k o b a y a s h i. Is that right?
+[1:42] CALLER: Yes.
+[1:49] AGENT : What's the name of your organization?
+[1:53] CALLER: It's Cedarbrook Works.
+[2:04] CALLER: hkobayashi at cedarbrook dot com.
+[2:04] AGENT : You're with Cedarbrook Works. Can I get your email?
+[2:27] CALLER: It's C e d a r b r o o k, after the at.
+[2:27] AGENT : H k o b a y a s h i@cedarbroo.com. Is that right?
+[2:52] CALLER: That's it, yes.
+[2:52] AGENT : So that's H k o b a y a s h i@cedarbrook.com. Is that right?
+[3:13] AGENT : Thanks. Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[3:13] CALLER: Can you give me the first few times in Central European time?
+[3:41] AGENT : Okay, let me see what times are open. Sorry, these are pretty late for you. Friday, 9 PM, 9:30 PM or 10 PM. Should I check for something closer to midday?
+[3:41] CALLER: Could you look for something earlier in the day?
+[3:55] AGENT : Let me check another day.
+[4:03] AGENT : Monday I can do 4
+[4:11] AGENT : PM or 4:30 PM. Both are thirty minutes. Would either work?

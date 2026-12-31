@@ -1,0 +1,24 @@
+Call 186 | Talk to sales immediately | name Easy | Outside business hours | Higher education | Servers
+Caller: Nancy Fox    Objective: As the director of IT services at a community college, you are considering Tarnwell because your current servers struggle under peak registration traffic, and you want to reach a sales rep right away to talk about servers that stay reliable under heavy load. Your name is Nancy Fox, which you say once, plainly, when the assistant asks.
+
+[0:13] CALLER: Great, thanks. I'm looking for servers that can handle heavy registration traffic without slowing down.
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:35] CALLER: Yeah, I'd like to set up a meeting.
+[0:36] AGENT : Tarnwell servers deliver high performance for heavy registration traffic while helping reduce energy use and operating costs. Wanna schedule a meeting with sales to see how this works?
+[0:46] AGENT : Great. To book it, could you share your full name?
+[0:47] CALLER: Sure. It's Nancy Fox.
+[1:02] CALLER: Yes, that's correct.
+[1:02] AGENT : Thanks, Nancy. Let me spell that back. N a n c y f o x. Is that right?
+[1:13] AGENT : Great, Nancy. To book your meeting, what company are you with?
+[1:14] CALLER: I'm with Thornfield University.
+[1:27] CALLER: You can use nancy dot fox at thornfield dot edu.
+[1:27] AGENT : Got it. You're with Thornfield University. What email should I use for the meeting?
+[1:41] AGENT : Give me a second. Just saving those details.
+[1:47] CALLER: Could I get something this Sunday evening, maybe around 7 PM Central time?
+[1:47] AGENT : Great, Nancy. Do you have a day and time in mind, or should I find the next available slot?
+[2:09] CALLER: No, that's okay. Just let me know what times are available during the week.
+[2:09] AGENT : Let me see what times are open. Sunday evening may not be available, and the scheduler returned an error. Would you like me to try another Sunday time?
+[2:30] CALLER: Yeah, that's fine. You can follow up by email at nancy dot fox at thornfield dot edu.
+[2:31] AGENT : Let me see what times are open. The scheduler is still failing, so I can't retrieve weekday times right now. Would you like us to follow-up by email?
+[2:54] CALLER (cut off): Thanks for
+[2:56] AGENT : Perfect. We'll follow-up at n a n c y dot f o x. At thornfield dot e d u with available weekday options. Anything else I can help with?

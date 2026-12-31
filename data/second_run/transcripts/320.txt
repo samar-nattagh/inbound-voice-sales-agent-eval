@@ -1,0 +1,29 @@
+Call 320 | Schedule meeting | name Hard | Rough window, asks what's open | Manufacturing | Guided Installation
+Caller: Annika Schroeder    Objective: A new production line is coming online at the metal fabrication company where you are engineering program manager, and you are considering Tarnwell to support the added capacity sustainably. You want to schedule a meeting with someone from sales to find out how Guided Installation would get the systems for that line running quickly and how soon it would pay for itself. When the assistant asks for your name, you say Annika Schroeder once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:23] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:29] CALLER: Hi, thanks. I'd like to schedule a meeting with someone from sales to discuss supporting a new production line we're bringing online.
+[0:48] AGENT : Quick heads up. This call will be recorded.
+[0:57] CALLER: Annika Schroeder.
+[0:57] AGENT : I'd be happy to set that up. May I have your full name?
+[1:16] CALLER: Yes.
+[1:16] AGENT : Alright, that's Annika Schroeder. A n n i k a. s c h r o e d e r. Did I get that right?
+[1:23] AGENT : Thanks. What company are you with?
+[1:23] CALLER: I'm with Oakmont Industries.
+[1:31] CALLER: It's annika dot schroeder at oakmont dot com.
+[1:31] AGENT : And you're with Oakmont Industries. Where should we email you?
+[1:55] AGENT : So that's Annika.schroeder@oakmont.com. Is that right?
+[2:02] CALLER (cut off): That's it,
+[2:05] CALLER: That's it, yes.
+[2:14] AGENT : I've got the address. And the best email to send the invite to?
+[2:17] CALLER: That same one, annika dot schroeder at oakmont dot com.
+[2:28] CALLER: Could you check late morning or just after noon?
+[2:28] AGENT : Thanks. Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:42] CALLER: Central time.
+[2:42] AGENT : And what time zone are you in?
+[3:03] CALLER: I'll go with 12:30 PM on Friday.
+[3:03] AGENT : Let me see what times are open. I have a few in that window. Friday at 11 AM, 11:30 AM or 12:30 PM. These are half hour meetings. Which one works for you?
+[3:29] AGENT : Let me get that on the calendar for you. You're all set for Friday at 12:30 PM Central time. Look for an email with the invite.
+[3:35] CALLER: Nothing else, thanks.
+[3:35] AGENT : Anything else I can do for you?
+[3:46] AGENT : Of course. Have a great afternoon.

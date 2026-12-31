@@ -1,0 +1,30 @@
+Call 378 | Schedule meeting | name Easy | Rough window, asks what's open | Healthcare | Servers
+Caller: Holly Adams    Objective: You are Holly Adams, chief technology officer of a healthcare network, and you are considering Tarnwell. You want to book time with someone from sales about servers that can scale capacity sustainably as your imaging and records data keep growing. You say your name once, plainly.
+
+[0:16] CALLER: Hi, thanks for taking my call. I'd like to book some time with sales to discuss servers that can scale as our healthcare data keeps growing.
+[0:16] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:36] AGENT : Quick heads up. This call will be recorded.
+[0:50] CALLER: Holly Adams.
+[0:50] AGENT : I'd be happy to set that up. Could I have your first and last name?
+[1:06] CALLER: Yes, that's right.
+[1:06] AGENT : I heard Holly Adams. Is that right?
+[1:16] AGENT : What's the name of your organization?
+[1:23] CALLER (cut off): I'm with
+[1:25] CALLER: I'm with Clearwater Medical.
+[1:29] CALLER: It's H a d a m s at clearwater dot com.
+[1:29] AGENT : And your email address?
+[1:56] AGENT : Let me read that back. Hadams at c l e a r w a t e r dot com. Is that right?
+[1:59] CALLER (cut off): Let me
+[2:03] CALLER: Yep, you have it.
+[2:17] CALLER: Could you check next week, preferably in the afternoon?
+[2:17] AGENT : Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:31] CALLER: Pacific time.
+[2:32] AGENT : And what time zone are you in?
+[2:56] CALLER: Just checking, is that in Pacific time?
+[2:56] AGENT : Okay, let me see what times are open. I only have one around lunchtime next week. Friday at 11, 11:30 AM or 12:30 PM. Which of those works for a thirty minute call?
+[3:07] CALLER: Could you put me down for 12:30 PM, please.
+[3:07] AGENT : Yes, those are your local times.
+[3:32] AGENT : Let me get that on the calendar for you. Okay, I've got that scheduled. Look for an email with the invite.
+[3:38] CALLER: I think that covers it. Thank you.
+[3:38] AGENT : Is there anything else you need?
+[3:51] AGENT : Of course. Have a great afternoon.

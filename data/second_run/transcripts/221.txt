@@ -1,0 +1,22 @@
+Call 221 | Schedule meeting | name Medium | Specific day and time | Healthcare | Guided Installation
+Caller: Quynh Hoang    Objective: Installing new infrastructure at a hospital without interrupting the systems that clinicians rely on is the challenge in front of you as an IT project manager, and you are considering Tarnwell to help. What you are after is a meeting with someone from sales about Guided Installation. When asked, you say your name, Quynh Hoang, plainly; if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:15] CALLER: Hi. I'm looking to schedule a meeting with someone from sales about Guided Installation.
+[0:33] AGENT : Quick heads up. This call will be recorded.
+[0:41] CALLER: It's Quynh Hoang.
+[0:41] AGENT : I'd be happy to set that up. What's your full name?
+[0:57] CALLER: It's Q u y n h. H o a n g.
+[0:57] AGENT : I heard Quinn Hoang. Q u i n n. h o a n g. Is that right?
+[1:16] CALLER: That's correct.
+[1:17] AGENT : Okay, Quynh Hoang. Q u y n h. h o a n g. Is that right?
+[1:25] AGENT : And what organization are you with?
+[1:31] CALLER (cut off): Sorry, can
+[1:33] CALLER: I'd rather leave that off. Can you book it without the company?
+[1:43] AGENT : I need that to book your meeting with the right person. Can you share the name of your organization?
+[1:51] CALLER (cut off): I'd prefer not to give
+[1:54] CALLER: I'd prefer not to give that out. I'll check with our team first.
+[2:03] AGENT : No problem. I can't book a meeting without it, but I'm happy to answer questions about Guided Installation if that helps?
+[2:12] CALLER (cut off): I think that covers it. Thank
+[2:17] CALLER: I think that covers it. Thank you.
+[2:25] AGENT : You're welcome. Have a good day.

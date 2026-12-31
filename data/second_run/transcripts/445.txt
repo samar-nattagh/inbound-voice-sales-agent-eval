@@ -1,0 +1,29 @@
+Call 445 | Schedule meeting | name Medium | Time zone outside the US | Financial services | Guided Installation
+Caller: Layla Mansour    Objective: A move to a new office means the infrastructure has to be installed without interrupting client services, and as head of IT at a wealth management firm, you are considering Tarnwell for the job. You want to set up a meeting with a sales representative about Guided Installation. You say your name, Layla Mansour, plainly, and if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:18] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:24] CALLER: Hi, thanks. I'd like to schedule a meeting with a sales rep to discuss Guided Installation for a new office move.
+[0:41] AGENT : Quick heads up. This call will be recorded.
+[0:48] AGENT : Absolutely, I can set that up. What's your full name?
+[0:49] CALLER: It's Layla Mansour.
+[1:07] CALLER: That's it, yes.
+[1:07] AGENT : Got it, that's Layla Mansour. L a y l a. m a n s o u r. Is that right?
+[1:16] CALLER: Alder Partners.
+[1:16] AGENT : Thanks. What company are you with?
+[1:27] AGENT : And you're with Alder Partners. Can I get your email?
+[1:27] CALLER: Use layla dot mansour at alder dot com.
+[1:51] CALLER: Yes, that's right.
+[1:51] AGENT : So that's L a y l a dot m a n s o u r at a l d e r dot c o m. Is that right?
+[2:07] AGENT : Sorry. Are you still there?
+[2:11] CALLER: Yes, the address is right.
+[2:28] AGENT : Thanks. Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:28] CALLER: I'm flexible. Can we do this in Central European time?
+[2:59] AGENT : Central European time, okay. Let me see what times are open. Sorry, these are pretty late for you. Wednesday, 9 PM, 9:30PM or 10 PM. Want me to look for something nearer the middle of the day?
+[2:59] CALLER: Could you look for something earlier in the day?
+[3:11] AGENT : Let me check another day.
+[3:23] AGENT : Monday I can do 4 PM or 4:30PM. Both are thirty minutes. Would either work?
+[3:23] CALLER: Let's take 4:30 PM on Monday.
+[3:39] AGENT : I've got you down for Monday at 4:30PM Central European time. You'll get an invite by email.
+[3:45] AGENT : Is there anything else you need?
+[3:45] CALLER: No, that's everything. Thanks.
+[3:56] AGENT : Of course. Have a great afternoon.

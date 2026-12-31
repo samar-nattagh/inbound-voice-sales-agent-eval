@@ -1,0 +1,27 @@
+Call 147 | Research only | name Medium | No meeting | Manufacturing | Guided Installation
+Caller: Seoyeon Park    Objective: Your manufacturing company is planning a plant expansion that cannot send energy use through the roof, and as an operational technology engineer you are considering Tarnwell. You are calling only to learn about Tarnwell and how Guided Installation might add capacity efficiently, because you are not ready to commit to anything. Your name is Seoyeon Park, which you say plainly, and if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:16] AGENT : Hi there. I'm an
+[0:29] AGENT : AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:31] CALLER: Hi, thanks. We're expanding our plant. What does Guided Installation do about power consumption during an expansion?
+[0:49] AGENT : Quick heads up. This call will be recorded.
+[1:03] CALLER: Not yet. We're expanding in the same building. Is there a way to see the power draw online after it's installed?
+[1:04] AGENT : Tarnwell combines the installation work with planning for power and cooling. Wanna schedule a meeting with sales to see how this works?
+[1:14] AGENT : A rep could walk you through monitoring for the expansion. Would a short call help?
+[1:18] CALLER: Not yet. I really just need to know if there's a dashboard.
+[1:42] AGENT : I don't have those specifics. Would you like the sales team to get back to you by email?
+[1:47] CALLER (cut off): Sure, just
+[1:52] CALLER: Sure, just email for now please.
+[2:01] CALLER: Sure, it's Seoyeon Park.
+[2:01] AGENT : Absolutely. Could I have your first and last name?
+[2:12] AGENT : I heard Soyeon Park. S
+[2:24] AGENT : o y e o n. p a r k. Did I get that right?
+[2:28] CALLER: It's S e o y e o n. P a r k.
+[2:45] AGENT : Okay, Seoyeon, S e o y e o n. And Park, P a r k. Is that right?
+[2:47] CALLER: Yep, you have it.
+[2:57] CALLER: Kingsley Works.
+[2:57] AGENT : Thanks. What company are you with?
+[3:07] AGENT : So you're with Kingsley Works. What’s your email address?
+[3:26] AGENT : Hey, I'm sorry. Are you still there?
+[3:28] CALLER: Yes, sorry. Just the information by email would be great.
+[3:40] AGENT : Of course. What email address should I use?

@@ -1,0 +1,33 @@
+Call 121 | Talk to sales immediately | name Easy | Time zone outside the US | Healthcare | Priority Care program
+Caller: Beth Miller    Objective: A sustainability target is looming at the regional hospital network where you are IT director, so you are considering Tarnwell and want to reach a sales rep right away. You want to find out whether its Priority Care program could cut your energy costs without putting any patient-facing systems at risk. When the assistant asks who is calling, you simply say Beth Miller, once and plainly.
+
+[0:13] CALLER: Hi, I need to talk to a sales rep as soon as possible about your Priority Care program.
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:31] AGENT : Quick heads up. This call will be recorded. I can help arrange that. What's your full name?
+[0:36] CALLER: That's fine.
+[0:48] AGENT : Great. I'll help arrange that. What's your full name?
+[0:49] CALLER: Beth Miller.
+[1:03] CALLER: Ironwood Medical.
+[1:04] AGENT : Thanks, Beth. Let me spell that back. B e t h m I l l e r. What company are you with?
+[1:16] CALLER: It's bethm at ironwood dot com.
+[1:17] AGENT : Perfect. You work at Ironwood Medical. To book the meeting, what's your email address?
+[1:40] CALLER: No, it's b e t h m at ironwood dot com.
+[1:41] AGENT : Let me spell that back. Betham@ironwood.com. Please confirm that's correct.
+[2:01] CALLER: Yes, that's correct.
+[2:02] AGENT : Thanks. Let me spell that back. Bethm@iron w o o d dot c o m. Is that correct?
+[2:03] CALLER: Yes, that's right.
+[2:19] CALLER: Could you find the next available slot, please?
+[2:20] AGENT : Great, Beth. Do you have a day and time in mind, or should I find the next available slot?
+[2:33] CALLER: I'm in the Singapore time zone.
+[2:33] AGENT : And what time zone are you in?
+[2:53] AGENT : Let me see what times are open. I found Friday at three, 03:30, or 4AM Singapore time. Each slot is thirty minutes. Which works best?
+[3:04] CALLER (cut off): Sorry, I meant those times are too early for me. Do you have
+[3:11] CALLER: Yes, I'm still here. Could you check for afternoon slots in Singapore time?
+[3:11] AGENT : Hey. I'm sorry. Are you still there?
+[3:40] AGENT : Let me see what times are open. I only found early morning options. Friday at four, 04:30, or 5AM Singapore time. Each is thirty minutes. What afternoon works better?
+[3:41] CALLER: Any afternoon next week would work for me, as long as it's after one PM Singapore time.
+[4:07] CALLER: Anywhere between one PM and five PM Singapore time would be ideal for me.
+[4:07] AGENT : Let me see what times are open. I found only early morning slots next week, not afternoons. What afternoon time range should I try next?
+[4:37] CALLER: No, that's all for now. Have a good day.
+[4:37] AGENT : Let me see what times are open. I'm still only seeing early morning availability not your afternoon window. The seller will follow-up directly. Anything else I can help with?
+[4:54] AGENT : Thanks, Beth. Have a great day. And we'll be happy to help

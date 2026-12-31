@@ -1,0 +1,29 @@
+Call 354 | Research only | name Hard | No meeting | Manufacturing | Priority Care program
+Caller: Mairi MacLeod    Objective: Operating costs, especially energy, are what you watch most closely as the chief financial officer of a mid-sized manufacturer, so you are considering Tarnwell. For now you only want to learn about Tarnwell and the Priority Care program, and you are not ready to commit to anything. When the assistant asks for your name, you say Mairi MacLeod once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:20] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:20] CALLER: Hi, thanks. I'm trying to understand Priority Care from the cost side. We're a manufacturer, just gathering figures.
+[0:38] AGENT : Quick heads up. This call will be recorded.
+[0:54] AGENT : It focuses on reducing wasted energy as you grow. Are you comparing the cost of running the equipment over time?
+[0:54] CALLER: Right. Can you break the savings out from the upfront cost for a plant our size?
+[1:17] AGENT : I don't have that information handy. Would it help if the sales team followed up on that?
+[1:21] CALLER: Yes please. I'm putting together a comparison, so something in writing would help.
+[1:38] CALLER: Mairi MacLeod. I'm with Foxhall Works.
+[1:39] AGENT : Of course. Can I get your full name?
+[1:58] AGENT : Alright, that's Mairi McCloud. M a i r i. m c c l o u d. Did I get that right?
+[1:59] CALLER: Just the last name. M a c l e o d.
+[2:22] CALLER: Right, thanks.
+[2:22] AGENT : So that's Mairi MacLeod. M a i r i. m a c l e o d. Is that right?
+[2:31] CALLER: That's M a i r i m at foxhall dot com.
+[2:32] AGENT : What email should I use?
+[2:46] AGENT : M a i
+[2:57] CALLER: No, before the at it's M a i r i m.
+[2:57] AGENT : r i y at f o x h a l l dot com. Is that right?
+[3:20] CALLER: Yes.
+[3:20] AGENT : Let me read that back. M a i r i m at f o x h a l l dot com. Is that right?
+[3:27] AGENT : Give me a second.
+[3:39] AGENT : Looks like you're already in our system. Our sales team will reach out to you directly. Is there anything else I can help with?
+[3:41] CALLER: Could they include the upfront cost too? We need to show both figures.
+[3:56] AGENT : You can ask the sales team for both figures when they reach out. Anything else?
+[3:56] CALLER: I think that covers it. Thank you.
+[4:09] AGENT : You're very welcome.

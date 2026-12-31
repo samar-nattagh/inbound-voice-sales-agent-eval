@@ -1,0 +1,29 @@
+Call 186 | Talk to sales immediately | name Easy | Outside business hours | Higher education | Servers
+Caller: Nancy Fox    Objective: As the director of IT services at a community college, you are considering Tarnwell because your current servers struggle under peak registration traffic, and you want to reach a sales rep right away to talk about servers that stay reliable under heavy load. Your name is Nancy Fox, which you say once, plainly, when the assistant asks.
+
+[0:18] CALLER: Hi. I'm looking for servers that can handle heavy registration traffic without slowing down.
+[0:18] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:40] AGENT : Quick heads up. This call will be recorded.
+[0:53] AGENT : Tarnwell servers are designed to handle demanding workloads efficiently. Wanna schedule a meeting with sales to see how this works?
+[0:55] CALLER: Yes, I'd like to talk to someone about that.
+[1:07] AGENT : Happy to connect you with sales. Could I have your first and last name?
+[1:07] CALLER: Nancy Fox.
+[1:21] AGENT : Alright, that's Nancy Fox. N a n c y. f o x. Is that correct?
+[1:21] CALLER: That's it, yes.
+[1:30] CALLER: Thornfield University.
+[1:31] AGENT : Thanks. What company are you with?
+[1:38] AGENT : Where should we email you?
+[1:42] CALLER: It's nancy dot fox at thornfield dot edu.
+[2:06] CALLER: Right, thanks.
+[2:07] AGENT : N a n c y dot f o x@thornfield.edu. Is that right?
+[2:41] CALLER: How about Sunday, say 7 PM?
+[2:41] AGENT : Okay. Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:54] CALLER: Wednesday might work, later in the day. That's Central time.
+[2:54] AGENT : We usually book for weekday business hours. Which day would suit you?
+[3:08] AGENT : Okay, let me see what times are open.
+[3:26] CALLER: Let's take 4:30 PM, please.
+[3:27] AGENT : The latest I can get is four thirty. Wednesday, 4 PM or 4:30 PM. These are half hour meetings. Which one works for you?
+[3:41] AGENT : That's confirmed for Wednesday at 4:30 PM Central time. Look for an email with the invite.
+[3:50] CALLER: That's all I needed, thank you.
+[3:50] AGENT : What else can I help you with?
+[4:01] AGENT : You're welcome, Nancy. Take care.

@@ -1,0 +1,28 @@
+Call 398 | Research only | name Easy | No meeting | Financial services | Priority Care program
+Caller: Rose Lee    Objective: As a procurement manager at a bank, you are considering Tarnwell because you want more performance for every dollar spent on IT, with energy costs held down. You are in the early exploring stage, curious about the Priority Care program, and you do not want to commit to anything yet. If the assistant asks for your name, you say Rose Lee, plainly and just once.
+
+[0:13] AGENT : Hi there.
+[0:27] AGENT : I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:27] CALLER: Hi, I'm comparing IT costs for a bank. What does Priority Care offer in terms of value?
+[0:44] AGENT : Quick heads up. This call will be recorded.
+[0:59] AGENT : The idea is to get more performance for each dollar you spend on power. Are you comparing it with another option?
+[1:04] CALLER (cut off): Yes. Can
+[1:06] CALLER: Yes. Can you send me a brochure or an overview of the program?
+[1:17] AGENT : I can ask the sales team to follow up by email. Would that work?
+[1:21] CALLER (cut off): Um, I
+[1:23] CALLER: Yes please. I'm putting together a comparison, so something in writing would help.
+[1:31] AGENT : Absolutely. May I have your full name?
+[1:33] CALLER: Sure, it's Rose Lee.
+[1:48] AGENT : Alright, that's Rose Lee. R o s e. l e e. Is that right?
+[1:55] CALLER (cut off): That's it,
+[1:57] CALLER: That's it, yes.
+[2:09] CALLER: R o s e at marlowe dot com.
+[2:09] AGENT : What's the best email address for you?
+[2:29] AGENT : R o s e at m a r l o w dot com. Is that right?
+[2:36] CALLER (cut off): It's M a
+[2:40] CALLER: It's M a r l o w e, after the at.
+[2:52] AGENT : R o s e at m a r l o w e dot com. Is that right?
+[2:52] CALLER: Yes.
+[3:04] AGENT : And what company are you with?
+[3:10] CALLER: I just wanted the general overview for now, thanks.
+[3:23] AGENT : Of course. I need a company name for the follow-up. Can you share that?

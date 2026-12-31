@@ -1,0 +1,28 @@
+Call 433 | Research only | name Easy | No meeting | Financial services | Servers
+Caller: Jess Jones    Objective: As a senior IT analyst at a brokerage firm, you are considering Tarnwell, but today you just want to do some research. You want to learn about Tarnwell and how its Servers could lower the power consumption of your data center without slowing down trade processing, and you are not ready to commit to anything. Your name is Jess Jones, which you say once and plainly.
+
+[0:12] AGENT : Hi there. I'm an
+[0:27] AGENT : AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:28] CALLER: Hi. I'm researching servers for a brokerage. Can you lower power use and still get the same processing speed?
+[0:45] AGENT : Quick heads up. This call will be recorded.
+[0:58] CALLER: The rush at the open. Do you have numbers for latency and power together?
+[0:58] AGENT : That's what Tarnwell aims for. Are you looking at average speed or how the system handles a rush of orders?
+[1:08] AGENT : A sales rep can walk you through that. Want to set up a call?
+[1:12] CALLER: No, just research at this point. A comparison sheet is enough.
+[1:35] CALLER: Okay, as long as it's just by email.
+[1:36] AGENT : I don't have those specifics. Would you like the sales team to get back to you by email?
+[1:50] AGENT : Sure. What's your full name?
+[1:55] CALLER (cut off): My name is
+[1:57] CALLER: My name is Jess Jones.
+[2:13] CALLER: Yep, you have it.
+[2:13] AGENT : Okay, so that's Jess Jones. J e s s. j o n e s. Did I get that right?
+[2:26] AGENT : What's the name of your organization?
+[2:26] CALLER: It's Larkspur Partners.
+[2:37] CALLER: It's jess dot jones at larkspur dot com.
+[2:37] AGENT : Great. You're with Larkspur Partners. What email should I use?
+[3:02] AGENT : So that's J e s s dot j o n e s at l a r k s p u r dot com. Is that right?
+[3:02] CALLER: Yes.
+[3:12] AGENT : Give me a second.
+[3:22] CALLER: Nothing else, thanks.
+[3:23] AGENT : I'll have the sales team check for numbers on both power and latency. Anything else?
+[3:31] AGENT : Anytime. Thanks for calling Tarnwell.

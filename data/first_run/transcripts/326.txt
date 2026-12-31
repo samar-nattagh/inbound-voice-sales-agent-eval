@@ -1,0 +1,30 @@
+Call 326 | Schedule meeting | name Hard | Rough window, asks what's open | Manufacturing | SummitLink Router
+Caller: Guadalupe Villanueva    Objective: Dropouts on the plant-floor network keep stalling your production lines, and as network engineering manager at a manufacturer you are considering Tarnwell as a supplier. You are phoning to schedule a meeting with a salesperson about the SummitLink Router as a way to get a faster, more stable network that also uses less power. When the assistant asks for your name, you say Guadalupe Villanueva once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:14] CALLER: Hi. I'd like to set up a meeting with a salesperson about your SummitLink router.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:30] AGENT : Quick heads up. This call will be recorded.
+[0:35] AGENT : I can help set that up. May I have your full name?
+[0:40] CALLER: Yes, it's Guadalupe Villanueva.
+[1:01] CALLER: It's v i l l, then a n u e v a.
+[1:01] AGENT : Let me spell that back. G u a d a l u p e. V I l l a n u e v a. Did I get your full name right?
+[1:23] AGENT : Got it. Let me spell back the complete name. G u a d d a d a v I l l a n u e v a. Is that correct?
+[1:24] CALLER: It's g u a d, then a l u p e, v i l l a n u e v a.
+[1:53] AGENT : Thanks. I've got Guadalupe Villanueva. Let me spell it back. G u a d a l u p e v I l l a n u e v a. Is that correct?
+[1:54] CALLER: Yes, that's right.
+[2:06] AGENT : Great. Thanks for confirming. What company are you with?
+[2:12] CALLER: I'm with Copperfield Works.
+[2:26] CALLER: It's guadalupe at copperfield dot com.
+[2:26] AGENT : Got it. You're with Copperfield Works. What's the best email address for your meeting confirmation?
+[2:52] CALLER: It's c o p p, then e r f i e l d dot com.
+[2:52] AGENT : Let me spell that back. Guadalupe@coppserfield.com. Is that correct?
+[3:23] CALLER: Yes, that's right.
+[3:23] AGENT : Let me spell back the complete email. Guadalupe@copperfield.com. Is that correct?
+[3:33] AGENT : Give me
+[3:40] CALLER: I'm looking for something early next week, in the mornings if possible. What do you have open then?
+[3:40] AGENT : give me a second. Just saving those details. Do you have a day and time in mind, or would you like me to find the next available slot?
+[3:57] CALLER: I'm in Central time.
+[3:58] AGENT : And what time zone are you in?
+[4:22] AGENT : Let me see what times are open. I found Friday, December 18, at 03:30PM or 4PM or 04:30PM central. Each slot is thirty minutes. Which works best?
+[4:33] CALLER (cut off): If nothing is open in the morning, then let's go with three thirty PM.
+[4:41] AGENT : Hey. I'm sorry. Are you still there?

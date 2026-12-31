@@ -1,0 +1,29 @@
+Call 232 | Talk to sales immediately | name Medium | Next available slot | Media streaming | SummitLink Router
+Caller: Xiaoling Zhou    Objective: Streaming traffic on your music and podcast platform never lets up, so as its director of network operations you want to reach a sales rep right away about the SummitLink Router. You are considering Tarnwell because you need to cut the energy cost of running your network without adding latency for listeners. Your name is Xiaoling Zhou, which you say plainly, and when the assistant confirms it back incorrectly, you correct it and spell it out letter by letter.
+
+[0:14] CALLER: Hi, I’d like to talk to a sales rep as soon as possible about your SummitLink router.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:28] AGENT : Quick heads up. This call will be recorded.
+[0:32] AGENT : I can help arrange that. May I have your full name?
+[0:32] CALLER: Sure, it's Xiaoling Zhou.
+[0:49] CALLER: Yes, that's correct.
+[0:49] AGENT : Let me spell that back. X I a o l I n g z h o u. Did I get that right?
+[1:01] CALLER: I'm with Westfield Broadcasting.
+[1:01] AGENT : Great, Xiaoling. I can help arrange that. What company are you with?
+[1:16] CALLER: It's x i a o l i n g . z h o u @ w e s t f i e l d . com.
+[1:16] AGENT : Perfect. You work at Westfield Broadcasting. What's the best email address for the sales rep to reach you?
+[1:51] CALLER: It's z h o u, not z h o h o. I'll spell that part again.
+[1:52] AGENT : Let me spell that back. Xiaoling.zhoho.@westfield dot com. Is that correct?
+[1:56] CALLER: Yes, that's correct now.
+[2:14] CALLER: Um, I just want the soonest available slot.
+[2:15] AGENT : Give me a second. Just saving those details. Great, Xiaoling. Do you have a day and time in mind? Or should I find the next available slot?
+[2:17] CALLER: Yeah, please find the next available slot.
+[2:31] AGENT : And what time zone are you in?
+[2:34] AGENT : And what time zone are you in?
+[2:54] AGENT : Let me see what times are open. I found Thursday at one, 01:30, or 2PM Pacific time. Each slot is thirty minutes. Which works best?
+[3:04] CALLER: I'll take the one o'clock slot, Thursday.
+[3:12] CALLER: Yes, I'm here.
+[3:12] AGENT : Hey. I'm sorry. Are you still there?
+[3:20] AGENT : Let me get that on the calendar for you.
+[3:28] AGENT : Let me get that on the calendar for you. Perfect. You're all set. The meeting invite is heading to your email now.
+[3:32] AGENT : Is there anything else I can help with?

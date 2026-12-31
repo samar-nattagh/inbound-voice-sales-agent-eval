@@ -1,0 +1,32 @@
+Call 40 | Talk to sales immediately | name Hard | Rough window, asks what's open | Manufacturing | Servers
+Caller: Chiara Esposito    Objective: As plant IT manager at an automotive parts maker, you want to reach a sales representative right away. You are considering Tarnwell Servers to run production analytics on the factory floor with less power draw. When the assistant asks for your name, you say Chiara Esposito once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:14] CALLER: Hi, thanks. I'd like to speak with a sales rep as soon as possible about your servers for factory analytics.
+[0:29] AGENT : Quick heads up. This call will be recorded.
+[0:33] AGENT : I can help arrange that. May I have your full name?
+[0:33] CALLER: Sure. My name is Chiara Esposito.
+[0:51] CALLER: The first name is C h i. a r a.
+[0:52] AGENT : Let me spell that back. K I a r a. E s p o s I t o. Did I get that right?
+[0:55] CALLER: Yes, that's right now.
+[1:00] AGENT : Thank
+[1:07] CALLER (cut off): Yep,
+[1:12] CALLER: Yes, that's right.
+[1:13] AGENT : Let me spell that back. C h I a r a. E s p o s I t o. Did I get it right?
+[1:18] AGENT : Great. Thanks. I'd like to
+[1:22] AGENT : I'd like to get you connected quickly. What company are you with?
+[1:23] CALLER: I'm with Riverbend Fabrication.
+[1:38] CALLER: It's chiara dot esposito at riverbend dot com.
+[1:38] AGENT : Got it. You're with Riverbend Fabrication. What's the best email address for your meeting request?
+[2:00] AGENT : Let me spell that back. K I a r a dot e s posito@riverbend. C o m. Is that correct?
+[2:00] CALLER: The first part is c h i a r a, not k i a r a.
+[2:28] CALLER: Yes, that's correct.
+[2:29] AGENT : Thanks for correcting that. Let me spell the complete email back. Chiara.esposito@riverbend. C o m. Is that correct?
+[2:30] CALLER: Yes, that's right.
+[2:46] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:47] CALLER: I'm in Central time. Sometime in the afternoon this week would work for me. What do you have open?
+[3:12] AGENT : This week's afternoon options are Friday at 01:30 PM or 02:30PM central. Each is thirty minutes. Which works best?
+[3:12] CALLER: Let's go with Friday at one thirty PM Central.
+[3:39] AGENT : Let me get that on the calendar for you. That time just became unavailable. The seller will follow-up to arrange another slot. Anything else I can help with?
+[3:41] CALLER: No, that's fine. I'll wait to hear from them. Thanks for your help today.
+[4:00] AGENT : You're welcome, Kiara. The seller will follow-up to arrange your meeting. Have a great day.

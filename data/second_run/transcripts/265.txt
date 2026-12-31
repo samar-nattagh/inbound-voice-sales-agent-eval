@@ -1,0 +1,29 @@
+Call 265 | Schedule meeting | name Medium | Specific day and time | Manufacturing | Guided Installation
+Caller: Folake Okafor    Objective: As digital transformation lead at an electronics manufacturer, you are considering Tarnwell to modernize the infrastructure behind your production lines while keeping energy costs in check. Your goal is to book a meeting with someone from sales who can explain how Guided Installation works and what payback to expect. You tell the assistant your name, Folake Okafor, plainly, and if it gets it wrong when repeating it back, you correct it and spell it out letter by letter.
+
+[0:14] CALLER: Hi, thanks. I'm looking to set up a meeting with someone from sales to discuss Guided Installation and payback expectations.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:35] AGENT : Quick heads up. This call will be recorded.
+[0:42] AGENT : I'd be happy
+[0:50] CALLER: Folake Okafor.
+[0:50] AGENT : to set that up. Could I have your first and last name?
+[1:05] AGENT : Okay, so that's Falake Okafor. F a l a k e. o k a f o r. Is that right?
+[1:11] CALLER: It's F o l a k e. O k a f o r.
+[1:33] AGENT : Sorry, Folake Okafor. F o l a k e. o k a f o r. Is that right?
+[1:37] CALLER (cut off): Right,
+[1:40] CALLER: Right, thanks.
+[1:49] CALLER: I'm with Clearwater Manufacturing.
+[1:49] AGENT : What's the name of your organization?
+[1:58] CALLER: That's F o l a k e o at clearwater dot com.
+[1:58] AGENT : And you're with Clearwater Manufacturing. What’s your email address?
+[2:11] AGENT : F o
+[2:26] CALLER: That's it, yes.
+[2:26] AGENT : l a k e o@clearwater.com. Is that right?
+[2:42] AGENT : Thanks. Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:48] CALLER: I was hoping for Thursday at 10 AM? I'm in Pacific time.
+[3:17] CALLER: Could you put me down for 10 AM.
+[3:17] AGENT : Let me see what times are open. Sorry, I don't have Thursday at 10 AM. The closest I can find is Friday. 10 AM, 10:30AM or 11 AM. These are half hour meetings. Which one works for you?
+[3:37] AGENT : I've got you down for Friday at 10 AM Pacific time. You'll get an invite by email.
+[3:45] CALLER: No, I'm all set. Thanks for your help.
+[3:49] AGENT : What else can I help you with?
+[3:59] AGENT : You're welcome, Folake. Take care.

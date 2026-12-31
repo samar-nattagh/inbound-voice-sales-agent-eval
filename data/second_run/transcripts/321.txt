@@ -1,0 +1,30 @@
+Call 321 | Talk to sales immediately | name Medium | Outside business hours | Financial services | Preventive maintenance plan
+Caller: Xiaoling Zhang    Objective: You are the head of enterprise infrastructure at an insurance company, and a recent run of server problems has you considering Tarnwell to keep your claims and policy systems running reliably. You want to talk to a sales rep immediately about the Preventive maintenance plan. You say your name, Xiaoling Zhang, plainly, and if the assistant mangles it when repeating it back, you correct it and spell it out letter by letter.
+
+[0:22] CALLER: Hi, is there a sales rep I could talk to right away about preventive maintenance for our servers?
+[0:22] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:43] AGENT : Quick heads up. This call will be recorded.
+[0:50] AGENT : Happy to connect you with sales. What's your full name?
+[0:55] CALLER (cut off): It's Xiaoling
+[0:57] CALLER: It's Xiaoling Zhang.
+[1:04] AGENT : Alright, that's Xiaoling Zhang.
+[1:15] CALLER: Yes.
+[1:15] AGENT : X i a o l i n g. z h a n g. Is that right?
+[1:22] AGENT : Who are you with, Xiaoling?
+[1:22] CALLER: It's Windmere Trust.
+[1:30] AGENT : Okay, you're with Windmere Trust. Can I get your email?
+[1:36] CALLER (cut off): Use xiaoling dot zhang at windmere
+[1:41] CALLER: Use xiaoling dot zhang at windmere dot com.
+[1:56] CALLER: It's W i n d m e r e, after the at.
+[1:57] AGENT : X i a o l i n g dot z h a n g@windmer.com. Is that right?
+[2:25] AGENT : Okay. X i a o l i n g dot z h a n g@windmere.com. Is that right?
+[2:25] CALLER: Yeah, that's correct.
+[3:00] CALLER: Could you do Sunday morning at six?
+[3:00] AGENT : Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[3:18] CALLER: Thursday then. As early as you can. That's Pacific time.
+[3:18] AGENT : Meetings are usually Monday through Friday during business hours. Is there a weekday that works?
+[3:37] AGENT : Okay, let me see what times are open. Thursday, 8 AM or
+[3:45] AGENT : 8:30 AM. These are half hour meetings. Which one works for you?
+[3:45] CALLER: I'll go with 8:30 AM, please.
+[4:03] AGENT : That's confirmed for Thursday at 8:30 AM Pacific time. Look for an email with the invite.
+[4:10] AGENT : Is there anything else you need?

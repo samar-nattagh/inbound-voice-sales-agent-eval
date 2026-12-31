@@ -1,0 +1,29 @@
+Call 112 | Schedule meeting | name Easy | Outside business hours | Healthcare | SummitLink Router
+Caller: Sara Green    Objective: You are Sara Green, the technology manager for a group of community clinics, and you are considering Tarnwell because you are opening new locations and want a network that can grow without adding much to the energy bill. You would like to book a meeting with someone from sales about the SummitLink Router. When the assistant asks for your name, you say it once, plainly.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:14] CALLER: Hi, I wanted to see about booking a meeting with someone from sales to discuss the SummitLink router.
+[0:36] AGENT : Quick heads up. This call will be recorded.
+[0:47] CALLER: My name is Sara Green.
+[0:47] AGENT : I'd be happy to set that up. What's your full name?
+[1:03] AGENT : Sara Green. S a r a. g r e e n. Is that right?
+[1:07] CALLER: That's it, yes.
+[1:16] AGENT : And what organization are you with?
+[1:16] CALLER: It's Eastgate Health.
+[1:27] AGENT : You're with Eastgate Health. What’s your email address?
+[1:27] CALLER (cut off): S a r
+[1:27] CALLER: S a r a at eastgate dot com.
+[1:46] CALLER: It's E a s t g a t e, after the at.
+[1:47] AGENT : Okay, that's S a r a at e a s t g a t dot c o m. Is that right?
+[2:06] CALLER: Yep, you have it.
+[2:06] AGENT : So that's S a r a at e a s t g a t e dot c o m. Is that right?
+[2:22] CALLER: Can you do Sunday at seven in the evening?
+[2:22] AGENT : Give me a second. When would you like to meet?
+[2:38] CALLER: I'd prefer something after six on a weekday. I'm in Eastern time.
+[2:44] AGENT : We normally meet during business hours on weekdays. Which weekday could you do?
+[3:09] AGENT : Sorry, these are pretty late in the day. Thursday, 5:30PM, 6 PM or 6:30PM. Want me to check another day?
+[3:09] CALLER: Could you put me down for 6:30 PM, please.
+[3:32] AGENT : Let me get that on the calendar for you. You're all set for Thursday at 6:30 PM Eastern time. Your invite's on the way.
+[3:41] AGENT : Is there anything else you need?
+[3:41] CALLER: I think that covers it. Thank you.
+[3:51] AGENT : Thanks for calling. Take care.

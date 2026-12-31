@@ -1,0 +1,28 @@
+Call 427 | Research only | name Hard | No meeting | Media streaming | Preventive maintenance plan
+Caller: Ekaterina Smirnova    Objective: Tired of late-night emergency calls whenever hardware fails, you, a senior systems administrator at a streaming company, are considering Tarnwell. You just want to learn about the Preventive maintenance plan for now, since you are nowhere near ready to commit to anything. When the assistant asks for your name, you say Ekaterina Smirnova once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:17] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:21] CALLER: Hi. I'm looking at preventive maintenance because I'm tired of getting called at two in the morning when a server fails.
+[0:43] AGENT : Quick heads up. This call will be recorded.
+[0:57] CALLER: It would. Who actually gets the alert overnight, your team or ours?
+[1:03] AGENT : It can help catch problems earlier. Would it help to schedule the work around lower viewing hours?
+[1:12] AGENT : Wanna schedule a meeting with sales to talk about the maintenance window?
+[1:14] CALLER: No. I mean the alert itself. Would it go to us or to you?
+[1:35] AGENT : I can't confirm that from what I have. Can I ask the sales team to check and email you?
+[1:37] CALLER: Yes, email's good. It's really the overnight coverage I need to understand.
+[1:52] CALLER: Sure. Ekaterina Smirnova.
+[1:53] AGENT : Absolutely. What's your full name?
+[2:12] CALLER: Just the first part, E k a t e r i n a.
+[2:16] AGENT : Got it, that's Katerina Smirnova. K a t e r i n a. s m i r n o v a. Did I get that right?
+[2:39] AGENT : Sorry, Ekaterina Smirnova. E k a t e r i n a. s m i r n o v a. Is that right?
+[2:39] CALLER: Yes.
+[2:48] CALLER: I'm with Marlowe Streaming.
+[2:48] AGENT : Who are you with, Ekaterina?
+[2:58] AGENT : Okay, you're with Marlowe Streaming. Can I get your email?
+[2:58] CALLER: E s m i r n o v a at marlowe dot com.
+[3:21] AGENT : Okay. E s m i r n o v a at m a r l o w e dot com. Is that right?
+[3:22] CALLER: Yep, you have it.
+[3:32] AGENT : Thanks for confirming. Give me a second.
+[3:44] CALLER: No, I'm all set. Thanks for your help.
+[3:44] AGENT : Thanks. The sales team will email you about those alerts. Is there anything else?
+[3:57] AGENT : Anytime. Thanks for calling Tarnwell.

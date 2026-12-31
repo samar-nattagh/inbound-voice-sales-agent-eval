@@ -1,0 +1,30 @@
+Call 433 | Research only | name Easy | No meeting | Financial services | Servers
+Caller: Jess Jones    Objective: As a senior IT analyst at a brokerage firm, you are considering Tarnwell, but today you just want to do some research. You want to learn about Tarnwell and how its Servers could lower the power consumption of your data center without slowing down trade processing, and you are not ready to commit to anything. Your name is Jess Jones, which you say once and plainly.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:14] CALLER: Hi, thanks. I'm just doing some research today. Can you tell me how Tarnwell's servers could help lower power consumption in a data center, but still keep up with fast trade processing?
+[0:32] CALLER (cut off): That's
+[0:32] AGENT : Quick heads up. This call will be recorded.
+[0:51] AGENT : We lose energy efficient infrastructure Tarnwell's energy efficient infrastructure reduces power waste while maintaining enterprise grade performance for data intensive workloads like fast trade processing. Wanna schedule a meeting with sales to see how this works?
+[0:59] CALLER: Sure, it's Jess Jones.
+[1:00] AGENT : Great. I can help arrange that. Could you share your full name?
+[1:15] CALLER: Yes, that's right.
+[1:16] AGENT : Thanks, Jess. Let me spell that back. J e s s j o n e s. Is that correct?
+[1:17] CALLER: Yes, that's correct.
+[1:30] CALLER: I'm with Larkspur Partners.
+[1:30] AGENT : Great, Jess. What company should I associate with your meeting?
+[1:43] CALLER: It's jess dot jones at larkspur dot com.
+[1:43] AGENT : Perfect. You work at Larkspur Partners. What email should I use for your meeting?
+[1:56] AGENT : Give me a second. Just saving those details.
+[2:02] AGENT : Do you have a day and time in mind, or should I find the next available slot?
+[2:03] CALLER: I'm not looking to book a meeting yet. I just want to get some information for now.
+[2:20] CALLER: You already have my info, but that's fine if you want to keep it on file.
+[2:20] AGENT : No problem. Can I grab your contact info so we can follow-up when you're ready?
+[2:41] CALLER: Mostly examples or numbers on how much power companies have saved, and if that affected their system speed at all.
+[2:41] AGENT : Got it, Jess. I'll keep your details on file for future follow-up. What information would be most useful today?
+[3:10] CALLER (cut off): No, I'm just in research mode right now. If you could send me any written info or case studies,
+[3:10] AGENT : Fernbrook Labs cut data center energy use by 35% with Tarnwell servers while maintaining enterprise grade performance for data intensive workloads. Wanna schedule a meeting with sales to see how this works?
+[3:19] AGENT : Fernbrook Labs redo
+[3:25] CALLER (cut off): If you could email me anything on
+[3:34] AGENT : Absolutely. I can have written materials and case studies sent to j e
+[3:48] AGENT : I can share information about Fernbrook Labs, but I can't email materials directly. Would you like me to connect you with sales for case studies?

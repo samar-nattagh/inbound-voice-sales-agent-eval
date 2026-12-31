@@ -1,0 +1,27 @@
+Call 66 | Research only | name Hard | No meeting | Media streaming | Priority Care program
+Caller: Ximena Garcia    Objective: Your streaming company has committed to shrinking the carbon footprint of its operations, and as a platform operations lead you have started looking at Tarnwell. For now you are simply after information about Tarnwell and the Priority Care program, because you are not ready to commit to anything. When the assistant asks for your name, you say Ximena Garcia once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:14] CALLER: Hi, thanks. I'm just looking for some information about Tarnwell and your Priority Care program.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:26] AGENT : Quick heads up. This call will be recorded.
+[0:38] AGENT : Tarnwell's Priority Care program helps organizations scale IT sustainably while reducing energy waste. Wanna schedule a meeting with sales to see how this works?
+[0:38] CALLER: Um, not just yet. I'm mostly doing research right now.
+[1:00] AGENT : No problem. Tarnwell helps organizations scale IT sustainably. Cut energy waste, and support ESG goals without sacrificing performance. What would you like to understand about Priority Care?
+[1:11] CALLER (cut off): Yeah, um, what kind of support and services are included
+[1:16] AGENT : Hey. I'm
+[1:27] AGENT : Let me look that up for you. One minute.
+[1:35] AGENT : I don't have the exact Priority Care details. But Tarnwell provides ongoing support focused on reliable, efficient
+[1:39] AGENT : Wanna explore it with sales?
+[1:56] CALLER: Yes, I'm here.
+[1:56] AGENT : Hey. I'm sorry. Are you still there?
+[2:03] AGENT : No problem. Can I grab your contact
+[2:17] AGENT : Great? Tarnwell's Priority Care helps reduce energy costs while maintaining reliable, high performance IT infrastructure. Wanna schedule a meeting with sales to see how this works?
+[2:24] CALLER: No, not right now. I'm mostly just gathering info for my team.
+[2:42] CALLER: That's fine. I work at Tamarack Studios.
+[2:43] AGENT : No problem. Can I grab your contact info so we can follow-up when you're ready?
+[3:01] AGENT : Great. Thanks. To follow-up, may I have your full name?
+[3:10] CALLER: Sure, it's Ximena Garcia.
+[3:18] CALLER: Yes, I'm still here.
+[3:18] AGENT : Hey. I'm sorry. Are you still there?
+[3:27] AGENT : Let me spell that back. Z a m e n a.
+[3:31] AGENT : G a r c I a. Is that correct?

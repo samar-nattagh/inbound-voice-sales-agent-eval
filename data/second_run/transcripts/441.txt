@@ -1,0 +1,20 @@
+Call 441 | Research only | name Medium | No meeting | Media streaming | Guided Installation
+Caller: Aoife Kavanagh    Objective: In your role as principal infrastructure architect at a streaming company planning several new edge locations, you are considering Tarnwell. You want to learn about Tarnwell and how Guided Installation could help you roll those sites out consistently, with energy-efficient builds at each one, though you are not ready to commit to anything. You state your name, Aoife Kavanagh, in a plain, natural way, but if the assistant repeats it back wrongly, you correct it and spell it out letter by letter.
+
+[0:22] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:23] CALLER: Hi, thanks. I'm researching Guided Installation for a few new edge sites. What does Tarnwell do for a rollout like that?
+[0:43] AGENT : Quick heads up. This call will be recorded.
+[0:59] AGENT : The focus is on getting the sites running efficiently with minimal disruption. Would the sites have the same setup?
+[1:03] CALLER: Pretty much. Do you have a case study showing how long each additional site took?
+[1:26] AGENT : That makes sense. I don't have a site by site breakdown. Could the sales team follow up with an example?
+[1:30] CALLER: Yes please. I'm putting together a comparison, so something in writing would help.
+[1:45] CALLER: Aoife Kavanagh.
+[1:46] AGENT : Sure. May I have your full name?
+[2:03] AGENT : Aoife Cavanaugh. A o I f e. c a v a n a u g h. Did I get that right?
+[2:09] CALLER: It's A o i f e. k a v a n a g h.
+[2:22] AGENT : Okay, the
+[2:32] AGENT : last name is K a v a n a g h. Is that right?
+[2:32] CALLER: Yep, you have it.
+[2:43] AGENT : Thanks. What company are you with?
+[2:48] CALLER: Just to confirm, the last name is K a v a n a g h.
+[3:02] AGENT : Yes, K a v a n a g h. And what company are you with?

@@ -1,0 +1,29 @@
+Call 120 | Schedule meeting | name Medium | Next available slot | Media streaming | Preventive maintenance plan
+Caller: Salma Aziz    Objective: Big premiere nights are what worry you most as the site reliability engineering manager at a video streaming service, since any buffering or outage shows immediately, and you are weighing Tarnwell as a vendor. Your reason for calling is to book a meeting with a sales representative about how the Preventive maintenance plan could keep your critical systems running reliably. Your name is Salma Aziz and you say it in plain speech; if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:16] CALLER: Hi, thanks. I'd like to schedule a meeting with a sales rep to discuss your Preventive maintenance plan.
+[0:16] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:35] AGENT : Quick heads up. This call will be recorded.
+[0:44] CALLER: It's Salma Aziz.
+[0:44] AGENT : I'd be happy to set that up. What's your full name?
+[0:59] CALLER: Yeah, that's correct.
+[0:59] AGENT : I heard Salma Aziz. S a l m a. a z I z. Did I get that right?
+[1:08] CALLER: Lakeshore Media.
+[1:08] AGENT : What's the name of your organization?
+[1:16] CALLER: That's S a l m a dot a z i z at lakeshore dot com.
+[1:16] AGENT : What email should I use?
+[1:42] CALLER: Yep, you have it.
+[1:42] AGENT : Okay. S a l m a dot a z I z@lakeshore.com. Is that right?
+[1:52] AGENT : Thanks. Give me a second.
+[2:10] AGENT : Hey. Sorry, are you still there?
+[2:14] CALLER: Yes, I'm waiting for the times.
+[2:25] CALLER: Nothing specific, just as soon as possible.
+[2:25] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:39] AGENT : And what time zone are you in?
+[2:39] CALLER: Pacific time.
+[2:49] AGENT : And your time zone?
+[2:49] CALLER: Pacific.
+[3:10] CALLER: Let's take 4 PM on Friday.
+[3:10] AGENT : Let me see what times are open. The earliest openings are Friday at 2, 2:30 or 4 PM. These are half hour meetings. Which one works for you?
+[3:26] AGENT : You're booked for Friday at 4 PM Pacific time. You'll get an invite by email.
+[3:34] AGENT : Is there anything else you need?

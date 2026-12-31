@@ -1,0 +1,29 @@
+Call 164 | Talk to sales immediately | name Hard | Time zone outside the US | Manufacturing | Guided Installation
+Caller: Xochitl Mendoza    Objective: Your company is commissioning a new plant that has to start production on schedule and run reliably from day one, and as vice president of plant operations at a manufacturer, you are considering Tarnwell. You want to talk to someone in sales right now about Guided Installation. When the assistant asks for your name, you say Xochitl Mendoza once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:21] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:22] CALLER: Hi, I’d like to talk to someone in sales about Guided Installation for a new plant we’re opening.
+[0:34] AGENT : Quick heads up. This call will be recorded.
+[0:38] AGENT : I can help arrange that. May I have your full name?
+[0:38] CALLER: Sure, it's Xochitl Mendoza.
+[0:57] CALLER: The first name is X o c h i t l.
+[0:58] AGENT : Guided installation for your new plant sounds worth discussing. Let me spell that back. Z o c h I t r m e n d o z a. Is that correct?
+[1:00] CALLER: Yes, that's right now.
+[1:13] CALLER: It's Mendoza.
+[1:13] AGENT : Great. And I have your first name as Sochi. What's your last name?
+[1:29] AGENT : Let me spell that back. X o c h I t l. M e n d o z a.
+[1:31] CALLER: Yes, that's correct.
+[1:32] AGENT : What company are you with?
+[1:45] AGENT : Perfect, Sochi Mendoza. What company are you with?
+[1:49] CALLER: Just to confirm, it's Xochitl Mendoza, not Sochi.
+[2:13] AGENT : Got it. Let me spell the complete name back. X o c h I t l. M e n d o z a. What company are you with?
+[2:24] AGENT : I've got your name confirmed. And can help arrange the sales conversation. What company are you with?
+[2:35] CALLER: I'm with Copperfield Fabrication.
+[2:43] CALLER: Yes, I'm here.
+[2:43] AGENT : Hey. I'm sorry. Are you still there?
+[2:50] AGENT : Got it. You're with Copperfield Fabrication. What's the best email
+[2:53] AGENT : what's the best email address for your meeting?
+[2:58] CALLER: It's x o c h i t l at copperfield dot com.
+[3:13] AGENT : Give me a second. Just saving those details.
+[3:28] AGENT : Thanks, Soti. I have your email as x o chitl@Copperfield.com. Do you have a day and time in mind, or should I find the next available slot?
+[3:46] AGENT : Hey. I'm sorry. Are you still there?

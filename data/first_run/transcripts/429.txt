@@ -1,0 +1,30 @@
+Call 429 | Schedule meeting | name Medium | Outside business hours | Media streaming | Priority Care program
+Caller: Ling Wang    Objective: Delivering high-quality video to a huge audience uses a great deal of energy, and as the engineering lead for content delivery at a streaming platform you want to cut those costs without sacrificing performance. Tarnwell is one of the vendors you are considering, and you want to book time with a sales rep to discuss the Priority Care program. You introduce yourself as Ling Wang, saying the name plainly, and should the assistant get it wrong on repeating it back, you correct it and spell it out letter by letter.
+
+[0:14] CALLER: Hi, I’d like to book some time with a sales rep to talk about your Priority Care program.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:28] AGENT : Quick heads up. This call will be recorded.
+[0:33] AGENT : I can help arrange that. May I have your full name?
+[0:33] CALLER: Sure, it's Ling Wang.
+[0:48] CALLER: No, the last name is W a n g.
+[0:48] AGENT : Great, Ling. Let me spell that back. L I n g w o n g. Is that correct?
+[1:03] CALLER: Yes, that's right.
+[1:03] AGENT : Let me spell that back. L I n g w a n g. Is that correct?
+[1:15] CALLER: I'm with Harborview Studios.
+[1:16] AGENT : Great, Ling. I'd like to get your company name next. What company are you with?
+[1:28] CALLER: It's lingw at harborview dot com.
+[1:29] AGENT : Perfect. You work at Harborview Studios. What email should we use to book your meeting?
+[1:51] CALLER: No, it's l i n g w at harborview dot com.
+[1:51] AGENT : Let me spell that back. Ling@harborview dot c o m. Is that correct?
+[2:17] CALLER: No, it's l i n g w at harborview dot com.
+[2:19] AGENT : Let me spell that back. Liingdu@harbor v I e w dot c o m. Is that correct?
+[2:22] CALLER: Yes, that's correct.
+[2:30] AGENT : Give
+[2:39] AGENT : Great. That's confirmed. Do you have a day and time in mind, or should I find the next available slot?
+[2:39] CALLER: Could I do Sunday evening, around 8 PM?
+[2:54] AGENT : Let me see what times are open.
+[3:07] CALLER: Um, could you tell me what that would be in Central time?
+[3:08] AGENT : Sunday evening isn't available. I have Thursday at twenty two thirty PM UTC, twenty three PM UTC, or twenty three thirty PM UTC. Which works best?
+[3:26] AGENT : In central time, those are Thursday at sixteen thirty PM.
+[3:30] CALLER (cut off): Alright,
+[3:33] AGENT : CT, seventeen PM CT, or seventeen thirty PM CT. Each is thirty minutes. Which works best?

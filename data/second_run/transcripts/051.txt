@@ -1,0 +1,30 @@
+Call 51 | Schedule meeting | name Medium | Time zone outside the US | Healthcare | Priority Care program
+Caller: Lotte van Dijk    Objective: Keeping clinical systems reliable while holding energy costs down is what you care about as chief information officer at a community healthcare provider, and you are considering Tarnwell. You would like to book a meeting with a sales representative to hear what the Priority Care program could do for you. You give your name, Lotte van Dijk, plainly, and should the assistant get it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:13] CALLER: Hi. I'd like to schedule a meeting with a sales rep to discuss the Priority Care program.
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:34] AGENT : Quick heads up. This call will be recorded.
+[0:42] AGENT : I'd be happy to set that up. What's your full name?
+[0:42] CALLER: Lotte van Dijk.
+[1:00] CALLER: It's L o t t e. v a n. d i j k.
+[1:00] AGENT : Alright, that's Lotte van Dyke. L o t t e. v a n. d y k e. Is that right?
+[1:20] AGENT : Okay, Lotte, L o t t e. And van Dijk, V a n   d i j k. Is that right?
+[1:24] CALLER: Yep, you have it.
+[1:36] AGENT : And the company name?
+[1:41] CALLER (cut off): It's
+[1:46] CALLER: It's Bluepeak Health.
+[1:51] AGENT : And you're with Bluepeak Health. What email should I use?
+[1:51] CALLER: Use L o t t e at bluepeak dot com.
+[2:11] CALLER: Yep, you have it.
+[2:11] AGENT : So that's L o t t e@bluepeak.com. Is that right?
+[2:19] AGENT : Okay. Give me a second.
+[2:38] AGENT : Hey. I'm sorry. Are you still there?
+[2:38] CALLER: Yes, I'm here.
+[2:46] CALLER: Could you check what's open in Sydney time?
+[2:47] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[3:13] CALLER: Could you look for something later in the morning?
+[3:13] AGENT : Let me see what times are open. Friday, 6:30 AM, 7 AM or 7:30 AM. Want me to look for something nearer the middle of the day?
+[3:24] AGENT : Let me check another day.
+[3:35] CALLER: Let's take 9 AM, please.
+[3:36] AGENT : Monday I can do 9 AM or 9:30 AM. Both are thirty minutes. Would either work?
+[3:57] AGENT : Let me get that on the calendar for you. That's confirmed for Monday at 9 AM Sydney time. Look for an email with the invite.

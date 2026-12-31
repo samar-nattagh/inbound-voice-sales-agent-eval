@@ -1,0 +1,30 @@
+Call 167 | Talk to sales immediately | name Hard | Specific day and time | Financial services | Preventive maintenance plan
+Caller: Ioana Popescu    Objective: You lead platform reliability at a payments processor, and with a recent outage still fresh in the minds of your executives, you are considering Tarnwell and want to speak with a sales rep right away. What you are after is the Preventive maintenance plan, because keeping your critical systems running reliably matters more to you than anything else. When the assistant asks for your name, you say Ioana Popescu once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:16] CALLER: Hi, can you put me through to sales now? I have a question about preventive maintenance.
+[0:16] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:34] AGENT : Quick heads up. This call will be recorded.
+[0:44] AGENT : Would you like me to arrange a meeting about the preventive maintenance plan?
+[0:45] CALLER: Well, if possible I'd like to speak to somebody now.
+[0:58] AGENT : I'd be happy to help you get in touch. What's your full name?
+[0:58] CALLER: Yeah. Ioana Popescu.
+[1:14] AGENT : Yona Popescu. Y o n a. p o p e s c u. Did I get that right?
+[1:18] CALLER (cut off): It's I o
+[1:23] CALLER: It's I o a n a.
+[1:36] AGENT : Thanks for correcting me. Ioana Popescu. I o a n a. p o p e s c u. Is that right?
+[1:36] CALLER: Yeah, that's correct.
+[1:47] AGENT : And the company name?
+[1:47] CALLER: It's Highland Financial.
+[1:58] CALLER: That's ipopescu at highland dot com.
+[1:58] AGENT : Okay, you're with Highland Financial. Where should we email you?
+[2:11] AGENT : Okay. I p o
+[2:24] AGENT : p e s c u at h i g h l a n d dot com. Is that right?
+[2:24] CALLER: Right, thanks.
+[3:05] AGENT : Thanks for confirming. Give me a second. Do you have a day and time in mind, or should I look for the first opening?
+[3:05] CALLER: How about Thursday at 11 AM? That's Eastern time.
+[3:17] AGENT : Let me see what times are open.
+[3:35] CALLER: I'll go with 11 AM on Friday.
+[3:36] AGENT : Friday I've got 10 AM, 10:30 AM or 11 AM. Each is thirty minutes. Which works best?
+[3:55] AGENT : You're all set for Friday at 11 AM Eastern time. Your invite's on the way.
+[4:02] CALLER: I think that covers it. Thank you.
+[4:02] AGENT : What else can I help you with?

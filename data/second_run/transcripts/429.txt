@@ -1,0 +1,30 @@
+Call 429 | Schedule meeting | name Medium | Outside business hours | Media streaming | Priority Care program
+Caller: Ling Wang    Objective: Delivering high-quality video to a huge audience uses a great deal of energy, and as the engineering lead for content delivery at a streaming platform you want to cut those costs without sacrificing performance. Tarnwell is one of the vendors you are considering, and you want to book time with a sales rep to discuss the Priority Care program. You introduce yourself as Ling Wang, saying the name plainly, and should the assistant get it wrong on repeating it back, you correct it and spell it out letter by letter.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:20] CALLER: Great, thanks. I'd like to book some time with a sales rep to discuss your Priority Care program.
+[0:40] AGENT : Quick heads up. This call will be recorded.
+[0:52] CALLER: Ling Wang.
+[0:52] AGENT : I'd be happy to set that up. What's your full name?
+[1:07] AGENT : Got it, that's Ling Wang. L i n g. w a n g. Is that right?
+[1:07] CALLER: That's correct.
+[1:18] CALLER: I'm with Harborview Studios.
+[1:19] AGENT : Thanks. What company are you with?
+[1:30] AGENT : Okay, you're with Harborview Studios. What's the best email address for you?
+[1:31] CALLER: Use L i n g w at harborview dot com.
+[1:54] AGENT : I have L i n g w at h a r b o r v i e w dot com. Is that right?
+[1:54] CALLER: Yes, that's right.
+[2:14] CALLER: Would Sunday night around eight be possible?
+[2:14] AGENT : Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:28] AGENT : We normally meet during business hours on weekdays. Which weekday could you do?
+[2:30] CALLER: Thursday might work, later in the day.
+[2:43] AGENT : And what time zone are you in?
+[2:50] CALLER (cut off): Central
+[2:54] CALLER: Central time.
+[3:03] AGENT : The latest I can get
+[3:18] AGENT : is four thirty. Thursday, 4 PM or 4:30 PM. These are half hour meetings. Which one works for you?
+[3:18] CALLER: I can make 4 PM on Thursday.
+[3:45] AGENT : Let me get that on the calendar for you. I've got you down for Thursday at 4 PM Central time. You'll get an invite by email.
+[3:55] CALLER: That's all I needed, thank you.
+[3:55] AGENT : What else can I help you with?
+[4:04] AGENT : Anytime. Thanks for calling Tarnwell.

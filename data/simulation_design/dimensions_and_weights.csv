@@ -1,0 +1,22 @@
+dimension,value,weight
+Intent,Schedule meeting,0.45
+Intent,Research only,0.3
+Intent,Talk to sales immediately,0.25
+Name difficulty,Easy (one obvious spelling),0.25
+Name difficulty,"Medium (mixed-origin, some ambiguous letters)",0.4
+Name difficulty,"Hard (long or unusual, needs spelling out and correcting)",0.35
+Industry,Financial services,0.2
+Industry,Healthcare,0.2
+Industry,Media streaming,0.2
+Industry,Manufacturing,0.2
+Industry,Higher education,0.2
+Product,Servers,0.2
+Product,SummitLink Router,0.2
+Product,Preventive maintenance plan,0.2
+Product,Priority Care program,0.2
+Product,Guided Installation,0.2
+Time preference,Next available slot (no preference),0.1
+Time preference,"Rough window, asks what's open",0.2
+Time preference,Specific day and time,0.2
+Time preference,Outside business hours,0.25
+Time preference,Time zone outside the US (e.g. Central European),0.25

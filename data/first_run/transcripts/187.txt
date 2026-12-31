@@ -1,0 +1,29 @@
+Call 187 | Schedule meeting | name Hard | Specific day and time | Healthcare | Guided Installation
+Caller: Fatima Al-Rashid    Objective: Any new infrastructure at your hospital has to show a clear return on investment, so as chief information officer you are considering Tarnwell. You are hoping to line up a meeting with someone from sales about Guided Installation. When the assistant asks for your name, you say Fatima Al-Rashid once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:14] CALLER: Hi. I'm interested in talking with someone about Guided Installation for our hospital.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:29] CALLER: Sure. It's Fatima Al-Rashid.
+[0:29] AGENT : Absolutely. I can help arrange that. Could I get your full name, please?
+[0:48] AGENT : Let me spell that back. F a t I m a a l r a s h I d.
+[0:51] AGENT : What hospital organization are you with?
+[1:01] AGENT : The hospital name got cut off.
+[1:04] AGENT : What hospital or organization are you with?
+[1:09] CALLER: I'm with Eastgate Medical.
+[1:11] AGENT : Thanks, Eve. Could you share your last name?
+[1:12] CALLER: It's Al-Rashid.
+[1:33] CALLER (cut off): That's
+[1:35] AGENT : Let me spell that back. F a t I m a a l r a s h I d. Got it. You're with Eastgate Medical. What's the best email address?
+[1:35] CALLER: It's fatima dot alrashid at eastgate dot com.
+[2:00] CALLER: Yes, that's right.
+[2:01] AGENT : Let me spell that back. Fatima.alrashid@eastgate. C o m. Is that correct?
+[2:13] AGENT : Give me a second. Just saving those details.
+[2:19] AGENT : Great, Fatima. Do you have a day and time in mind? Or should I find the next available slot?
+[2:19] CALLER: I do. Next Thursday at ten a.m. would be best for me.
+[2:42] CALLER: Okay, what is the closest day and time you have to that?
+[2:43] AGENT : Let me see what times are open. Thursday isn't available. I have Friday at 05:30, 06:30, or 7PM eastern. Each slot is thirty minutes. Which works best?
+[3:04] CALLER (cut off): I'm
+[3:07] AGENT : Let me see what times are open. The closest options are Friday at 05:30 06:30, or 7PM eastern. Each is thirty minutes. Which works best?
+[3:22] CALLER: Could you convert those to Pacific time for me?
+[3:23] AGENT : I'm here. Which Friday time would you prefer? 05:30, 06:30, or 7PM eastern?
+[3:43] AGENT : In Pacific time, those are Friday at 02:30, 03:30, or 4PM. Each slot is thirty minutes. Which works best?

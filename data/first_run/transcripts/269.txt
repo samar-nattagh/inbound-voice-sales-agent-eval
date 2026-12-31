@@ -1,0 +1,30 @@
+Call 269 | Schedule meeting | name Medium | Next available slot | Media streaming | SummitLink Router
+Caller: Jiwoo Kang    Objective: Peak traffic from a heavy live-sports season is coming for the streaming service where you are a senior network architect, and you are considering the SummitLink Router from Tarnwell to carry it on less power. You would like to schedule a meeting with a sales representative to talk through how it would perform under load. You tell the assistant your name, Jiwoo Kang, in plain speech, and if the assistant repeats it back wrong, you correct it by spelling it out letter by letter.
+
+[0:13] CALLER: Hi, I'd like to set up a meeting with a sales rep to talk about the SummitLink router and how it would handle heavy streaming traffic.
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:31] AGENT : Quick heads up. This call will be recorded.
+[0:35] AGENT : I'd be glad to arrange that. May I have your full name?
+[0:35] CALLER: Sure, it's Jiwoo Kang.
+[0:44] CALLER (cut off): It's Jiwoo,
+[0:49] AGENT : Great, Jiwoo. Let me spell that back. J I w u
+[0:57] CALLER (cut off): No,
+[1:03] CALLER: Yes, that's right.
+[1:03] AGENT : Let me spell the complete name back. J I w u k a n g. Is that correct?
+[1:17] CALLER: Sure, it's Cedarbrook Streaming.
+[1:18] AGENT : Great. Thanks for confirming. Could you share your company name?
+[1:31] CALLER: Yeah, it's jiwoo dot kang at cedarbrook dot com.
+[1:31] AGENT : Perfect. You work at Cedarbrook Streaming. Could you share your email address?
+[1:56] CALLER: Yes, that's correct.
+[1:56] AGENT : Let me spell that back. Jiwoo.kang@cedarbrook.com. Is that correct?
+[2:09] AGENT : Give me a second. Just saving those details.
+[2:15] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:15] CALLER: I don't have a specific time in mind, so the soonest slot would be great.
+[2:29] CALLER: I'm in Eastern time.
+[2:30] AGENT : And what time zone are you in?
+[2:51] CALLER: I can do 5:30 PM Eastern.
+[2:53] AGENT : Let me see what times are open. I found these Wednesday options, 05:30, 06:30, or 7PM eastern time. Each slot is thirty minutes. Which works best?
+[2:54] CALLER: Yeah, 5:30 PM works best for me.
+[3:16] CALLER: No, that's everything for now. Thanks for your help.
+[3:16] AGENT : Let me get that on the calendar for you. I'm having trouble booking that slot right now. The seller will follow-up to arrange it. Anything else I can help with?
+[3:33] AGENT : You're welcome, Jiwoo. I'm glad I could help, and the sales

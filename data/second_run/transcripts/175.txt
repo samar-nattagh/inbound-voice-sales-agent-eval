@@ -1,0 +1,25 @@
+Call 175 | Research only | name Medium | No meeting | Higher education | Servers
+Caller: Sofia Hernandez    Objective: The servers in the data center at your university are getting old, and as a senior systems administrator you want to find out whether newer ones could deliver the same performance for less energy, so you are considering Tarnwell. You are calling to learn about Tarnwell and its servers, though you are not ready to commit to anything yet. You tell the assistant your name, Sofia Hernandez, plainly, and if it repeats the name back wrongly, you correct it and spell it out letter by letter.
+
+[0:18] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:18] CALLER: Hi. I'm looking into updating our servers at Larkspur College. Could you tell me a little about how yours save energy?
+[0:39] AGENT : Quick heads up. This call will be recorded.
+[0:48] CALLER: Very. Can you tell me what the old machines were in the study and what they were running?
+[0:48] AGENT : That's the idea behind Tarnwell's servers. Would a comparison against older equipment be useful?
+[1:13] CALLER: Okay, as long as it's just by email.
+[1:13] AGENT : That's a fair question. I don't have the original configuration. Can the sales team follow up with the comparison?
+[1:28] AGENT : Okay, email only. What's your full name?
+[1:35] CALLER (cut off): Okay, so
+[1:38] CALLER: Sure, it's Sofia Hernandez.
+[1:54] CALLER: Yep, you have it.
+[1:54] AGENT : Alright, that's Sofia Hernandez. S o f i a. h e r n a n d e z. Is that right?
+[2:05] CALLER: Larkspur College.
+[2:05] AGENT : What's the name of your organization?
+[2:12] AGENT : Okay, you're with Larkspur College. Where should we email you?
+[2:13] CALLER: It's S h e r n a n d e z at larkspur dot edu.
+[2:42] CALLER: That's it, yes.
+[2:42] AGENT : Let me read that back. S h e r n a n d e z@larkspur.edu. Is that right?
+[2:53] AGENT : Give me a second.
+[3:04] CALLER: That's all I needed, thank you.
+[3:04] AGENT : The sales team will follow up by email about the older equipment and the workload. Anything else I can help with?
+[3:15] AGENT : You're very welcome.

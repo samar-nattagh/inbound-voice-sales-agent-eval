@@ -1,0 +1,24 @@
+Call 225 | Research only | name Hard | No meeting | Healthcare | Guided Installation
+Caller: Thandiwe Nkosi    Objective: You are a senior IT project manager at a hospital network with a major infrastructure project ahead, and Tarnwell is among the providers you are considering. Your only aim is to learn about Tarnwell and how Guided Installation could keep disruption to critical systems to a minimum, because you are not ready to commit to anything. When the assistant asks for your name, you say Thandiwe Nkosi once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:13] AGENT : Hi there. I'm
+[0:26] CALLER: Hi, thanks. I'm looking into Guided Installation for a hospital network. What would Tarnwell help us plan?
+[0:26] AGENT : an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:44] AGENT : Quick heads up. This call will be recorded.
+[0:58] AGENT : The rollout covers getting infrastructure installed and running efficiently. Wanna schedule a meeting with sales to see how this works?
+[1:01] CALLER (cut off): I'm not
+[1:06] CALLER: I'm not ready for a meeting. Two of our hospitals share a system. Have you got a hospital example with a rollout timeline?
+[1:16] AGENT : Two hospitals on one system. I don't have a timeline for a rollout like that. Would you like the sales team to send an example if they have one?
+[1:17] CALLER: Yes, could they send me anything they have on that?
+[1:35] AGENT : Okay, email only. Could I have your first and last name?
+[1:36] CALLER: Yeah. Thandiwe Nkosi. I'm with Larkspur Health.
+[1:56] CALLER: It's T h a n d i w e.
+[1:56] AGENT : I heard Tandiwe Nkosi. T a n d i w e. n k o s i. Did I get that right?
+[2:17] CALLER: That's correct.
+[2:17] AGENT : Okay, Thandiwe, T h a n d i w e. And Nkosi, N k o s i. Is that right?
+[2:27] AGENT : And I heard Larkspur Health. Is that right?
+[2:31] CALLER: That's correct.
+[2:40] AGENT : And what's the best email for you?
+[2:59] AGENT : Sorry, are you still there?
+[3:03] CALLER: Yes, I'm here. Could you send any material you have on hospital deployments?
+[3:16] AGENT : Sure. What email should the sales team use?

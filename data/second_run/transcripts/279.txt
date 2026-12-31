@@ -1,0 +1,26 @@
+Call 279 | Schedule meeting | name Medium | Time zone outside the US | Higher education | Priority Care program
+Caller: Katherine Phillips    Objective: Cutting the electricity used by IT equipment is one of your main goals as the energy manager for a university campus, which is why you are considering Tarnwell. You are looking to book time with someone from sales to find out how the Priority Care program could help. You say your name, Katherine Phillips, plainly, but if the assistant repeats it back wrongly, you correct it and spell it out letter by letter.
+
+[0:23] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:29] CALLER (cut off): Great, thanks. I'm
+[0:32] CALLER: Great, thanks. I'm interested in learning more about your Priority Care program, and I'd like to set up a meeting with someone from sales.
+[0:41] AGENT : Quick heads up. This call will be recorded.
+[0:50] AGENT : I'd be happy to set that up. Could I have your first and last name?
+[0:51] CALLER: It's Katherine Phillips.
+[1:11] CALLER: Yep, you have it.
+[1:11] AGENT : Got it, that's Katherine Phillips. K a t h e r i n e. p h i l l i p s. Is that right?
+[1:19] CALLER: I'm with Ironwood College.
+[1:19] AGENT : Who are you with, Katherine?
+[1:30] AGENT : So you're with Ironwood College. What email should I use?
+[1:38] CALLER (cut off): katherine dot phillips
+[1:41] CALLER: katherine dot phillips at ironwood dot edu.
+[2:02] CALLER: Right, thanks.
+[2:02] AGENT : So that's K a t h e r i n e dot p h i l l i p s at i r o n w o o d dot edu. Is that right?
+[2:13] AGENT : Give me a second.
+[2:25] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:29] CALLER: Can you give me the first few times in Singapore time?
+[2:40] AGENT : Okay, let me see what times are open.
+[2:55] AGENT : Sorry, those are pretty early for you. Friday at 6:30, 7 or 7:30 AM. Want me to check for something closer to midday?
+[3:03] CALLER: Is there anything in the afternoon, Singapore time?
+[3:15] AGENT : Let me see what times are open.
+[3:30] AGENT : Monday I have 1 PM or 1:30 PM. They're thirty minutes each. Which works for you?

@@ -1,0 +1,23 @@
+Call 353 | Research only | name Hard | No meeting | Financial services | Priority Care program
+Caller: Lusine Petrosyan    Objective: As a technology strategy lead at an investment firm, you are looking into Tarnwell because the firm wants to hit its sustainability targets without slowing its trading systems. You want to learn about the Priority Care program, but you are only researching and are not ready to commit to anything. When the assistant asks for your name, you say Lusine Petrosyan once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:14] CALLER: Hi, I'm doing some research on Priority Care. We need to lower energy use without slowing our trading systems.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:35] AGENT : Quick heads up. This call will be recorded.
+[0:47] CALLER: No, I'd just like to compare support. What response times are included?
+[0:47] AGENT : The program focuses on both efficiency and performance. Wanna schedule a meeting with sales to see how this works?
+[1:06] AGENT : I don't have that detail here. Could I have the sales team follow up with an answer?
+[1:10] CALLER: Yes, could they send me anything they have on that?
+[1:25] CALLER: Lusine Petrosyan.
+[1:26] AGENT : Sure. Could I have your first and last name?
+[1:33] AGENT : So I have Lucine
+[1:46] CALLER: No, the first name is L u s i n e.
+[1:46] AGENT : Petrosyan. L u c i n e. p e t r o s y a n. Is that right?
+[2:06] AGENT : Alright, Lusine, L u s i n e. And Petrosyan, P e t r o s y a n. Is that right?
+[2:06] CALLER: Yes, that's right.
+[2:18] CALLER: Eastgate Trust.
+[2:18] AGENT : And what organization are you with?
+[2:25] CALLER: It's L u s i n e.
+[2:39] AGENT : So the first part is L u s i n e. What comes after the at?
+[2:44] CALLER: Just to confirm, it's Lusine for my name and the email username.
+[2:55] AGENT : Okay, Lusine. What's the rest of the email address?

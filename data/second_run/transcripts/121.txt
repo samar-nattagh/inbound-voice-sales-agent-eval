@@ -1,0 +1,31 @@
+Call 121 | Talk to sales immediately | name Easy | Time zone outside the US | Healthcare | Priority Care program
+Caller: Beth Miller    Objective: A sustainability target is looming at the regional hospital network where you are IT director, so you are considering Tarnwell and want to reach a sales rep right away. You want to find out whether its Priority Care program could cut your energy costs without putting any patient-facing systems at risk. When the assistant asks who is calling, you simply say Beth Miller, once and plainly.
+
+[0:22] AGENT : Hi there.
+[0:36] CALLER: Hi, could you put me in touch with sales right away? It's about the Priority Care program.
+[0:37] AGENT : I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:56] AGENT : Quick heads up. This call will be recorded.
+[1:10] CALLER: My name is Beth Miller.
+[1:10] AGENT : Happy to connect you with sales. Can I get your full name?
+[1:26] CALLER: Yep, you have it.
+[1:26] AGENT : Beth Miller. B e t h. m i l l e r. Is that right?
+[1:36] CALLER: I'm with Ironwood Medical.
+[1:36] AGENT : Thanks. What company are you with?
+[1:47] AGENT : And you're with Ironwood Medical. Can I get your email?
+[1:50] CALLER (cut off): I was
+[1:54] CALLER: Use B e t h m at ironwood dot com.
+[2:01] AGENT : B e t
+[2:12] AGENT : h m at i r o n w o o d dot com. Is that right?
+[2:19] CALLER (cut off): Um, I
+[2:22] CALLER: Yes, that's right.
+[2:28] AGENT : Okay. Give me a second.
+[2:45] AGENT : Hey. I'm sorry. Are you still there?
+[2:46] CALLER: Yeah, I'm here.
+[2:57] AGENT : Should I find the next available time for you?
+[3:02] CALLER (cut off): Sorry, can
+[3:06] CALLER: Sorry, can you show me the soonest ones?
+[3:13] CALLER: I'm flexible. Can we do this in Singapore time?
+[3:13] AGENT : And what time zone are you in?
+[3:34] CALLER: Could you look for something later in the morning?
+[3:34] AGENT : I found three options. Wednesday, 6:30AM, 7 AM or 7:30AM. Want me to look for something nearer the middle of the day?
+[3:48] AGENT : Let me check another day.

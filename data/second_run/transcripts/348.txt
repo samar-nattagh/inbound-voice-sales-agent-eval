@@ -1,0 +1,29 @@
+Call 348 | Schedule meeting | name Easy | Outside business hours | Financial services | Servers
+Caller: Nancy Smith    Objective: You serve as chief technology officer of a growing wealth management firm, and the data center behind your portfolio analytics costs more to power every year, so you are considering Tarnwell. You want to book time with someone from sales to discuss Tarnwell servers that keep the analytics fast while bringing the energy bill down. Nancy Smith is your name, and you state it once, plainly, when the assistant asks.
+
+[0:19] CALLER: Hi, thanks for taking my call. I'd like to talk to someone about your servers for data centers, and maybe schedule a meeting with sales.
+[0:19] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:40] AGENT : Quick heads up. This call will be recorded.
+[0:48] AGENT : I'd be happy to set that up. What's your full name?
+[0:48] CALLER: Nancy Smith.
+[1:04] CALLER: Yes, that's right.
+[1:04] AGENT : Nancy Smith. N a n c y. s m i t h. Is that correct?
+[1:14] CALLER: It's Marlowe Financial.
+[1:14] AGENT : What's the name of your organization?
+[1:25] CALLER: That's N s m i t h at marlowe dot com.
+[1:26] AGENT : What's the best email address for you?
+[1:47] CALLER: Yep, you have it.
+[1:47] AGENT : Okay, that's N s m i t h at m a r l o w e dot com. Is that right?
+[2:05] CALLER: How about Sunday, say 7 PM?
+[2:05] AGENT : Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:19] AGENT : We normally meet during business hours on weekdays. Which weekday could you do?
+[2:23] CALLER: Thursday then, as late as possible.
+[2:35] CALLER: Central time.
+[2:35] AGENT : And what time zone are you in?
+[2:41] AGENT : Let me see what times are open.
+[2:55] CALLER: Could you put me down for 4:30 PM on Thursday.
+[2:56] AGENT : The latest I can get is four thirty. Thursday, 4 PM or 4:30 PM. Each is thirty minutes. Which works best?
+[3:14] AGENT : You're all set for Thursday at 4:30 PM Central time. Your invite's on the way.
+[3:24] CALLER: Nothing else, thanks.
+[3:24] AGENT : What else can I help you with?
+[3:34] AGENT : You're welcome. Have a good day.

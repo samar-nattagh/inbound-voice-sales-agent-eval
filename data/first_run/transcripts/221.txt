@@ -1,0 +1,32 @@
+Call 221 | Schedule meeting | name Medium | Specific day and time | Healthcare | Guided Installation
+Caller: Quynh Hoang    Objective: Installing new infrastructure at a hospital without interrupting the systems that clinicians rely on is the challenge in front of you as an IT project manager, and you are considering Tarnwell to help. What you are after is a meeting with someone from sales about Guided Installation. When asked, you say your name, Quynh Hoang, plainly; if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:21] CALLER: Hi, thanks. I'm looking to set up a meeting with someone from sales about Guided Installation.
+[0:22] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:35] AGENT : Quick heads up. This call will be recorded.
+[0:39] AGENT : I'd be glad to arrange that. May I have your full name?
+[0:45] CALLER: Sure, it's Quynh Hoang.
+[0:54] CALLER (cut off): It's
+[1:01] AGENT : Thanks, Quinn. Let me spell that back. Q u I n n h u
+[1:03] CALLER (cut off): No,
+[1:08] CALLER (cut off): No, it's Q u y n h.
+[1:08] AGENT : Let me spell that back. Q u I n n. What's your last name?
+[1:12] AGENT : No problem. I need your
+[1:23] CALLER: Yes, that's my full name.
+[1:23] AGENT : Let me spell that back. Q u I n n h u. Is that your complete name?
+[1:29] AGENT : Let me spell that back. Q
+[1:40] CALLER (cut off): I'd
+[1:42] AGENT : Thanks, Quinn Huang. I have your full name. What company are you What company are you with?
+[1:42] CALLER: I'm sorry, I'd rather not share my company name at this time.
+[2:00] CALLER: Is there any way to schedule without giving my company name?
+[2:00] AGENT : No problem. I need your company name to book the meeting with the right person. Can you share it?
+[2:15] CALLER: Okay, I understand. Can you tell me what information is actually needed for the meeting itself?
+[2:16] AGENT : I need your company name to book the meeting with the right person. Can you share it?
+[2:21] CALLER: I'm not comfortable sharing my company name right now, but I can answer any other questions you need for scheduling.
+[2:43] CALLER: Alright, could you tell me more about what Guided Installation includes for a hospital environment?
+[2:43] AGENT : No problem. I can answer product questions. But I can't book a meeting without your company name. Would you like product details instead?
+[2:48] CALLER (cut off): Yes, please. I'm interested in how you handle installation without interrupting clinical systems.
+[2:56] AGENT : For
+[3:02] CALLER (cut off): I'd also like
+[3:10] AGENT : We plan installations around clinical operations to minimize disruption while improving
+[3:21] AGENT : Absolutely. What else would you like to know about installation?

@@ -1,0 +1,32 @@
+Call 330 | Talk to sales immediately | name Medium | Outside business hours | Financial services | SummitLink Router
+Caller: Stephanie Meyer    Objective: You are a network manager for a credit union, and you are weighing Tarnwell as a way to bring down the energy costs of your branch networking without sacrificing performance. Your aim is to reach a sales rep right away to ask about the SummitLink Router. When asked, you simply say that you are Stephanie Meyer, and if the assistant gets the name wrong on the read-back, you correct it and spell it out letter by letter.
+
+[0:22] CALLER: Hi, thanks. I'd like to talk to a sales rep about the SummitLink router.
+[0:22] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:41] AGENT : Quick heads up. This call will be recorded.
+[0:55] AGENT : Happy to connect you with sales. Could I have your first and last name?
+[1:00] CALLER (cut off): Sure, it's Stephanie
+[1:04] CALLER: Sure, it's Stephanie Meyer.
+[1:18] CALLER: That's it, yes.
+[1:18] AGENT : So I have Stephanie Meyer. S t e p h a n i e. m e y e r. Is that right?
+[1:28] AGENT : Thanks. What company are you with?
+[1:31] CALLER (cut off): I'm with
+[1:33] CALLER: I'm with Highland Partners.
+[1:38] CALLER: Sure. stephanie at highland dot com.
+[1:38] AGENT : What email should I use?
+[2:01] AGENT : S t e p h a n i e@highland.com. Is that right?
+[2:07] CALLER (cut off): Let me
+[2:10] CALLER: Right, thanks.
+[2:31] AGENT : Thanks. Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:36] CALLER (cut off): Can you do Sunday at seven
+[2:38] CALLER: Can you do Sunday at seven in the evening?
+[2:51] CALLER: Thursday if you have anything after five. That's Mountain time.
+[2:51] AGENT : Meetings are usually Monday through Friday during business hours. Is there a weekday that works?
+[3:14] AGENT : The latest I can get is four thirty. Thursday, 4 PM or 4:30 PM. These are half hour meetings. Which one works for you?
+[3:20] CALLER (cut off): Um, I
+[3:25] CALLER: I'll go with 4:30 PM on Thursday.
+[3:37] AGENT : Let me get that on the calendar for you. You're all set for
+[3:49] AGENT : Thursday at 4:30 PM Mountain time. You'll get an invite by email.
+[3:54] CALLER: I think that covers it. Thank you.
+[3:54] AGENT : Is there anything else you need?
+[4:07] AGENT : You're welcome, Stephanie. Take care.

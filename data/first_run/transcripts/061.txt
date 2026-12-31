@@ -1,0 +1,28 @@
+Call 61 | Schedule meeting | name Easy | Outside business hours | Financial services | Servers
+Caller: Emma Cook    Objective: You head infrastructure at an insurance company in the financial services industry. Your risk modeling workloads keep outgrowing current capacity, so you are considering Tarnwell as a way to scale up sustainably. You want to arrange a meeting with someone from sales about Tarnwell Servers. Your name is Emma Cook, and you say it once, plainly.
+
+[0:33] CALLER: Great, thanks. I'd like to talk with someone about scaling up our infrastructure with your servers.
+[0:33] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:47] AGENT : Quick heads up. This call will be recorded.
+[0:51] CALLER: Sure, it's Emma Cook.
+[0:51] AGENT : Great. I can help arrange that. May I have your full name?
+[1:08] CALLER: Yes, that's correct.
+[1:09] AGENT : Great, Emma. I'll help arrange package. Let me spell that back. E m m a. C o o k. Did I get that right?
+[1:19] CALLER: I'm with Bluepeak Financial.
+[1:19] AGENT : Great, Emma. What company are you with?
+[1:32] CALLER: Sure, it's emma dot cook at bluepeak dot com.
+[1:33] AGENT : Got it. You're with BluePeak Financial. What's the best email address for the meeting details?
+[1:59] CALLER: Yes, that's right.
+[1:59] AGENT : Let me spell that back. Emma.cook@bluepeak. C o m. Is that correct?
+[2:10] AGENT : Give me a second. Just saving those details.
+[2:17] AGENT : Do you have a day and time in mind? Or would you like me to find the next available slot?
+[2:18] CALLER: Um, could I do a meeting this Sunday around 8PM Eastern time?
+[2:40] CALLER: Okay, what times do you have available instead?
+[2:40] AGENT : Let me see what times are open. Sunday evening isn't available through the scheduler right now. Would you like me to try another day or time?
+[2:55] AGENT : Let me see what times are open.
+[3:04] CALLER: Alright, let's go with Wednesday at three PM Eastern.
+[3:04] AGENT : I have openings Wednesday at 02:30, three, or 4PM eastern. Each slot is thirty minutes. Which works best?
+[3:18] AGENT : Let me get that on the calendar for you.
+[3:28] CALLER: No, that's all for now. Thanks for your help.
+[3:28] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. There anything else I can help with?
+[3:42] AGENT : You're very welcome, Emma. Have a great day.

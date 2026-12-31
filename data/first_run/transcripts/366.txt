@@ -1,0 +1,26 @@
+Call 366 | Schedule meeting | name Hard | Outside business hours | Healthcare | Priority Care program
+Caller: Wanjiru Kamau    Objective: Your goal for this call is to book a meeting with someone from sales who can explain what the Priority Care program includes. You are the vice president of health information systems at a multi-hospital group, and you are considering Tarnwell because you need to bring down the energy cost of your data centers while keeping clinical applications dependable. When the assistant asks for your name, you say Wanjiru Kamau once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:15] CALLER: Hi. I'd like to book a meeting with sales to learn more about the Priority Care program.
+[0:28] AGENT : Quick heads up. This call will be recorded.
+[0:33] AGENT : I'd be glad to arrange that. May I have your full name?
+[0:33] CALLER: Sure. My name is Wanjiru Kamau.
+[0:50] CALLER: Yes, that's correct.
+[0:50] AGENT : Let me spell that back. W a n j I r o k a m a u. Did I get that right?
+[1:00] AGENT : Great. Thanks. What company are you with?
+[1:04] CALLER: What else do you need from me to set up the meeting?
+[1:17] CALLER: Oakmont Clinics.
+[1:18] AGENT : To book it, I just need your company name and email. What company are you with?
+[1:37] AGENT : Give me a second. Just saving those details. And what's your email address? Please say it slowly so I can verify it.
+[1:37] CALLER: Sure. It's w a n j i r u, period, k a m a u, at, o a k m o n t, period, c o m.
+[2:01] CALLER (cut off): Of course. w a n j i r u, period, k a m a
+[2:01] AGENT : I heard yanjiru.kamau@Oakmont.com. Could you spell your email address again slowly?
+[2:07] AGENT : No problem.
+[2:26] AGENT : I heard w a n j I r u dot k a m a u. Could you finish the email address after at
+[2:26] CALLER: Yes, after at, it's o a k m o n t, period, c o m.
+[2:50] CALLER: Can I do Friday at midnight UTC?
+[2:51] AGENT : Let me see what times are open. I found Friday at 10:30 or 11:30PM or midnight Saturday UTC. Each slot is thirty minutes. Which works best?
+[3:03] AGENT : Let me get that on the calendar for you.
+[3:10] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I
+[3:18] AGENT : Yes. Your meeting is confirmed for midnight UT Is there anything else I can help with?

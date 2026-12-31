@@ -1,0 +1,33 @@
+Call 436 | Research only | name Easy | No meeting | Healthcare | Preventive maintenance plan
+Caller: Alex Moore    Objective: As the practice administrator for a physician group, you need patient records to stay available around the clock, so you are considering Tarnwell. Today you only want to learn how its Preventive maintenance plan works, with no commitment to anything. You say your name, Alex Moore, once, plainly.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:14] CALLER: Hi, I just wanted to learn how your Preventive maintenance plan works.
+[0:37] CALLER: Um, not just yet. I'd really just like to understand what the Preventive plan actually covers, if that's okay.
+[0:37] AGENT : Quick heads up. This call will be recorded. Tarnwell's maintenance plans help protect against data loss and keep operations running. Across on premises and cloud environments. Wanna schedule a meeting with sales to see how this works?
+[1:02] CALLER: I get that, but before I book anything, can you just say if it includes real time monitoring, or only scheduled checkups?
+[1:02] AGENT : The preventive plan helps prevent data loss. And support business continuity across on premises and cloud environments. A specialist can explain the exact coverage. Could we schedule a brief discussion?
+[1:18] AGENT : Let me look that up for you. One minute.
+[1:32] AGENT : I can't confirm the preventive plan's exact cadence. Tarnwell does offer real time monitoring and related services. So a specialist should verify coverage. Could we arrange a brief discussion?
+[1:32] CALLER: Yeah, I think that makes sense. What do you need from me to set something up?
+[1:47] CALLER: Yeah, it's Alex Moore.
+[1:48] AGENT : Great. I'll need your full name first. What's your first and last name?
+[2:03] CALLER: Yes, that's right.
+[2:04] AGENT : Let me spell that back. A l e x m o o r e. Is that correct?
+[2:05] CALLER: Yeah, that's correct.
+[2:19] AGENT : Great. I've got your name. What company are you with?
+[2:24] CALLER: I'm with Maplewood Medical.
+[2:39] AGENT : Got it. You're with Maplewood Medical. What email address should I use for the meeting?
+[2:40] CALLER: It's a l e x m at maplewood dot com.
+[3:00] CALLER: No, it's a l e x m at maplewood dot com.
+[3:02] AGENT : Let me spell that back. L e x m at m a p l e w o o d dot com. Is that correct?
+[3:04] CALLER: Yes, that's right.
+[3:18] AGENT : Give me a second. Just saving those details.
+[3:25] AGENT : Great, Alex. Do you have a day and time in mind? Or would you like me to find the next available slot?
+[3:25] CALLER: Um, not really. What times do you have available?
+[3:43] CALLER: I'm in Central time.
+[3:43] AGENT : And what time zone are you in?
+[4:07] CALLER: Let's do Wednesday at six PM central.
+[4:07] AGENT : Let me see what times are open. I have Wednesday at 05:30, six, or 06:30PM central. Each slot is thirty minutes. Which works best?
+[4:23] AGENT : Let me get that on the calendar for you.
+[4:27] AGENT : Perfect, Alex. You're all set for

@@ -1,0 +1,30 @@
+Call 25 | Schedule meeting | name Hard | Outside business hours | Higher education | Priority Care program
+Caller: Agnieszka Kowalczyk    Objective: As the director of research computing at a university, you are weighing Tarnwell as a way to scale campus computing capacity sustainably while research demand keeps climbing. You want to book a meeting with someone from sales to find out what the Priority Care program could do for you. When the assistant asks for your name, you say Agnieszka Kowalczyk once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:19] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:20] CALLER: Hi, thanks. I'd like to schedule a meeting with your sales team to discuss the Priority Care program.
+[0:41] AGENT : Quick heads up. This call will be recorded.
+[0:51] AGENT : Absolutely, I can set that up. May I have your full name?
+[0:51] CALLER: Sure. Agnieszka Kowalczyk.
+[1:14] AGENT : Okay, so that's Agnieszka Kovalchik. A g n i e s z k a. k o v a l c h i k. Is that right?
+[1:14] CALLER: Just the last name. K o w a l c z y k.
+[1:36] AGENT : So I have Agnieszka, A g n i e s z k a. And Kowalczyk, K o w a l c z y k. Is that right?
+[1:40] CALLER: That's correct.
+[1:51] AGENT : And what organization are you with?
+[1:55] CALLER: Maplewood College.
+[2:05] CALLER: Use A g n i e s z k a dot k o w a l c z y k at maplewood dot edu.
+[2:05] AGENT : Okay, you're with Maplewood College. Can I get your email?
+[2:28] AGENT : Okay. A g n i
+[2:46] AGENT : e s z k a dot k o w a l c z y k@maplewood.edu. Is that right?
+[2:50] CALLER (cut off): Right,
+[2:53] CALLER: Right, thanks.
+[3:08] CALLER: Saturday night at nine if you have it.
+[3:08] AGENT : Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[3:25] CALLER: Wednesday if you have anything after five. I'm in Eastern time.
+[3:25] AGENT : Meetings are usually Monday through Friday during business hours. Is there a weekday that works?
+[3:52] CALLER: I'll go with 4:30 PM on Wednesday.
+[3:52] AGENT : Eastern time, okay. Let me see what times are open. Wednesday, 4 PM or 4:30PM. Which of those works for a thirty minute call?
+[4:21] AGENT : Let me get that on the calendar for you. I've got you down for Wednesday at 4:30PM Eastern time. You'll get an invite by email.
+[4:30] CALLER: Nothing else, thanks.
+[4:30] AGENT : What else can I help you with?
+[4:39] AGENT : You're welcome, Agnieszka. Take care.

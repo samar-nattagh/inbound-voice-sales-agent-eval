@@ -1,0 +1,33 @@
+Call 329 | Talk to sales immediately | name Easy | Time zone outside the US | Media streaming | Priority Care program
+Caller: Anna Hall    Objective: A surge in subscribers has the fast-growing streaming startup where you are chief operating officer looking to expand capacity without letting energy costs run away, and you are considering Tarnwell. You want to be put through to a sales rep right now to hear what the Priority Care program offers. Your name is Anna Hall; you say it just once, in a plain, clear voice.
+
+[0:15] CALLER: Hi, um, I'd like to speak with a sales rep about the Priority Care program.
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:27] AGENT : Quick heads up. This call will be recorded.
+[0:32] CALLER: Sure, it's Anna Hall.
+[0:32] AGENT : Absolutely. I can help arrange that. May I have your full name?
+[0:47] AGENT : Great, Anna. Let me spell that back. A n n a h a l l. Is that correct?
+[0:48] CALLER: Yes, that's right.
+[0:58] AGENT : Great, Anna. What company are you with?
+[1:04] CALLER: I'm with Silverline Media.
+[1:17] AGENT : Got it. You're with Silverline Media. What email should we use for your meeting?
+[1:17] CALLER: It's a n n a h at s i l v e r l i n e dot com.
+[1:40] CALLER: No, that's not right. It's a n n a h at s i l v e r l i n e dot com.
+[1:40] AGENT : Let me spell that back. Annah@psilverline.com. Is that correct?
+[2:06] AGENT : Let me spell that back completely. Nnah@silverline. C o m. Is that correct?
+[2:19] CALLER (cut off): No, it's
+[2:23] AGENT : Hey. I'm sorry. Are you still there?
+[2:24] CALLER: Yes, I'm here. The email is a n n a h at s i l v e r l i n e dot com.
+[2:49] CALLER: I don't have a specific time in mind. Could you share some available slots?
+[2:49] AGENT : Give me a second. Just saving those details. Great, Anna. Do you have day and time in mind, or should I find the next available slot?
+[3:15] AGENT : Let me see what times are open. I found three options, Thursday at 6PM or 06:30PM, or Friday at 12:30PM. Each is thirty minutes. Which works best?
+[3:16] CALLER: Just to confirm, are those in Singapore time?
+[3:32] CALLER: I'm in Singapore time zone.
+[3:32] AGENT : No. Those were in eastern time. What time zone are you in?
+[3:58] CALLER: Great, seven a m Friday then.
+[3:59] AGENT : Let me see what times are open. In Singapore time, I found Friday at 7AM or 07:30AM, or Saturday at 01:30AM. Each is thirty minutes. Which works best?
+[4:01] CALLER: Seven a m Friday is good for me.
+[4:22] CALLER: Great, thanks for your help today.
+[4:24] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[4:25] CALLER: No, that's everything for now. Have a nice day.
+[4:44] AGENT : You're very welcome, Anna. Have a wonderful day, and we'll

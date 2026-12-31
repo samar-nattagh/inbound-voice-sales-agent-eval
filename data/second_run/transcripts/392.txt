@@ -1,0 +1,18 @@
+Call 392 | Research only | name Easy | No meeting | Media streaming | Servers
+Caller: Kelly Wilson    Objective: As an infrastructure analyst at an online video platform, you are considering Tarnwell while capacity planning gets underway. For this call you only want to learn about the company and how its Servers could help you grow without a matching jump in energy costs, and you are not ready to commit to anything. You give your name, Kelly Wilson, one time and without any fuss.
+
+[0:12] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:14] CALLER: Hi, I'm doing capacity planning for a video platform. What kind of power savings has Tarnwell seen with servers?
+[0:32] AGENT : Quick heads up. This call will be recorded.
+[0:46] CALLER: No, I'd like to read up on it first. How much of that came from the servers themselves versus cooling?
+[0:46] AGENT : There's a data center example with a thirty five percent reduction in energy use. That's for the site overall. Wanna schedule a meeting with sales to see how this works?
+[0:57] AGENT : I don't have that breakdown. Would you be open to fifteen minutes with sales to go over the numbers?
+[1:00] CALLER: I'd rather read something. Is there a write-up?
+[1:21] CALLER: Yes please. I'm putting together a comparison, so something in writing would help.
+[1:22] AGENT : I can ask the sales team to send you any details they have. Would that help?
+[1:41] AGENT : Okay, email only. May I have your full name?
+[1:41] CALLER: Yeah. Kelly Wilson.
+[2:01] AGENT : So I have Kelly Wilson. K e l l y. w i l s o n. Did I get that right?
+[2:01] CALLER: That's it, yes.
+[2:12] AGENT : Thanks, Kelly. What company are you with?
+[2:32] AGENT : I'm sorry, are you still there?

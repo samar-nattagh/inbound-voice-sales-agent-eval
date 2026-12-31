@@ -1,0 +1,31 @@
+Call 266 | Schedule meeting | name Medium | Rough window, asks what's open | Higher education | Guided Installation
+Caller: Eunji Yoon    Objective: You are the technology planning manager for a new science building at a university, and you are looking into Tarnwell to get its computing infrastructure deployed efficiently and sustainably. Your goal for the call is to get a meeting booked with someone from sales to discuss Guided Installation. Your name is Eunji Yoon, which you say plainly; if the assistant's read-back is wrong, you correct it and spell it out letter by letter.
+
+[0:23] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:26] CALLER (cut off): Hi. I'd like
+[0:28] CALLER: Hi. I'd like to schedule a meeting with someone in sales to discuss guided installation options for a new science building we're planning.
+[0:35] AGENT : Quick heads up. This call will be recorded.
+[0:45] AGENT : I'd be happy to set that up. Can I get your full name?
+[0:48] CALLER (cut off): I was
+[0:52] CALLER: Sure. Eunji Yoon.
+[0:57] AGENT : Okay, so that's
+[1:08] AGENT : Eunji Yoon. E u n j i. y o o n. Is that right?
+[1:12] CALLER: Right, thanks.
+[1:19] AGENT : Who are you with, Eunji?
+[1:23] CALLER (cut off): Cedarbrook
+[1:28] CALLER: Cedarbrook Institute.
+[1:33] CALLER: E u n j i y at cedarbrook dot edu.
+[1:33] AGENT : You're with Cedarbrook Institute. Where should we email you?
+[1:56] CALLER: Right, thanks.
+[1:56] AGENT : Let me read that back. E u n j i y@cedarbrook.edu. Is that right?
+[2:04] AGENT : Okay. Give me a second.
+[2:18] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:24] CALLER (cut off): Yeah,
+[2:26] CALLER: Could you check afternoons next week? That's Eastern time.
+[2:32] AGENT : Eastern time, thanks. Let me see what times are open.
+[2:45] CALLER: I'll go with 1:30 PM, please.
+[2:45] AGENT : I have a few in that window. Thursday at 1:30, 2 or 3:30 PM. These are half hour meetings. Which one works for you?
+[3:01] AGENT : You're all set for Thursday at 1:30 PM Eastern time. Your invite's on the way.
+[3:08] CALLER: No, I'm all set. Thanks for your help.
+[3:08] AGENT : Is there anything else you need?
+[3:19] AGENT : You're very welcome.

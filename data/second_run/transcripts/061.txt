@@ -1,0 +1,30 @@
+Call 61 | Schedule meeting | name Easy | Outside business hours | Financial services | Servers
+Caller: Emma Cook    Objective: You head infrastructure at an insurance company in the financial services industry. Your risk modeling workloads keep outgrowing current capacity, so you are considering Tarnwell as a way to scale up sustainably. You want to arrange a meeting with someone from sales about Tarnwell Servers. Your name is Emma Cook, and you say it once, plainly.
+
+[0:21] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:22] CALLER: Hi. I'd like to talk with someone about scaling up our infrastructure with your servers.
+[0:42] AGENT : Quick heads up. This call will be recorded.
+[0:47] AGENT : Of course. Let's
+[0:58] CALLER: Emma Cook.
+[0:58] AGENT : find a time for you. Could I have your first and last name?
+[1:11] AGENT : I heard Emma Cook. Is that right?
+[1:17] CALLER (cut off): That's it,
+[1:20] CALLER: That's it, yes.
+[1:29] CALLER: Bluepeak Financial.
+[1:29] AGENT : Thanks. What company are you with?
+[1:38] AGENT : So you're with Bluepeak Financial. Where should we email you?
+[1:40] CALLER: Sure. emma dot cook at bluepeak dot com.
+[2:03] AGENT : Let me read that back. E m m a dot c o o k@bluepeak.com. Is that right?
+[2:05] CALLER: Yep, you have it.
+[2:23] AGENT : Okay. Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:25] CALLER: Can you do Sunday at eight in the evening?
+[2:41] CALLER: Thursday if you have anything after five.
+[2:41] AGENT : We usually book for weekday business hours. Which day would suit you?
+[2:55] CALLER: Eastern time.
+[2:55] AGENT : And what time zone are you in?
+[3:18] AGENT : Eastern time, okay. Let me see what times are open. The latest I can get is four thirty. Thursday, 4 PM or 4:30PM. Which of those works for a thirty minute call?
+[3:18] CALLER: I'll go with 4:30 PM, please.
+[3:44] AGENT : Let me get that on the calendar for you. I've got you down for Thursday at 4:30PM Eastern time. You'll get an invite by email.
+[3:49] AGENT : Is there anything else you need?
+[3:49] CALLER: I think that covers it. Thank you.
+[4:00] AGENT : You're welcome, Emma. Take care.

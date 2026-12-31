@@ -1,0 +1,27 @@
+Call 452 | Schedule meeting | name Hard | Rough window, asks what's open | Manufacturing | Priority Care program
+Caller: Zeynep Yilmaz    Objective: You are a sustainability and facilities technology manager at a plastics manufacturer, and you are considering Tarnwell for the Priority Care program as part of your push to cut energy use across the plant. You would like to schedule a meeting with someone from sales to find out what the program involves. When the assistant asks for your name, you say Zeynep Yilmaz once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:14] CALLER: Hi, I’d like to set up a meeting with someone from sales to talk about the Priority Care program.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:27] AGENT : Quick heads up. This call will be recorded.
+[0:31] CALLER: Sure, it's Zeynep Yilmaz.
+[0:31] AGENT : I can help set that up. May I have your full name?
+[0:47] CALLER: It's z e y, then n e p.
+[0:48] AGENT : Let me spell that back. V a n e y I l m a z. Did I get your full name right?
+[1:04] CALLER: Yes, that's right.
+[1:04] AGENT : Let me spell that back. V e y n e p. Did I get your full name right?
+[1:15] CALLER: I'm with Maplewood Fabrication.
+[1:15] AGENT : Great. I've got your name. What company are you with?
+[1:28] AGENT : Perfect. You work at Maplewood Fabrication. What email address should I use for the meeting?
+[1:28] CALLER: It's z y i l, m a z at maplewood dot com.
+[1:50] CALLER: Yes, that's correct.
+[1:50] AGENT : Let me spell that back. Zyilmas@maplewood.com. Is that correct?
+[2:02] AGENT : Give me a second. Just saving those details.
+[2:08] CALLER: I’m looking for something next week, maybe late morning or early afternoon Mountain time. What’s available in that window?
+[2:09] AGENT : Do you have a day and time in mind? Or would you like me to find the next available slot?
+[2:33] CALLER: Friday at 2:30 PM works for me.
+[2:33] AGENT : Let me see what times are open. I found Friday at 02:30, 03:30, or 4PM mountain time. Each slot is thirty minutes. Which works best?
+[2:46] AGENT : Let me get that on the calendar for you.
+[2:55] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[2:56] CALLER: No, that’s everything for now. Thanks for your help.
+[3:11] AGENT : Glad I could help. Have a great day, and feel free to reach out if anything else comes up.

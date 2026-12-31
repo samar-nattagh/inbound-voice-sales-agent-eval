@@ -1,0 +1,30 @@
+Call 267 | Schedule meeting | name Easy | Specific day and time | Higher education | Priority Care program
+Caller: Mary Taylor    Objective: You are the director of academic technology at a university, and with demand for online and hybrid courses growing, you are seriously considering Tarnwell to help your infrastructure keep pace. You would like to book a meeting with someone from sales about the Priority Care program. Your name is Mary Taylor, and you say it once, plainly.
+
+[0:14] CALLER: Hi, I'd like to schedule a meeting with someone from sales about the Priority Care program.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:28] AGENT : Quick heads up. This call will be recorded.
+[0:31] AGENT : I'd be happy to help schedule that. May I have your full name?
+[0:31] CALLER: Sure, it's Mary Taylor.
+[0:48] AGENT : Great, Mary. Let me spell that back. M a r y t a y l o r. Did I get that right?
+[0:54] CALLER: Yes, that's correct.
+[1:05] AGENT : Thanks, Mary. What company are you with?
+[1:11] CALLER: Was there anything else you needed from me to get the meeting set up?
+[1:25] CALLER: Lakeshore College.
+[1:25] AGENT : Yes. Just your company and email. What company are you with?
+[1:38] CALLER: It's m t a y. l o r at l a k e. s h o r e dot e d u.
+[1:38] AGENT : Got it. You're with Lakeshore College. What's the best email address for the meeting details?
+[2:10] CALLER: Go ahead, I'll confirm it for you.
+[2:11] AGENT : Let me spell that back. Mti.lor@lakeshore.edu. Is that correct?
+[2:12] CALLER: No, that's not right. It's m t a y. l o r at l a k e. s h o r e dot e d u.
+[2:32] AGENT : Thanks for correcting me.
+[2:41] CALLER: Let me know if you need me to spell any part again.
+[2:41] AGENT : I have mtay.lor@lake.shore dot e d u. Is that correct?
+[2:58] CALLER: I do, actually. Could I get Thursday at 10AM Mountain time?
+[2:59] AGENT : Thanks, Mary. Do you have a day and time in mind, or should I find the next available slot?
+[3:25] AGENT : Let me see what times are open. Thursday isn't available. Friday offers ten, 10:30, or 11:30AM mountain time, each thirty minutes. Which works best?
+[3:31] CALLER: That works great, thank you.
+[3:45] AGENT : Let me get that on the calendar for you.
+[3:54] CALLER: No, that's all I needed today. Thanks again, have a good one.
+[3:55] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[4:12] AGENT : You're welcome, Mary. Have a great day, and we'll talk soon.

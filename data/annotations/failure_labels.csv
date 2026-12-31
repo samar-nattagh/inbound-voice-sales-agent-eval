@@ -1,0 +1,87 @@
+failure_type,call_id,listen_order,calls,counted_on
+Pushing a meeting,66,5,1 to 50,all 100 calls
+Pushing a meeting,147,8,1 to 50,all 100 calls
+Pushing a meeting,392,11,1 to 50,all 100 calls
+Pushing a meeting,398,12,1 to 50,all 100 calls
+Pushing a meeting,311,14,1 to 50,all 100 calls
+Pushing a meeting,309,19,1 to 50,all 100 calls
+Pushing a meeting,169,22,1 to 50,all 100 calls
+Pushing a meeting,158,24,1 to 50,all 100 calls
+Pushing a meeting,88,33,1 to 50,all 100 calls
+Pushing a meeting,354,34,1 to 50,all 100 calls
+Pushing a meeting,240,39,1 to 50,all 100 calls
+Pushing a meeting,441,42,1 to 50,all 100 calls
+Pushing a meeting,108,49,1 to 50,all 100 calls
+Pushing a meeting,150,52,51 to 100,all 100 calls
+Pushing a meeting,140,53,51 to 100,all 100 calls
+Pushing a meeting,353,57,51 to 100,all 100 calls
+Pushing a meeting,16,62,51 to 100,all 100 calls
+Pushing a meeting,433,66,51 to 100,all 100 calls
+Pushing a meeting,225,71,51 to 100,all 100 calls
+Pushing a meeting,188,74,51 to 100,all 100 calls
+Pushing a meeting,211,78,51 to 100,all 100 calls
+Pushing a meeting,262,79,51 to 100,all 100 calls
+Pushing a meeting,123,80,51 to 100,all 100 calls
+Pushing a meeting,446,81,51 to 100,all 100 calls
+Pushing a meeting,264,82,51 to 100,all 100 calls
+Pushing a meeting,239,86,51 to 100,all 100 calls
+Pushing a meeting,299,87,51 to 100,all 100 calls
+Pushing a meeting,427,91,51 to 100,all 100 calls
+Pushing a meeting,213,99,51 to 100,all 100 calls
+Pushing a meeting,461,100,51 to 100,all 100 calls
+Not acknowledging the caller,122,4,1 to 50,all 100 calls
+Not acknowledging the caller,269,13,1 to 50,all 100 calls
+Not acknowledging the caller,345,15,1 to 50,all 100 calls
+Not acknowledging the caller,350,30,1 to 50,all 100 calls
+Not acknowledging the caller,65,35,1 to 50,all 100 calls
+Not acknowledging the caller,436,36,1 to 50,all 100 calls
+Not acknowledging the caller,90,37,1 to 50,all 100 calls
+Not acknowledging the caller,450,38,1 to 50,all 100 calls
+Not acknowledging the caller,404,44,1 to 50,all 100 calls
+Not acknowledging the caller,121,46,1 to 50,all 100 calls
+Not acknowledging the caller,73,51,51 to 100,all 100 calls
+Not acknowledging the caller,51,56,51 to 100,all 100 calls
+Not acknowledging the caller,320,58,51 to 100,all 100 calls
+Not acknowledging the caller,326,72,51 to 100,all 100 calls
+Not acknowledging the caller,279,73,51 to 100,all 100 calls
+Not acknowledging the caller,103,76,51 to 100,all 100 calls
+Not acknowledging the caller,445,84,51 to 100,all 100 calls
+Not acknowledging the caller,70,88,51 to 100,all 100 calls
+Not acknowledging the caller,329,89,51 to 100,all 100 calls
+Not acknowledging the caller,300,93,51 to 100,all 100 calls
+Not acknowledging the caller,488,96,51 to 100,all 100 calls
+Not acknowledging the caller,266,97,51 to 100,all 100 calls
+Wrong routing,309,19,1 to 50,all 100 calls
+Wrong routing,354,34,1 to 50,all 100 calls
+Wrong routing,17,40,1 to 50,all 100 calls
+Wrong routing,257,41,1 to 50,all 100 calls
+Wrong routing,301,63,51 to 100,all 100 calls
+Wrong routing,433,66,51 to 100,all 100 calls
+Wrong routing,188,74,51 to 100,all 100 calls
+Wrong routing,100,92,51 to 100,all 100 calls
+Email spell-back,96,2,1 to 50,calls 1 to 50 only
+Email spell-back,122,4,1 to 50,calls 1 to 50 only
+Email spell-back,68,7,1 to 50,calls 1 to 50 only
+Email spell-back,366,9,1 to 50,calls 1 to 50 only
+Email spell-back,345,15,1 to 50,calls 1 to 50 only
+Email spell-back,473,21,1 to 50,calls 1 to 50 only
+Email spell-back,65,35,1 to 50,calls 1 to 50 only
+Email spell-back,182,43,1 to 50,calls 1 to 50 only
+Robotic wording,66,5,1 to 50,calls 1 to 50 only
+Robotic wording,147,8,1 to 50,calls 1 to 50 only
+Robotic wording,392,11,1 to 50,calls 1 to 50 only
+Robotic wording,311,14,1 to 50,calls 1 to 50 only
+Robotic wording,44,45,1 to 50,calls 1 to 50 only
+Booked time not confirmed,167,1,1 to 50,calls 1 to 50 only
+Booked time not confirmed,96,2,1 to 50,calls 1 to 50 only
+Booked time not confirmed,61,3,1 to 50,calls 1 to 50 only
+Booked time not confirmed,122,4,1 to 50,calls 1 to 50 only
+Record errors,68,7,1 to 50,calls 1 to 50 only
+Record errors,398,12,1 to 50,calls 1 to 50 only
+Record errors,4,23,1 to 50,calls 1 to 50 only
+Record errors,132,31,1 to 50,calls 1 to 50 only
+Speech artifacts,352,18,1 to 50,calls 1 to 50 only
+Speech artifacts,164,25,1 to 50,calls 1 to 50 only
+Speech artifacts,441,42,1 to 50,calls 1 to 50 only
+"Slot unavailable, no retry",214,27,1 to 50,calls 1 to 50 only
+"Slot unavailable, no retry",496,32,1 to 50,calls 1 to 50 only

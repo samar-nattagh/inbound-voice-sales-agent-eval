@@ -1,0 +1,20 @@
+Call 213 | Schedule meeting | name Hard | Outside business hours | Financial services | Guided Installation
+Caller: Brigitte Lefebvre    Objective: As head of technology infrastructure at a financial institution that is modernizing its data center, you want to lower energy costs without slowing transaction processing, which is why you are considering Tarnwell. You would like to schedule a meeting with a sales specialist to go over Guided Installation. When the assistant asks for your name, you say Brigitte Lefebvre once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:15] CALLER: Hi, thanks for taking my call. I'd like to schedule a meeting with a sales specialist to discuss Guided Installation, if that's possible.
+[0:35] AGENT : Quick heads up. This call will be recorded.
+[0:41] AGENT : I'd be happy to set
+[0:48] AGENT : that up. What's your full name?
+[0:52] CALLER: My name is Brigitte Lefebvre.
+[1:15] AGENT : So I have Brigitte Lefever. B r i g i t t e. l e f e v e r. Did I get that right?
+[1:19] CALLER: Just the last name. L e f e b v r e.
+[1:41] CALLER: Yep, you have it.
+[1:41] AGENT : So that's Brigitte Lefebvre. B r i g i t t e. l e f e b v r e. Is that right?
+[1:53] CALLER: I'd rather leave that off. Can you book it without the company?
+[1:53] AGENT : And what organization are you with?
+[2:15] CALLER: I'd prefer not to give that out. I'll check with our team first.
+[2:15] AGENT : I need that to book your meeting with the right person. Can you share the name of your organization?
+[2:33] CALLER: Nothing else, thanks.
+[2:33] AGENT : No problem. I can't book a meeting without it, but I'm happy to answer questions about Guided Installation if that helps?
+[2:43] AGENT : Anytime. Thanks for calling Tarnwell.

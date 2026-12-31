@@ -1,0 +1,26 @@
+Call 490 | Talk to sales immediately | name Hard | Specific day and time | Financial services | Guided Installation
+Caller: Zsofia Toth    Objective: You are the senior vice president of technology at a financial services organization planning a data center refresh, and you are considering Tarnwell. You want to get a sales rep on the phone without delay to discuss Guided Installation, because the refresh has to show a measurable return on investment. When the assistant asks for your name, you say Zsofia Toth once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:14] CALLER: Hi, I need to speak with a sales rep as soon as possible about your Guided Installation services.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:28] AGENT : Quick heads up. This call will be recorded.
+[0:32] AGENT : I can help arrange that. May I have your full name?
+[0:33] CALLER: Zsofia Toth.
+[0:49] CALLER: The first name is Z s o. f i a.
+[0:51] AGENT : Absolutely. Let's get that moving. Let me spell that back. Z o f I a t o t h. Is that correct?
+[0:52] CALLER: Yes, that's right.
+[1:04] AGENT : Thanks for confirming. What company are you with?
+[1:09] CALLER: Foxhall Financial.
+[1:21] CALLER: It's z t o t h, at, f o x h a l l, dot com.
+[1:21] AGENT : Got it. You're with Foxhall Financial. What's the best email address for the sales rep to use?
+[1:34] AGENT : Give me a second. Just saving those details.
+[1:41] CALLER: I'd like to meet Thursday at 11 AM, Pacific time.
+[1:41] AGENT : Great, Sofia. Do you have a day and time in mind, or should I find the next available slot?
+[1:58] AGENT : Let me see what times are open. Thursday at 11AM is unavailable.
+[2:02] CALLER: Let's go with Friday at two thirty PM, Pacific time.
+[2:03] AGENT : I have Friday at 02:30, 03:30, or 04:30PM Pacific. Which works best?
+[2:06] CALLER: Two thirty PM is good for me.
+[2:13] AGENT : Let me get
+[2:24] AGENT : Let me get that on the calendar for you. Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[2:30] CALLER: No, that's all I needed. Thank you for your help.
+[2:46] AGENT : You're very welcome, Sofia. Have a great day, and we look forward to speaking with you.

@@ -1,0 +1,34 @@
+Call 182 | Schedule meeting | name Medium | Specific day and time | Healthcare | Preventive maintenance plan
+Caller: Adaeze Nwosu    Objective: Unplanned downtime is simply not an option in the imaging department of the large hospital where you lead IT infrastructure, and you are considering Tarnwell. You want a meeting with someone from sales to understand how the Preventive maintenance plan could keep your systems running reliably. You say your name, Adaeze Nwosu, plainly the first time; if the assistant gets it wrong when it reads the name back, you correct it and spell it out letter by letter.
+
+[0:14] CALLER: Hi, I'd like to set up a meeting with someone from your sales team to talk about the Preventive maintenance plan.
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:29] AGENT : Quick heads up. This call will be recorded.
+[0:33] CALLER: Sure, my name is Adaeze Nwosu.
+[0:33] AGENT : I'd be happy to arrange that. May I have your full name?
+[0:54] AGENT : Great. I've got your name. Let me spell that back. A d a I z n w o s u. Is that correct?
+[0:54] CALLER: No, just the first part is off. It's a d a. e z e.
+[1:16] CALLER: No, it's a d a. e z e.
+[1:18] AGENT : Let me spell that back completely. A d a I z n w o s u. Is that correct?
+[1:19] CALLER: Yes, that's correct.
+[1:35] CALLER: No, it's still not quite right. It's a d a. e z e. n w o s u.
+[1:37] AGENT : Perfect. I've got your full name as a d a I z n w o s u. What company are you with?
+[1:41] CALLER: Silverline Health.
+[1:54] AGENT : Let me spell that back completely.
+[1:58] CALLER: That's not right. It's a d a. e z e. n w o s u.
+[2:00] AGENT : A d a I z n w o s u. Is that correct?
+[2:03] CALLER: Yes, that's correct now.
+[2:21] CALLER: That's it, you've got it right.
+[2:23] AGENT : Got it. Let me spell back the complete name. A d a e z n w o s u. Is that correct?
+[2:24] CALLER: Yes, that's correct.
+[2:38] CALLER: It's a n w o. s u at s i l v e r l i n e dot c o m.
+[2:38] AGENT : Perfect. I've got your name and company. What's your email address?
+[3:08] CALLER (cut off): No,
+[3:11] CALLER: Yes, that's correct.
+[3:11] AGENT : Let me spell that back. Anwocus.@silverline.com. Is that correct?
+[3:25] AGENT : Give me a second. Just saving those details.
+[3:31] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[3:32] CALLER: Yeah, I do have a day in mind. This Thursday at ten a.m. would be best for me.
+[3:48] CALLER: I'm in Pacific time.
+[3:48] AGENT : And what time zone are you in?
+[4:13] AGENT : Let me see what times are open. Thursday at ten isn't available. Friday offers nine, 09:30, or 10:30AM Pacific. Each thirty minutes. Which works best?

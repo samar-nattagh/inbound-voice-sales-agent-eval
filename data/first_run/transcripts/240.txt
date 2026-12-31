@@ -1,0 +1,29 @@
+Call 240 | Research only | name Medium | No meeting | Higher education | SummitLink Router
+Caller: Katarzyna Szymanski    Objective: As a network architect at a university putting up a new science building, you are considering Tarnwell. You are calling to learn about Tarnwell, particularly whether the SummitLink Router could scale the wired network for the new building sustainably, and you are not ready to commit to anything. When you give your name, you say Katarzyna Szymanski plainly, and if the assistant repeats it back incorrectly, you correct it and spell it out letter by letter.
+
+[0:14] CALLER: Hi, thanks. I'm looking into options for a new science building at Pinecrest Institute, and I'm curious if the SummitLink Router could help us scale our wired network more sustainably.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:31] AGENT : Quick heads up. This call will be recorded.
+[0:43] AGENT : Yes. Its energy efficient design can help Pinecrest Institute scale wired connectivity while reducing operational energy use. Wanna schedule a meeting with sales to see how this works?
+[0:43] CALLER: Um, I'm not quite ready to schedule anything yet. I'd just like to understand a bit more about how the SummitLink Router manages its energy efficiency.
+[1:06] AGENT : SummitLink helps lower energy use. Through intelligent power management, supporting sustainable network growth without compromising performance.
+[1:09] AGENT : What matters most in your building plan?
+[1:09] CALLER: For us, it's a balance between sustainability and long-term cost savings.
+[1:31] AGENT : That balance is exactly where Tarnwell helps. Lower energy consumption supports long term savings, while keeping enterprise grade performance and reliability.
+[1:34] AGENT : Would a brief sales conversation be useful?
+[1:34] CALLER: Not just yet, but if you could send me any documentation or case studies, that would be helpful.
+[1:51] CALLER: Sure, that's fine.
+[1:51] AGENT : No problem. Can I grab your contact info so we can follow-up when you're ready?
+[2:04] CALLER: Yes, it's Katarzyna Szymanski.
+[2:04] AGENT : Great. I can arrange documentation follow-up. May I have your full name?
+[2:16] AGENT : Let me spell that back to make sure I have it right.
+[2:24] CALLER (cut off): It's Szymanski,
+[2:30] CALLER: No, it's s z y, m a n, s k i.
+[2:30] AGENT : Katarzina, k a t a r z y n a, Shymansky, s h I m a n s k y. Is that correct?
+[2:37] AGENT : Got it. Let me spell back the complete name.
+[2:57] CALLER: No, it's s z y, m a n, s k i.
+[2:58] AGENT : Let me spell that back. Katarzina, k a t a r z y n a. Soymansky, s o y m a n s k I. Is that correct?
+[3:05] AGENT : I want to make sure
+[3:18] CALLER (cut off): Yes,
+[3:23] CALLER (cut off): Yes, that's
+[3:24] AGENT : Let me spell that back completely. Katajina k a t a r z y n a Szymanski, s z y m a n s k I. Is that correct?

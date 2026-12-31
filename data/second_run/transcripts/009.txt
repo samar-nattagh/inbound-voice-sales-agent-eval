@@ -1,0 +1,28 @@
+Call 9 | Schedule meeting | name Easy | Next available slot | Manufacturing | Preventive maintenance plan
+Caller: Kate Cook    Objective: You are a plant operations manager at a manufacturer, and you are considering Tarnwell because unplanned outages in the servers and network that run your production lines keep costing you output. Your aim for this call is to book time with someone from sales to talk through the Preventive maintenance plan and how it could keep those systems running reliably. When the assistant asks for your name, you say Kate Cook once, plainly.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:19] CALLER (cut off): Great, thanks. I'd
+[0:21] CALLER: Great, thanks. I'd like to talk to someone about your Preventive maintenance plan, and see if we can schedule a meeting soon.
+[0:27] AGENT : Quick heads up. This call will be recorded.
+[0:37] AGENT : I'd be happy to set that up. Could I have your first and last name?
+[0:37] CALLER: Yeah. Kate Cook.
+[0:51] CALLER: Right, thanks.
+[0:51] AGENT : I heard Kate Cook. K a t e. c o o k. Is that correct?
+[1:02] AGENT : Who are you with, Kate?
+[1:04] CALLER: I'm with Bluepeak Works.
+[1:16] CALLER: Use K a t e dot c o o k at bluepeak dot com.
+[1:16] AGENT : And you're with Bluepeak Works. Can I get your email?
+[1:30] AGENT : Okay. K a t e
+[1:42] CALLER: Yes.
+[1:42] AGENT : dot c o o k at b l u e p e a k dot com. Is that right?
+[1:57] CALLER: I can move things around. What's the earliest opening?
+[1:57] AGENT : Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:11] AGENT : Okay. And what time zone are you in?
+[2:11] CALLER: Eastern time.
+[2:32] AGENT : Okay, let me see what times are open. Thursday, 1 PM, 1:30 PM or 3 PM. Which of those works for a thirty minute call?
+[2:32] CALLER: Could you put me down for 3 PM on Thursday.
+[2:49] AGENT : Perfect, you're all set. Your invite's on the way.
+[2:58] CALLER: I think that covers it. Thank you.
+[2:58] AGENT : Is there anything else you need?
+[3:08] AGENT : You're very welcome.

@@ -1,0 +1,30 @@
+Call 68 | Schedule meeting | name Medium | Rough window, asks what's open | Higher education | Servers
+Caller: Oksana Kovalenko    Objective: You are the data center manager at a small liberal arts college, and aging hardware plus rising cooling and power costs have you considering Tarnwell. Your aim for this call is to schedule a meeting with someone from sales to talk through Tarnwell Servers. When asked, you state your name, Oksana Kovalenko, plainly; if the assistant repeats it back wrongly, you set it straight by spelling it out letter by letter.
+
+[0:15] CALLER: Hi, thanks for taking my call. I'd like to schedule a meeting with someone in sales to discuss your servers.
+[0:16] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:37] AGENT : Quick heads up. This call will be recorded.
+[0:49] AGENT : I'd be happy to set that up. Can I get your full name?
+[0:49] CALLER: Sure. Oksana Kovalenko.
+[1:09] CALLER: It's O k s a n a. K o v a l e n k o.
+[1:09] AGENT : So I have Oxana Kovalenko. O x a n a. k o v a l e n k o. Is that right?
+[1:33] CALLER: Yep, you have it.
+[1:33] AGENT : Sorry, Oksana Kovalenko. O k s a n a. k o v a l e n k o. Is that right?
+[1:46] CALLER: I'm with Stonebridge College.
+[1:46] AGENT : Thanks. What company are you with?
+[1:56] CALLER: Sure. O k s a n a dot k o v a l e n k o at stonebridge dot edu.
+[1:56] AGENT : You're with Stonebridge College. Can I get your email?
+[2:33] CALLER: Yeah, that's correct.
+[2:33] AGENT : So that's Oksana.kovalenko at s t o n e b r i d g e dot edu. Is that right?
+[2:42] AGENT : Okay, and what was the name of the college?
+[2:46] CALLER: Stonebridge College.
+[3:01] AGENT : Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[3:01] CALLER: Any afternoon really, what do you have?
+[3:11] CALLER: Mountain time.
+[3:11] AGENT : And what time zone are you in?
+[3:34] CALLER: I can make 3:30 PM, please.
+[3:34] AGENT : Let me see what times are open. I have a few in that window. Thursday at 1:30, 2 or 3:30 PM. These are half hour meetings. Which one works for you?
+[3:50] AGENT : You're all set for Thursday at 3:30 PM Mountain time. Look for an email with the invite.
+[3:59] AGENT : Is there anything else you need?
+[4:03] CALLER: No, that's everything. Thanks.
+[4:13] AGENT : You're welcome. Have a good day.

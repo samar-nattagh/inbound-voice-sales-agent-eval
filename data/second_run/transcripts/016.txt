@@ -1,0 +1,14 @@
+Call 16 | Research only | name Hard | No meeting | Higher education | SummitLink Router
+Caller: Aishwarya Reddy    Objective: As the network operations manager at a university, you want to cut the power your campus network draws without hurting Wi-Fi performance in the lecture halls, and you are considering Tarnwell. On this call your aim is only to learn about Tarnwell and its SummitLink Router, since you are not ready to commit to anything. When the assistant asks for your name, you say Aishwarya Reddy once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:23] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:23] CALLER: Hi. How does SummitLink save power when a whole lecture hall gets online at once?
+[0:41] AGENT : Quick heads up. This call will be recorded.
+[0:56] CALLER: Exactly. We go from ten people to three hundred in a few minutes. Have you measured that?
+[0:56] AGENT : It's designed to use less energy while keeping network performance steady. Is it the change between classes you're worried about?
+[1:19] CALLER: No thanks. I'm just gathering information for the department. Is that energy figure on your site for the router alone?
+[1:19] AGENT : That's quite a jump between classes. I don't have a test for that. Would you like the sales team to check?
+[1:34] AGENT : The figure I
+[1:46] CALLER: Okay, that's useful. Thanks for your time.
+[1:46] AGENT : have is for a whole data center. I wouldn't apply it to a single router.
+[1:59] AGENT : You're welcome. Thanks for calling.

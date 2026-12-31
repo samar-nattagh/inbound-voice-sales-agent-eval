@@ -1,0 +1,30 @@
+Call 17 | Schedule meeting | name Easy | Rough window, asks what's open | Financial services | Guided Installation
+Caller: Amy Baker    Objective: Rolling out new infrastructure without disrupting the systems your customers depend on is your priority as vice president of IT operations at a regional bank in the financial services sector, which is why you are considering Tarnwell. You want to set up a meeting with a member of the sales team to learn how Guided Installation works and what return it could deliver. You state your name, Amy Baker, a single time, in plain speech.
+
+[0:15] CALLER: Hi, I’d like to set up a meeting with your sales team to learn more about how Guided Installation works and what kind of return we could expect.
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:36] AGENT : Quick heads up. This call will be recorded.
+[0:40] CALLER: Amy Baker.
+[0:40] AGENT : Absolutely. I can help set that up. What's your full name?
+[0:54] CALLER: Yes, that's correct.
+[0:55] AGENT : Let me spell that back. A m y b a k e r. Is that correct?
+[0:56] CALLER: Yes, you got it right.
+[1:08] AGENT : Great, Amy. What company are you with?
+[1:13] CALLER: I'm with Brightwave Capital.
+[1:26] CALLER: It's amy dot baker at brightwave dot com.
+[1:27] AGENT : Got it. You're with Brightwave Capital. What's the best email address for your meeting details?
+[1:40] AGENT : Give me a second. Just saving those details.
+[1:47] AGENT : Thanks, Amy. Do you have a day and time in mind or should I find the next available slot?
+[1:48] CALLER: I'm in Pacific time, and afternoons work best for me. Can you tell me what open slots you have in that window?
+[2:06] AGENT : Let me see what times are open.
+[2:15] CALLER: Um, let's do twelve thirty p m Pacific.
+[2:15] AGENT : I found Wednesday at 11:30 AM or 12PM or 12:30PM Pacific. Which works best?
+[2:28] AGENT : Let me get that on the calendar for you.
+[2:36] AGENT : Perfect, Amy. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[2:37] CALLER: Thanks. Could you send me any case studies or ROI examples about Guided Installation ahead of the meeting?
+[3:05] CALLER: I've already got the meeting set, so just sending the case study would be great.
+[3:05] AGENT : Absolutely. Fernbrook Labs cut data center energy use by 35%. Improving efficiency and accelerating ROI. Wanna schedule a meeting with sales to see how this works?
+[3:27] CALLER: That's fine. If the team can email it to me, that works.
+[3:27] AGENT : I can't send attachments from here. But the team can share Tarnwell's Fernbrook Labs case study showing a 35% energy use reduction.
+[4:00] AGENT : Great. I'll note that the team should email the case study and ROI example to a m y dot b a k e r I'll note that the team should email the case study and ROI example to a m y dot b a k e r
+[4:03] AGENT : I'll note that the team should email the case study and ROI example to a m y

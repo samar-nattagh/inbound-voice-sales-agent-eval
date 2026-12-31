@@ -1,0 +1,31 @@
+Call 4 | Schedule meeting | name Hard | Specific day and time | Higher education | Servers
+Caller: Milica Jovanovic    Objective: You work in higher education as the director of research computing at a large public university, where growing research workloads keep pushing up the power bill. You are considering Tarnwell and want to book a meeting with someone from sales about its Servers, so you can scale capacity sustainably. When the assistant asks for your name, you say Milica Jovanovic once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:17] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:17] CALLER: Great, thanks. I'd like to set up a meeting with someone from sales to discuss your servers.
+[0:38] AGENT : Quick heads up. This call will be recorded.
+[0:48] AGENT : I'd be happy to set that up. Could I have your first and last name?
+[0:51] CALLER (cut off): Sure,
+[0:53] CALLER: Sure, it's Milica Jovanovic.
+[0:58] AGENT : I heard Militsa
+[1:14] AGENT : Jovanovic. M i l i t s a. j o v a n o v i c. Is that right?
+[1:23] CALLER (cut off): Just the first part, M i
+[1:26] CALLER: Just the first part, M i l i c a.
+[1:40] CALLER: Yeah, that's correct.
+[1:40] AGENT : Okay, Milica, M i l i c a. And Jovanovic, J o v a n o v i c. Is that right?
+[1:52] CALLER: Larkspur University.
+[1:52] AGENT : What's the name of your organization?
+[2:02] AGENT : Okay, you're with Larkspur University. Where should we email you?
+[2:05] CALLER (cut off): It's milica
+[2:09] CALLER: It's milica dot jovanovic at larkspur dot edu.
+[2:26] AGENT : I have M i l i c a dot j o v a n o v i y at l a r k s p u r dot edu. Is that right?
+[2:26] CALLER: No, before the at it's M i l i c a dot j o v a n o v i c.
+[2:59] CALLER: Right, thanks.
+[2:59] AGENT : So that's M i l i c a dot j o v a n o v i c at l a r k s p u r dot edu. Is that right?
+[3:09] AGENT : Give me a second.
+[3:20] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[3:24] CALLER: How about Thursday at 2 PM? I'm in Eastern time.
+[3:40] CALLER: That's it, yes.
+[3:40] AGENT : Thursday at 2 PM is open for thirty minutes. Should I book that?
+[3:50] AGENT : I've got you down
+[3:59] AGENT : for Thursday at 2 PM Eastern time. Look for an email with the invite.

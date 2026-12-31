@@ -1,0 +1,32 @@
+Call 225 | Research only | name Hard | No meeting | Healthcare | Guided Installation
+Caller: Thandiwe Nkosi    Objective: You are a senior IT project manager at a hospital network with a major infrastructure project ahead, and Tarnwell is among the providers you are considering. Your only aim is to learn about Tarnwell and how Guided Installation could keep disruption to critical systems to a minimum, because you are not ready to commit to anything. When the assistant asks for your name, you say Thandiwe Nkosi once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:14] CALLER: Hi. I'm calling to learn more about your Guided Installation support. I'm with a hospital network, so minimizing disruption is really important for us.
+[0:31] CALLER (cut off): That's
+[0:31] AGENT : Quick heads up. This call will be recorded.
+[0:38] AGENT : Tarnwell helps hospitals scale reliable IT while reducing energy waste and
+[0:49] CALLER (cut off): Sorry, I
+[0:53] AGENT : Yeah. Exactly. Tarnwell helps hospitals scale reliable infrastructure while reducing energy waste and avoiding unnecessary disruption. Wanna schedule a meeting with sales to see how this works?
+[0:53] CALLER: I'm just looking for information right now, not ready to book anything yet. Could you maybe give me a general idea of what Guided Installation includes?
+[1:22] AGENT : Guided installation focuses on reliable, energy efficient infrastructure that helps hospitals scale while reducing disruption and energy waste. Wanna schedule a meeting with sales to see how this works?
+[1:34] CALLER (cut off): Not just yet, thanks. Is there anything you can
+[1:40] CALLER (cut off): Yes, I'm here. I was just asking if you could
+[1:40] AGENT : Hey. I'm sorry. Are you still there?
+[1:47] AGENT : Tarnwell helps hospitals scale high
+[2:04] AGENT : We can share how Tarnwell supports reliable, energy efficient infrastructure that helps hospitals scale while minimizing disruption. Want a brief sales conversation?
+[2:15] CALLER (cut off): Not yet, thanks. But if you can send any information or examples to
+[2:22] CALLER: Yes, I'm still here. If you can send any case studies or materials to my email, I'd appreciate it.
+[2:22] AGENT : Hey. I'm sorry. Are you still there?
+[2:38] AGENT : I can send materials.
+[2:41] AGENT : May I have your full name and company?
+[2:48] CALLER: Sure. My name is Thandiwe Nkosi, and the company is Larkspur Health.
+[2:49] AGENT : Great. I can send materials. What's your full name?
+[2:53] CALLER: It's Thandiwe Nkosi.
+[3:13] CALLER: The first name is T h a n d i w e.
+[3:14] AGENT : Let me spell that back. T h a n d u w e n. K o s I. Is that correct?
+[3:17] CALLER: It's N k o s i.
+[3:38] CALLER: It's T h a n d i w e, N k o s i.
+[3:39] AGENT : Let me spell back the complete name. T h a n d I u e n k o s I. Is that correct?
+[3:42] CALLER: Yes, that's correct now.
+[4:05] AGENT : Got it. Let me spell that back. T h a n d I w e n k o s I. What's your email address?

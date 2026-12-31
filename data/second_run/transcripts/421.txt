@@ -1,0 +1,28 @@
+Call 421 | Talk to sales immediately | name Hard | Time zone outside the US | Manufacturing | Guided Installation
+Caller: Cerys Llewellyn    Objective: You are the operations director at a packaging plant that is about to commission a new production line, and you want a sales rep on the phone right away. You are considering Tarnwell and its Guided Installation service because the new line has to be up and running on schedule without driving up your energy costs. When the assistant asks for your name, you say Cerys Llewellyn once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:14] CALLER: Hi, could you connect me with sales? I'd like to speak with someone now about Guided Installation.
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:32] AGENT : Quick heads up. This call will be recorded.
+[0:39] CALLER: Cerys Llewellyn. I'm with Larkspur Industries.
+[0:39] AGENT : Happy to connect you with sales. What's your full name?
+[0:51] AGENT : Alright, that's Cerys Llewellen.
+[1:02] CALLER: Just the last name. L l e w e l l y n.
+[1:02] AGENT : C e r y s. l l e w e l l e n. Is that right?
+[1:24] CALLER: Yes.
+[1:24] AGENT : So I have Cerys, C e r y s. And Llewellyn, L l e w e l l y n. Is that right?
+[1:36] CALLER: That's correct.
+[1:37] AGENT : And I heard Larkspur Industries. Is that right?
+[1:47] CALLER: It's cerys dot llewellyn at larkspur dot com.
+[1:48] AGENT : Thanks. Can I get your email?
+[1:58] AGENT : C e r y
+[2:16] AGENT : s dot l l e w e l l y y at l a r k s p u r dot com. Is that right?
+[2:18] CALLER: No, before the at it's C e r y s dot l l e w e l l y n.
+[2:48] AGENT : I have C e r y s dot l l e w e l l y n at l a r k s p u r dot com. Is that right?
+[2:49] CALLER: Yes, that's right.
+[3:30] CALLER: I'm flexible. Can we do this in Central European time?
+[3:30] AGENT : Okay. Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[3:52] CALLER: Let's take 9 PM.
+[3:52] AGENT : Here are the next openings. Wednesday, 9 PM, 9:30PM or 10 PM. Want me to look for something nearer the middle of the day?
+[4:18] AGENT : Let me get that on the calendar for you. I've got you down for Wednesday at 9 PM Central European time. You'll get an invite by email.
+[4:24] AGENT : Anything else I can do for you?

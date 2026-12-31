@@ -1,0 +1,30 @@
+Call 350 | Schedule meeting | name Easy | Rough window, asks what's open | Financial services | Preventive maintenance plan
+Caller: Holly Baker    Objective: You direct data center operations at a financial services firm and are evaluating Tarnwell. Because your transaction and risk systems have to stay up and performing at all times, you want to schedule a meeting with someone from sales about the Preventive maintenance plan. You give your name, Holly Baker, one time and in plain speech.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:14] CALLER: Hi, thanks. I'd like to schedule a meeting with someone from sales to discuss your Preventive maintenance plan.
+[0:33] AGENT : Quick heads up. This call will be recorded.
+[0:45] CALLER: Sure. Holly Baker.
+[0:45] AGENT : I'd be happy to set that up. Could I have your first and last name?
+[1:01] CALLER: Right, thanks.
+[1:01] AGENT : So I have Holly Baker. H o l l y. b a k e r. Is that right?
+[1:13] CALLER: Maplewood Capital.
+[1:13] AGENT : And the company name?
+[1:24] AGENT : And you're with Maplewood Capital. Can I get your email?
+[1:31] CALLER (cut off): Sorry, can
+[1:33] CALLER: It's holly dot baker at maplewood dot com.
+[1:50] CALLER: That's correct.
+[1:50] AGENT : Okay. H o l l y dot b a k e r at m a p l e w o o d dot com. Is that right?
+[2:05] CALLER: Um, mornings next week work best. What do you have open?
+[2:05] AGENT : Thanks. Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:16] CALLER: Central time.
+[2:16] AGENT : And what time zone are you in?
+[2:40] AGENT : Central time, thanks. Let me see what times are open. I don't have a morning next week. The closest I have is Wednesday at 1:30, 2 or 3:30 PM. These are half hour meetings. Which one works for you?
+[2:44] CALLER: I can make 2 PM, please.
+[3:02] AGENT : Let me get that on the calendar for you. Sorry, that time just got taken. Let me see what else is open.
+[3:16] CALLER: Three thirty then.
+[3:16] AGENT : I still have Wednesday at 3:30 or 4 PM. Both are thirty minutes. Which works best?
+[3:39] AGENT : Let me get that on the calendar for you. I'm sorry, three thirty just got taken too. I'll look again.
+[3:52] AGENT : Four's still open Wednesday. Does that work for you?
+[3:55] CALLER: Okay, I can make four work.
+[4:11] AGENT : Sorry, I'm having trouble booking that. The sales team will reach out directly to find a time that works. Is there anything else I can help with?

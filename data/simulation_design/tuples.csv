@@ -1,0 +1,101 @@
+call_id,intent,name_difficulty,industry,product,time_style,first_name,last_name,time_zone,withholds_company_and_email
+4,Schedule meeting,Hard,Higher education,Servers,Specific day and time,Milica,Jovanovic,Central,0
+9,Schedule meeting,Easy,Manufacturing,Preventive maintenance plan,Next available slot,Kate,Cook,Eastern,0
+16,Research only,Hard,Higher education,SummitLink Router,No meeting,Aishwarya,Reddy,Eastern,1
+17,Schedule meeting,Easy,Financial services,Guided Installation,"Rough window, asks what's open",Amy,Baker,Pacific,0
+25,Schedule meeting,Hard,Higher education,Priority Care program,Outside business hours,Agnieszka,Kowalczyk,Eastern,0
+27,Schedule meeting,Hard,Healthcare,Guided Installation,"Rough window, asks what's open",Yael,Ben-David,Pacific,0
+40,Talk to sales immediately,Hard,Manufacturing,Servers,"Rough window, asks what's open",Chiara,Esposito,Central,0
+44,Talk to sales immediately,Hard,Healthcare,SummitLink Router,Outside business hours,Nkechi,Okeke,Mountain,0
+49,Talk to sales immediately,Medium,Manufacturing,Preventive maintenance plan,Outside business hours,Mei,Chen,Central,0
+51,Schedule meeting,Medium,Healthcare,Priority Care program,Time zone outside the US,Lotte,van Dijk,Australian Eastern (Sydney),0
+56,Schedule meeting,Hard,Media streaming,Preventive maintenance plan,Outside business hours,Luciana,Goncalves,Eastern,0
+57,Schedule meeting,Medium,Media streaming,Priority Care program,Outside business hours,Mai,Pham,Pacific,0
+61,Schedule meeting,Easy,Financial services,Servers,Outside business hours,Emma,Cook,Eastern,0
+65,Schedule meeting,Hard,Media streaming,Servers,Time zone outside the US,Maricel,dela Cruz,Singapore,0
+66,Research only,Hard,Media streaming,Priority Care program,No meeting,Ximena,Garcia,Mountain,0
+68,Schedule meeting,Medium,Higher education,Servers,"Rough window, asks what's open",Oksana,Kovalenko,Eastern,0
+70,Schedule meeting,Medium,Healthcare,Servers,Time zone outside the US,Divya,Iyer,India (Mumbai),0
+73,Schedule meeting,Hard,Higher education,Guided Installation,Time zone outside the US,Tigist,Bekele,Central European (Berlin),0
+88,Research only,Medium,Healthcare,SummitLink Router,No meeting,Priya,Iyer,Eastern,0
+90,Talk to sales immediately,Medium,Media streaming,Preventive maintenance plan,Time zone outside the US,Anya,Nowak,Central European (Berlin),0
+96,Schedule meeting,Hard,Higher education,Preventive maintenance plan,"Rough window, asks what's open",Lakshmi,Narayanan,Eastern,0
+97,Schedule meeting,Medium,Financial services,Servers,Time zone outside the US,Divya,Chaudhary,Australian Eastern (Sydney),0
+100,Schedule meeting,Medium,Higher education,Priority Care program,"Rough window, asks what's open",Sakura,Nakamura,Central,0
+103,Talk to sales immediately,Easy,Higher education,SummitLink Router,Specific day and time,Molly,Adams,Eastern,0
+108,Research only,Easy,Manufacturing,Guided Installation,No meeting,Laura,Cole,Eastern,1
+112,Schedule meeting,Easy,Healthcare,SummitLink Router,Outside business hours,Sara,Green,Eastern,0
+120,Schedule meeting,Medium,Media streaming,Preventive maintenance plan,Next available slot,Salma,Aziz,Pacific,0
+121,Talk to sales immediately,Easy,Healthcare,Priority Care program,Time zone outside the US,Beth,Miller,Singapore,0
+122,Talk to sales immediately,Medium,Financial services,Servers,Time zone outside the US,Sofia,Ramirez,Australian Eastern (Sydney),0
+123,Talk to sales immediately,Hard,Higher education,Priority Care program,Time zone outside the US,Eleni,Papadopoulos,Australian Eastern (Sydney),1
+132,Talk to sales immediately,Medium,Manufacturing,Guided Installation,Time zone outside the US,Amira,Mansour,Central European (Berlin),0
+140,Research only,Hard,Healthcare,Servers,No meeting,Despina,Georgiou,Central,0
+147,Research only,Medium,Manufacturing,Guided Installation,No meeting,Seoyeon,Park,Mountain,0
+150,Research only,Medium,Financial services,Preventive maintenance plan,No meeting,Kaitlyn,Reilly,Eastern,0
+158,Research only,Easy,Media streaming,SummitLink Router,No meeting,Kate,Scott,Central,0
+164,Talk to sales immediately,Hard,Manufacturing,Guided Installation,Time zone outside the US,Xochitl,Mendoza,India (Mumbai),0
+167,Talk to sales immediately,Hard,Financial services,Preventive maintenance plan,Specific day and time,Ioana,Popescu,Eastern,0
+169,Research only,Medium,Manufacturing,Servers,No meeting,Anya,Volkov,Pacific,0
+175,Research only,Medium,Higher education,Servers,No meeting,Sofia,Hernandez,Pacific,0
+182,Schedule meeting,Medium,Healthcare,Preventive maintenance plan,Specific day and time,Adaeze,Nwosu,Pacific,0
+186,Talk to sales immediately,Easy,Higher education,Servers,Outside business hours,Nancy,Fox,Central,0
+187,Schedule meeting,Hard,Healthcare,Guided Installation,Specific day and time,Fatima,Al-Rashid,Pacific,0
+188,Research only,Medium,Financial services,Preventive maintenance plan,No meeting,Haruka,Matsumoto,Eastern,0
+211,Research only,Easy,Manufacturing,Guided Installation,No meeting,Alex,Green,Central,0
+213,Schedule meeting,Hard,Financial services,Guided Installation,Outside business hours,Brigitte,Lefebvre,Mountain,1
+214,Schedule meeting,Hard,Media streaming,Servers,Next available slot,Magdalena,Wojcik,Eastern,0
+221,Schedule meeting,Medium,Healthcare,Guided Installation,Specific day and time,Quynh,Hoang,Central,1
+225,Research only,Hard,Healthcare,Guided Installation,No meeting,Thandiwe,Nkosi,Eastern,0
+232,Talk to sales immediately,Medium,Media streaming,SummitLink Router,Next available slot,Xiaoling,Zhou,Pacific,0
+239,Research only,Medium,Manufacturing,SummitLink Router,No meeting,Meghan,Meyer,Pacific,0
+240,Research only,Medium,Higher education,SummitLink Router,No meeting,Katarzyna,Szymanski,Eastern,0
+257,Talk to sales immediately,Hard,Financial services,SummitLink Router,"Rough window, asks what's open",Roisin,Fitzpatrick,Pacific,0
+262,Research only,Medium,Media streaming,Guided Installation,No meeting,Linh,Tran,Central,0
+264,Research only,Hard,Higher education,Priority Care program,No meeting,Sigrid,Lindqvist,Mountain,0
+265,Schedule meeting,Medium,Manufacturing,Guided Installation,Specific day and time,Folake,Okafor,Pacific,0
+266,Schedule meeting,Medium,Higher education,Guided Installation,"Rough window, asks what's open",Eunji,Yoon,Eastern,0
+267,Schedule meeting,Easy,Higher education,Priority Care program,Specific day and time,Mary,Taylor,Mountain,0
+269,Schedule meeting,Medium,Media streaming,SummitLink Router,Next available slot,Jiwoo,Kang,Eastern,0
+276,Talk to sales immediately,Hard,Healthcare,Preventive maintenance plan,Outside business hours,Sunita,Chakraborty,Eastern,0
+279,Schedule meeting,Medium,Higher education,Priority Care program,Time zone outside the US,Katherine,Phillips,Singapore,0
+280,Talk to sales immediately,Medium,Higher education,SummitLink Router,Outside business hours,Priya,Venkataraman,Eastern,0
+299,Research only,Easy,Manufacturing,SummitLink Router,No meeting,Molly,Baker,Pacific,0
+300,Schedule meeting,Hard,Financial services,Priority Care program,Next available slot,Shirin,Moghaddam,Eastern,0
+301,Schedule meeting,Easy,Media streaming,SummitLink Router,Specific day and time,Paula,Smith,Central,0
+309,Research only,Medium,Media streaming,Preventive maintenance plan,No meeting,Aoife,O'Brien,Pacific,0
+311,Research only,Hard,Healthcare,Preventive maintenance plan,No meeting,Siobhan,McCarthy,Pacific,0
+320,Schedule meeting,Hard,Manufacturing,Guided Installation,"Rough window, asks what's open",Annika,Schroeder,Central,0
+321,Talk to sales immediately,Medium,Financial services,Preventive maintenance plan,Outside business hours,Xiaoling,Zhang,Pacific,0
+326,Schedule meeting,Hard,Manufacturing,SummitLink Router,"Rough window, asks what's open",Guadalupe,Villanueva,Central,0
+329,Talk to sales immediately,Easy,Media streaming,Priority Care program,Time zone outside the US,Anna,Hall,Singapore,0
+330,Talk to sales immediately,Medium,Financial services,SummitLink Router,Outside business hours,Stephanie,Meyer,Mountain,0
+334,Schedule meeting,Medium,Healthcare,Preventive maintenance plan,Time zone outside the US,Thanh,Hoang,Singapore,0
+345,Schedule meeting,Medium,Manufacturing,SummitLink Router,Time zone outside the US,Haruka,Kobayashi,Central European (Berlin),0
+348,Schedule meeting,Easy,Financial services,Servers,Outside business hours,Nancy,Smith,Central,0
+350,Schedule meeting,Easy,Financial services,Preventive maintenance plan,"Rough window, asks what's open",Holly,Baker,Central,0
+352,Talk to sales immediately,Easy,Healthcare,SummitLink Router,Outside business hours,Carla,Gray,Eastern,0
+353,Research only,Hard,Financial services,Priority Care program,No meeting,Lusine,Petrosyan,Central,0
+354,Research only,Hard,Manufacturing,Priority Care program,No meeting,Mairi,MacLeod,Pacific,0
+366,Schedule meeting,Hard,Healthcare,Priority Care program,Outside business hours,Wanjiru,Kamau,Eastern,0
+377,Schedule meeting,Easy,Media streaming,Servers,"Rough window, asks what's open",Sam,Cole,Eastern,0
+378,Schedule meeting,Easy,Healthcare,Servers,"Rough window, asks what's open",Holly,Adams,Pacific,0
+392,Research only,Easy,Media streaming,Servers,No meeting,Kelly,Wilson,Eastern,0
+398,Research only,Easy,Financial services,Priority Care program,No meeting,Rose,Lee,Central,0
+404,Schedule meeting,Easy,Higher education,SummitLink Router,Specific day and time,Chris,Hall,Pacific,0
+421,Talk to sales immediately,Hard,Manufacturing,Guided Installation,Time zone outside the US,Cerys,Llewellyn,Central European (Berlin),0
+427,Research only,Hard,Media streaming,Preventive maintenance plan,No meeting,Ekaterina,Smirnova,Eastern,0
+429,Schedule meeting,Medium,Media streaming,Priority Care program,Outside business hours,Ling,Wang,Central,0
+433,Research only,Easy,Financial services,Servers,No meeting,Jess,Jones,Eastern,0
+436,Research only,Easy,Healthcare,Preventive maintenance plan,No meeting,Alex,Moore,Central,0
+441,Research only,Medium,Media streaming,Guided Installation,No meeting,Aoife,Kavanagh,Pacific,0
+445,Schedule meeting,Medium,Financial services,Guided Installation,Time zone outside the US,Layla,Mansour,Central European (Berlin),0
+446,Research only,Hard,Higher education,Servers,No meeting,Siriporn,Wongsuwan,Eastern,0
+450,Schedule meeting,Medium,Higher education,Priority Care program,Specific day and time,Ewa,Dvorak,Central,0
+452,Schedule meeting,Hard,Manufacturing,Priority Care program,"Rough window, asks what's open",Zeynep,Yilmaz,Mountain,0
+461,Research only,Medium,Manufacturing,SummitLink Router,No meeting,Jing,Chen,Pacific,0
+472,Talk to sales immediately,Medium,Media streaming,Preventive maintenance plan,Specific day and time,Salma,Haddad,Pacific,0
+473,Schedule meeting,Hard,Financial services,Priority Care program,Outside business hours,Grainne,Donnelly,Eastern,0
+488,Talk to sales immediately,Medium,Manufacturing,Servers,Specific day and time,Aiko,Yamamoto,Central,0
+490,Talk to sales immediately,Hard,Financial services,Guided Installation,Specific day and time,Zsofia,Toth,Pacific,0
+496,Talk to sales immediately,Easy,Healthcare,Preventive maintenance plan,Next available slot,Ruth,Cole,Pacific,0

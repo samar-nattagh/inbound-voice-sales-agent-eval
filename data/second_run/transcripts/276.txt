@@ -1,0 +1,28 @@
+Call 276 | Talk to sales immediately | name Hard | Outside business hours | Healthcare | Preventive maintenance plan
+Caller: Sunita Chakraborty    Objective: As the clinical systems manager at a medical center, you cannot afford unexpected outages in patient monitoring and imaging, and you are considering Tarnwell. You want to be put through to a sales rep right away to ask about the Preventive maintenance plan. When the assistant asks for your name, you say Sunita Chakraborty once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:18] CALLER: Hi, I'm calling about your preventive maintenance plan. Can I speak to a sales rep now?
+[0:18] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:38] AGENT : Quick heads up. This call will be recorded.
+[0:48] CALLER: Sunita Chakraborty.
+[0:48] AGENT : Happy to connect you with sales. What's your full name?
+[1:05] CALLER: Just the last name. C h a k r a b o r t y.
+[1:05] AGENT : Alright, that's Sunita Chakravarti. S u n i t a. c h a k r a v a r t i. Is that right?
+[1:30] AGENT : Alright, Sunita, S u n i t a. And Chakraborty, C h a k r a b o r t y. Is that right?
+[1:36] CALLER: That's correct.
+[1:44] CALLER: It's Windmere Medical.
+[1:44] AGENT : Who are you with, Sunita?
+[1:54] CALLER: It's sunita dot chakraborty at windmere dot com.
+[1:55] AGENT : Where should we email you?
+[2:24] CALLER: Yeah, that's correct.
+[2:24] AGENT : So that's S u n i t a dot c h a k r a b o r t y at w i n d m e r e dot com. Is that right?
+[2:34] AGENT : Okay. Give me a second.
+[2:58] CALLER: Could we do Friday at 9 PM? I'm in Eastern time.
+[2:58] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[3:09] AGENT : Let me see what times are open.
+[3:25] CALLER: I can make 6:30 PM.
+[3:25] AGENT : Sorry, I don't have anything that late. These are still in the evening. Friday, 6 PM or 6:30 PM. Want me to check another day?
+[3:41] AGENT : I've got you down for Friday at 6:30 PM Eastern time. You'll get an invite by email.
+[3:50] AGENT : Is there anything else you need?
+[3:50] CALLER: I think that covers it. Thank you.
+[4:04] AGENT : You're very welcome.

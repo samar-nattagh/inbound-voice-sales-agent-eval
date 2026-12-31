@@ -1,0 +1,27 @@
+Call 262 | Research only | name Medium | No meeting | Media streaming | Guided Installation
+Caller: Linh Tran    Objective: You are preparing for a capacity expansion as the capacity planning manager at a streaming company. You are considering Tarnwell because you want to bring new capacity online sustainably and with little disruption, and for now you only want to understand what Guided Installation covers, with nothing to commit to yet. You introduce yourself plainly as Linh Tran, and if the assistant repeats the name back incorrectly, you correct it by spelling it out letter by letter.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:18] CALLER (cut off): Hi. We're researching
+[0:22] CALLER: Hi, this is Linh Tran at Brightwave Broadcasting. I'm just looking for an overview of Guided Installation.
+[0:30] AGENT : Quick heads up. This call will be recorded.
+[0:43] CALLER: More what happens just after. How long does your team stay involved for troubleshooting?
+[0:43] AGENT : The focus is on bringing capacity online efficiently and keeping the existing service running. Are you concerned about the cutover?
+[1:02] AGENT : I don't have that detail here. Could I have the sales team follow up with an answer?
+[1:09] CALLER (cut off): Okay, as
+[1:12] CALLER: Okay, as long as it's just by email.
+[1:21] AGENT : Of course. Did you say Lynn Tran earlier?
+[1:21] CALLER: It's Linh, l i n h. Tran, t r a n.
+[1:36] CALLER: It's L i n h. T r a n.
+[1:36] AGENT : Okay, Lynn, l y n n. Tran, t r a n. Is that right?
+[1:50] AGENT : Sorry, Linh Tran.
+[1:59] CALLER: That's correct.
+[2:00] AGENT : L i n h. t r a n. Is that right?
+[2:08] AGENT : And you're with Brightwave Broadcasting. What email should I use?
+[2:10] CALLER: L t r a n at brightwave dot com.
+[2:31] CALLER: Right, thanks.
+[2:31] AGENT : Okay. Ltran at b r i g h t w a v e dot com. Is that right?
+[2:40] AGENT : Thanks for confirming. Give me a second.
+[2:49] CALLER: No, that's everything. Thanks.
+[2:49] AGENT : All right, the sales team will follow up by email about support after the cutover. Anything else?
+[2:57] AGENT : Thanks for calling. Take care.

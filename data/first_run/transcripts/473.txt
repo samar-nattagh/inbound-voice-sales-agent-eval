@@ -1,0 +1,31 @@
+Call 473 | Schedule meeting | name Hard | Outside business hours | Financial services | Priority Care program
+Caller: Grainne Donnelly    Objective: Your fintech lender is growing fast and its energy spending is growing right along with it, so as chief technology officer you are considering Tarnwell and its Priority Care program. You want to meet with someone from sales to see how it would help you scale sustainably. When the assistant asks for your name, you say Grainne Donnelly once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:13] CALLER: Hi, I'm hoping to talk with someone from sales about your Priority Care program.
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:26] AGENT : Quick heads up. This call will be recorded.
+[0:32] AGENT : I'd be happy to help arrange a conversation about Priority Care May I have your full name?
+[0:32] CALLER: Sure, it's Grainne Donnelly.
+[0:49] CALLER: It's d o n.
+[0:50] AGENT : Great. I can help arrange that. Let me spell that back. G r a n n y d o n n e n l l y.
+[0:54] AGENT : No problem. Let me
+[1:05] CALLER: No, that's not right. It's g r a, i n n e, and d o n, n e l l y.
+[1:06] AGENT : Got it. Let me spell the complete name back. G r a n n y v o n. Is that correct?
+[1:11] CALLER: Yes, that's correct now.
+[1:25] CALLER: I'm with Copperfield Financial.
+[1:26] AGENT : Great granny Donnelly. I've got your name confirmed. What company are you with?
+[1:40] AGENT : Got it. You're with Copper field Financial. What's the best email address for the meeting?
+[1:40] CALLER: It's grainne dot donnelly at copperfield dot com.
+[1:58] CALLER (cut off): That's g r
+[2:05] AGENT : Let me spell that back. Grainnedonnelly@copperf
+[2:27] CALLER: It's g r a i n n e dot d o n n e l l y at copperfield dot com.
+[2:27] AGENT : Thanks for correcting that. Let me spell the complete email back. Grainnedonnelly@copperfield. C o m. Is that correct?
+[2:55] CALLER (cut off): That's
+[3:02] CALLER (cut off): It's d o n n e l l y, at copperfield dot com.
+[3:03] AGENT : Let me spell that back. Grainnedonnelnly@co p p e r f I e l d dot c o m. Is that correct?
+[3:11] AGENT : Yes. That's correct. G r a
+[3:33] CALLER: It's grainne dot donnelly at copperfield dot com, with two l's.
+[3:35] AGENT : Let me spell the complete email back. Grainnedonnelly@copperfied. C o m. Is that correct?
+[3:38] CALLER: Yes, that's correct now.
+[4:04] AGENT : Let me spell the complete email back. G r a I n n e. Dot d o n n e l l y
+[4:09] AGENT : @copperfield dot c o m. Is that correct?

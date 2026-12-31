@@ -1,0 +1,30 @@
+Call 267 | Schedule meeting | name Easy | Specific day and time | Higher education | Priority Care program
+Caller: Mary Taylor    Objective: You are the director of academic technology at a university, and with demand for online and hybrid courses growing, you are seriously considering Tarnwell to help your infrastructure keep pace. You would like to book a meeting with someone from sales about the Priority Care program. Your name is Mary Taylor, and you say it once, plainly.
+
+[0:15] CALLER: Hi, thanks. Could you set up a time for me to go over Priority Care with sales?
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:38] AGENT : Quick heads up. This call will be recorded.
+[0:47] AGENT : I'd be happy to set that up. Could I have your first and last name?
+[0:47] CALLER: Mary Taylor.
+[0:56] AGENT : So I have Mary Taylor.
+[1:08] AGENT : M a r y. t a y l o r. Did I get that right?
+[1:11] CALLER (cut off): That's it,
+[1:16] CALLER: That's it, yes.
+[1:22] CALLER: Lakeshore College.
+[1:22] AGENT : Thanks. What company are you with?
+[1:31] CALLER: M t a y l o r at lakeshore dot edu.
+[1:32] AGENT : So you're with Lakeshore College. Where should we email you?
+[1:55] CALLER: That's it, yes.
+[1:55] AGENT : I have M t a y l o r at l a k e s h o r e dot edu. Is that right?
+[2:02] AGENT : Thanks for confirming. Give me a second.
+[2:09] CALLER: I was hoping for Thursday at 10 AM?
+[2:10] AGENT : What day and time would work best?
+[2:21] CALLER: Mountain time.
+[2:21] AGENT : Which time zone should I use?
+[2:39] AGENT : Okay, let me see what times are open. Thursday at 10 AM is open for thirty minutes. Should I book that?
+[2:42] CALLER (cut off): Um, I
+[2:45] CALLER: Yes, that's right.
+[2:51] AGENT : I've got you
+[3:02] AGENT : down for Thursday at 10 AM Mountain time. Your invite's on the way.
+[3:08] CALLER: That's all I needed, thank you.
+[3:09] AGENT : What else can I help you with?

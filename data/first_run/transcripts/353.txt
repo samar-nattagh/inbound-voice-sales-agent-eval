@@ -1,0 +1,28 @@
+Call 353 | Research only | name Hard | No meeting | Financial services | Priority Care program
+Caller: Lusine Petrosyan    Objective: As a technology strategy lead at an investment firm, you are looking into Tarnwell because the firm wants to hit its sustainability targets without slowing its trading systems. You want to learn about the Priority Care program, but you are only researching and are not ready to commit to anything. When the assistant asks for your name, you say Lusine Petrosyan once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:14] CALLER: Hi, I'm just looking to learn more about the Priority Care program and how it might help with sustainability goals.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:27] AGENT : Quick heads up. This call will be recorded.
+[0:42] AGENT : Priority Care helps reduce energy consumption supporting sustainability and ESG goals as shown by Fernbrook Labs 35% reduction in data center energy use. Wanna schedule a meeting with sales to see how this works?
+[0:43] CALLER: I'm not quite ready to schedule a meeting yet. Could you maybe just explain a bit more about what support is included, or what makes the program different from your standard offering?
+[1:09] AGENT : Priority Care stands apart through ongoing energy audits and life cycle reporting helping you track measurable efficiency and sustainability progress beyond standard infrastructure support.
+[1:09] CALLER: Okay, thanks. Do you have any information on response times or service guarantees that come with Priority Care?
+[1:25] AGENT : Let me look that up for you. One minute.
+[1:36] CALLER: I think I'd rather just get some information by email for now, if that's possible.
+[1:36] AGENT : I don't have verified Priority Care response time or guarantee details. A sales specialist can confirm the service terms. Would a brief review be useful?
+[1:53] AGENT : Absolutely. I can send information by email. What's your full name?
+[1:57] CALLER: Lusine Petrosyan.
+[2:22] CALLER: Yes, that's correct.
+[2:23] AGENT : Great. I can send the Priority Care information by email. Let me spell that back. L u c I n e. P e t r o s y a n. Is that right?
+[2:45] AGENT : Great. Let me spell that back. L u c I n e p e t r o s y a n.
+[2:47] CALLER: It's L u s i n e.
+[2:47] AGENT : What's your email address?
+[3:08] AGENT : I heard l u s I n e. Did you mean the email username is spelled l u c I n e?
+[3:08] CALLER: No, it's L u s i n e for both my name and my email username.
+[3:27] AGENT : Give me a second. Just saving those details.
+[3:31] CALLER: I'm with Eastgate Trust.
+[3:31] AGENT : Something didn't go through on my end. I need your company name to send the information. What company are you with?
+[3:52] CALLER: It's Lusine, just to confirm. No, that's all I needed for now. Thanks for your help.
+[3:52] AGENT : Give me a second. Just saving those details. Thanks, Lucian. I've saved your details for follow-up by email. Is there anything else I can help with today?
+[4:14] AGENT : You're welcome, Lucine. Glad I could help. Reach out anytime you'd like to explore Tarnwell's sustainability

@@ -1,0 +1,30 @@
+Call 392 | Research only | name Easy | No meeting | Media streaming | Servers
+Caller: Kelly Wilson    Objective: As an infrastructure analyst at an online video platform, you are considering Tarnwell while capacity planning gets underway. For this call you only want to learn about the company and how its Servers could help you grow without a matching jump in energy costs, and you are not ready to commit to anything. You give your name, Kelly Wilson, one time and without any fuss.
+
+[0:13] CALLER: Hi. I'm just looking to learn more about your company and your servers. I'm interested in how they could help us add capacity without driving up our energy costs.
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:41] AGENT : Tarnwell provides energy efficient servers that add capacity while reducing energy waste, helping organizations scale sustainably and lower operating costs. Wanna schedule a meeting with sales to see how this works?
+[0:51] CALLER: I'm not quite ready for a meeting yet. If you have any details or examples you could share now about the technology or results, that would be really helpful.
+[1:16] CALLER: Interesting, thirty five percent is a big reduction. Do you know what made that possible—was it hardware design, software, or something else?
+[1:18] AGENT : One customer, Fernbrook Labs, cut data center energy use by 35% with Tarnwell servers, while scaling reliable performance. What would you like to explore first?
+[1:25] CALLER: Let's start with the hardware design, if that's okay.
+[1:44] AGENT : The hardware design prioritizes energy efficiency throughout the server, reducing wasted power while maintaining enterprise grade performance and reliability.
+[1:47] AGENT : Want to explore a tailored example?
+[1:58] CALLER (cut off): Sure, a tailored example would help. We're an online video
+[2:04] CALLER: Yes, I'm here. We're an online video platform, so if you have an example related to streaming or media workloads, that would be perfect.
+[2:04] AGENT : Hey. I'm sorry. Are you still there?
+[2:30] AGENT : For an online video platform, Tarnwell servers can add streaming capacity while keeping energy consumption lower, supporting sustainable growth without compromising performance.
+[2:33] AGENT : What scale are you planning for?
+[2:43] CALLER (cut off): We're still in the early stages of capacity planning, so I don't have exact
+[2:50] CALLER (cut off): Yes, I'm here. We're still early in planning, but we expect to scale up a lot in
+[2:50] AGENT : Hey. I'm sorry. Are you still there?
+[2:58] AGENT : That's completely fine.
+[3:14] AGENT : That sounds like a strong fit. For scalable energy efficient infrastructure. What growth horizon are you planning around?
+[3:21] CALLER (cut off): We're
+[3:26] CALLER (cut off): Thanks, that's helpful to know. If I want to share this info with
+[3:28] AGENT : Great. As your plans take shape, Tarnwell can help you scale streaming capacity efficiently. Would a brief planning conversation be use
+[3:34] AGENT : Would a brief planning conversation be useful?
+[3:36] CALLER: Not just yet, but could you send me info or a case study by email?
+[3:56] CALLER: Sure, it's Kelly Wilson.
+[3:56] AGENT : Absolutely. I can send that over. May I have your full name?
+[4:19] AGENT : Let me spell that back. K e l l y. W I l s o n. Is that correct?

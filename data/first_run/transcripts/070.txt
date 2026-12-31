@@ -1,0 +1,30 @@
+Call 70 | Schedule meeting | name Medium | Time zone outside the US | Healthcare | Servers
+Caller: Divya Iyer    Objective: You are a senior systems engineer at a hospital group, and the servers hosting your patient records are aging and expensive to power, so you are considering Tarnwell. You want to book time with someone from sales to look at servers that keep those critical systems reliable while cutting the energy bill. You say your name, Divya Iyer, plainly; if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:15] CALLER: Hi. I'm looking to talk with someone from sales about upgrading our servers for better reliability and lower energy costs.
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:31] AGENT : Quick heads up. This call will be recorded.
+[0:35] AGENT : Absolutely. I can help arrange that. May
+[0:41] CALLER: Sure, it's Divya Iyer.
+[0:41] AGENT : Great. I can help set that up. Could I get your full name, please?
+[0:54] AGENT : Let me spell that back. D I v y a I y e r.
+[0:57] AGENT : What company are you with?
+[1:07] CALLER: I'm with Copperfield Clinics.
+[1:21] CALLER: It's divya dot iyer at copperfield dot com.
+[1:22] AGENT : Got it. You're with Copperfield Clinics. What's the best email for your meeting confirmation?
+[1:48] CALLER: Yes, that's right.
+[1:48] AGENT : Let me spell that back. Divya.iyer@copperfield.com. Please confirm that's correct.
+[2:05] AGENT : Give me a second. Just saving those details. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:05] CALLER: Could you find the next available slot for me?
+[2:18] CALLER: I'm in the India time zone, Mumbai.
+[2:18] AGENT : Sure. What time zone are you in?
+[2:43] CALLER: Do you have anything during the day, maybe in the morning or afternoon India time?
+[2:43] AGENT : Let me see what times are open. I found three options, Thursday at 11:30PM, or Friday at midnight or 12:30AM India time. Each is thirty minutes. Which works best?
+[3:03] CALLER (cut off): Alright,
+[3:08] CALLER (cut off): Actually, can I take Thursday at eleven thirty PM India time?
+[3:09] AGENT : Let me see what times are open. Those are the only available times right now, Friday at 12:30, one, or 01:30AM India time. Would one work?
+[3:16] AGENT : Great. Which of those times would you prefer?
+[3:17] CALLER: Thursday at eleven thirty PM, please.
+[3:25] AGENT : Let me see what
+[3:32] AGENT : Let me get that on the calendar for you.
+[3:35] AGENT : Perfect. You're all set. The meeting invite is

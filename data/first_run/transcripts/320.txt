@@ -1,0 +1,25 @@
+Call 320 | Schedule meeting | name Hard | Rough window, asks what's open | Manufacturing | Guided Installation
+Caller: Annika Schroeder    Objective: A new production line is coming online at the metal fabrication company where you are engineering program manager, and you are considering Tarnwell to support the added capacity sustainably. You want to schedule a meeting with someone from sales to find out how Guided Installation would get the systems for that line running quickly and how soon it would pay for itself. When the assistant asks for your name, you say Annika Schroeder once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:13] CALLER: Hi. I'd like to set up a meeting with someone from sales to talk about supporting a new production line we're bringing online.
+[0:28] AGENT : Quick heads up. This call will be recorded.
+[0:32] CALLER: Annika Schroeder.
+[0:33] AGENT : Great. I can help set that up. What's your full name?
+[0:37] AGENT : I'd be glad
+[0:51] AGENT : Thanks, Annika. Let me spell that back. A n n I k a s c h r o e d e r.
+[0:54] AGENT : What company are you with?
+[1:05] CALLER: Oakmont Industries.
+[1:17] AGENT : Perfect. You work at Oakmont Industries.
+[1:18] AGENT : What email should we use for the meeting?
+[1:18] CALLER: It's annika dot schroeder at oakmont dot com.
+[1:43] AGENT : Let me spell that back. Annika.schroeder@oakmont.com. Is that correct?
+[1:43] CALLER: Yes, that's right.
+[1:55] AGENT : Give me a second. Just saving those details.
+[2:01] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:02] CALLER: I'm looking for something next week, in the late morning or early afternoon, Central time. What do you have open in that window?
+[2:20] AGENT : Let me see what times are open.
+[2:31] AGENT : I found Friday, December 18 at 3PM or 03:30PM central. Each slot is thirty minutes. Which works best?
+[2:31] CALLER: Three P M works best for me.
+[2:44] AGENT : Let me get that on the calendar for you.
+[2:52] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?

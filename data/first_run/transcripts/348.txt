@@ -1,0 +1,30 @@
+Call 348 | Schedule meeting | name Easy | Outside business hours | Financial services | Servers
+Caller: Nancy Smith    Objective: You serve as chief technology officer of a growing wealth management firm, and the data center behind your portfolio analytics costs more to power every year, so you are considering Tarnwell. You want to book time with someone from sales to discuss Tarnwell servers that keep the analytics fast while bringing the energy bill down. Nancy Smith is your name, and you state it once, plainly, when the assistant asks.
+
+[0:16] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:17] CALLER: Hi, thanks. I'd like to talk to someone about your servers for data centers, and maybe set up a meeting with sales.
+[0:32] AGENT : Quick heads up. This call will be recorded.
+[0:37] AGENT : Absolutely. I can help with that. May I have your full name?
+[0:37] CALLER: Sure. My name is Nancy Smith.
+[0:53] AGENT : Great, Nancy. Let me spell that back. N a n c y s m I t h. Is that correct?
+[0:54] CALLER: Yes, that's right.
+[1:02] CALLER: I'm with Marlowe Financial.
+[1:02] AGENT : Great, Nancy. What company are you with?
+[1:15] AGENT : Perfect. You work at Marlowe Financial. What email should we use for the meeting?
+[1:15] CALLER: Use nsmith at marlowe dot com.
+[1:40] CALLER: Are you still there?
+[1:40] AGENT : Let me spell that back. Nsmith@marlowe. C o m. Is that correct?
+[1:49] AGENT : Yes. I'm here.
+[2:00] CALLER: No, that's not right. It's n s m i t h at marlowe dot com.
+[2:02] AGENT : Let me spell that back. Nnmith@mar l o w e dot c o m Is that correct?
+[2:05] CALLER: Yes, that's correct.
+[2:27] AGENT : Let me spell that back. Nsmith@marlowe. C o m. Is that correct?
+[2:33] CALLER: Yes, that's right. N s m i t h at marlowe dot com.
+[2:48] AGENT : Give me a second. Just saving those details.
+[2:55] AGENT : Great, Nancy. Do you have a day and time in mind? Or should I find the next available slot?
+[2:56] CALLER: Um, could I get something on Sunday evening, around 7PM Central time?
+[3:20] AGENT : Let me see what times are open. I'm having trouble retrieving Sunday evening availability. Would you like me to try another time?
+[3:35] AGENT : No problem, Nancy. If you need anything about our data center servers, I'm here to help.
+[3:35] CALLER: Yes, could you tell me what meeting slots are available this week?
+[3:57] CALLER (cut off): Yes,
+[3:57] AGENT : Let me see what times are open. I couldn't retrieve this week's availability. Would you like me to try again for next week?

@@ -1,0 +1,31 @@
+Call 472 | Talk to sales immediately | name Medium | Specific day and time | Media streaming | Preventive maintenance plan
+Caller: Salma Haddad    Objective: Your uptime commitments to content partners leave no room for outages, and as head of live operations at a streaming company you are considering Tarnwell. You want to be put through to a sales rep right away to ask about the Preventive maintenance plan. You say your name, Salma Haddad, plainly, and if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:15] CALLER: Great, thanks. Can you put me through to a sales rep as soon as possible?
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:27] AGENT : Quick heads up. This call will be recorded.
+[0:32] AGENT : Absolutely. I can help arrange that. May I have your full name?
+[0:43] CALLER: Sure. My name is Salma Haddad.
+[0:51] CALLER (cut off): It's Salma, with an a.
+[0:56] AGENT : Great Selma, Let me spell that back. S e l m a.
+[1:06] AGENT : Thanks for clarifying. Let me spell back the complete name. S e l
+[1:13] AGENT : No problem. Let me spell back the complete name.
+[1:19] CALLER (cut off): Yes, that's correct.
+[1:19] AGENT : S e l m a h a d d a d. Is that correct?
+[1:24] AGENT : I want to make sure I have your name right.
+[1:25] CALLER (cut off): Yes, that's
+[1:30] CALLER: It's Salma, not Selma.
+[1:31] AGENT : Great, Selma. I've got your name confirmed. What company
+[1:35] AGENT : Thanks for confirming
+[1:52] AGENT : Thanks for correcting me. Let me spell back the complete name. S a l m a h a d d a d. Is that correct?
+[1:57] CALLER: Yes, that's perfect.
+[2:07] CALLER (cut off): It's
+[2:18] CALLER: I'm with Larkspur Streaming.
+[2:18] AGENT : Great, Salma. I have your name as s a l m a h a d d a d. What com... What company are you with?
+[2:37] CALLER: It's s h a d d a d at larkspur dot com.
+[2:37] AGENT : Give me a second. Just saving those details. Got it. You're with Larkspur Streaming. I need your email to book the meeting. What's the best email address?
+[3:03] AGENT : Let me spell that back. Shadd80@larkspur.com. Is that correct?
+[3:03] CALLER: No, it's s h a d d a d at larkspur dot com.
+[3:28] CALLER (cut off): Yes,
+[3:29] AGENT : Let me spell that back. Shaddad@larkspur.com. Is that correct?
+[3:48] AGENT : Hey. I'm sorry. Are you still there?

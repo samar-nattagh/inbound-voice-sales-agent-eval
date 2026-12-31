@@ -1,0 +1,30 @@
+Call 398 | Research only | name Easy | No meeting | Financial services | Priority Care program
+Caller: Rose Lee    Objective: As a procurement manager at a bank, you are considering Tarnwell because you want more performance for every dollar spent on IT, with energy costs held down. You are in the early exploring stage, curious about the Priority Care program, and you do not want to commit to anything yet. If the assistant asks for your name, you say Rose Lee, plainly and just once.
+
+[0:14] CALLER: Hi, thanks. I'm looking into options for boosting our IT performance, but keeping energy costs down.
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:40] CALLER: I'm just exploring right now, so I don't want to commit to a meeting yet. Could you share some details about what Priority Care includes?
+[0:40] AGENT : Quick heads up. This call will be recorded. Tarnwell helps improve IT performance while lowering energy consumption. Including a reported 35% reduction for Fernbrook Labs. Wanna schedule a meeting with sales to see how this works?
+[1:06] AGENT : Priority Care helps organizations improve IT performance while reducing energy waste with enterprise grade reliability and sustainability built in. Interested in exploring it with sales?
+[1:07] CALLER (cut off): Not just yet, I'm hoping to understand a
+[1:12] AGENT : Yeah. Totally.
+[1:27] AGENT : Of course. Priority Care is designed to boost IT performance while reducing energy waste. A sales specialist can tailor the details to your environment.
+[1:27] CALLER: Alright, I get that. Is there a general overview or brochure you could send me?
+[1:45] CALLER: It's rose at marlowe dot com. That's r o s e, at, m a r l o w e, dot, c o m.
+[1:45] AGENT : I can have our team send an overview of Priority Care, What email address should we use?
+[2:17] CALLER: No, that's not right. It's m a r l o w e, dot, c o m.
+[2:18] AGENT : Let me spell that back to make sure I have it right. Rose@marlodue.com. Is that correct?
+[2:42] AGENT : Let me spell the complete email back. Rose@marlowe. C o m. Is that correct?
+[2:48] CALLER: Yes, that's right.
+[3:01] AGENT : Great. Thanks. What's your full name?
+[3:07] CALLER: Rose Lee.
+[3:24] CALLER: Yes, that's correct.
+[3:24] AGENT : Let me spell that back. R o s e l e e. Is that correct?
+[3:50] CALLER (cut off): Yes,
+[3:54] AGENT : Sales, record details, colon, record type, field name, lead, data, first rows, lastly, email, rose@marlowe.com. Gmail address, Rose@Marlowe.com.
+[4:00] CALLER: That's perfect, thank you for your help.
+[4:00] AGENT : Thanks, Rose. I've got your details, and I'll arrange for the Priority Care overview to be sent.
+[4:09] AGENT : I've already got your information, Rose. Would you like help with anything else about
+[4:14] AGENT : Would you like help with anything else about Priority Care?
+[4:15] CALLER: No, that's all I needed for now. Thanks again, and have a good day.
+[4:35] AGENT : You're welcome, Rose. Have a great day, and feel free to reach out whenever you're ready.

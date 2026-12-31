@@ -1,0 +1,30 @@
+Call 301 | Schedule meeting | name Easy | Specific day and time | Media streaming | SummitLink Router
+Caller: Paula Smith    Objective: You are the technical operations manager at a growing podcast and video streaming company, and you are considering Tarnwell because your two data centers run hot and the cooling bill keeps rising. You want to arrange a meeting with someone from sales to find out whether the SummitLink Router could cut your networking power draw and the cooling load that comes with it. Your name is Paula Smith, and you give it once, plainly.
+
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:17] CALLER: Hi. I was hoping to schedule a meeting with someone in sales to discuss the SummitLink Router.
+[0:38] AGENT : Quick heads up. This call will be recorded.
+[0:49] AGENT : Sure, I can arrange that. Could I have your first and last name?
+[0:52] CALLER (cut off): Paula
+[0:55] CALLER: Paula Smith.
+[1:10] AGENT : Alright, that's Paula Smith. P a u l a. s m i t h. Did I get that right?
+[1:12] CALLER: Yep, you have it.
+[1:23] AGENT : And the company name?
+[1:26] CALLER (cut off): Okay, so
+[1:28] CALLER: I'm with Tamarack Broadcasting.
+[1:34] AGENT : And you're with Tamarack Broadcasting. What's the best email address for you?
+[1:34] CALLER: It's P s m i t h at tamarack dot com.
+[1:59] CALLER: That's it, yes.
+[2:03] AGENT : So that's P s m i t h at t a m a r a c k dot com. Is that right?
+[2:14] AGENT : Okay. Give me a second.
+[2:26] CALLER: How about Tuesday at 10 AM? I'm in Central time.
+[2:27] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:44] AGENT : Let me see what times are open. I don't
+[3:04] CALLER: I'll go with 10 AM.
+[3:04] AGENT : have Tuesday at 10 AM. The closest I can find is Wednesday. 10 AM, 10:30AM or 11 AM. Which of those works for a thirty minute call?
+[3:20] AGENT : I've got you down for Wednesday at 10 AM Central time. Your invite's on the way.
+[3:30] CALLER: Would more efficient routers help with the cooling too?
+[3:31] AGENT : Anything else I can do for you?
+[3:53] AGENT : Less power can mean less heat. How much you'd save on cooling depends on the setup at each site. Anything else?
+[3:53] CALLER: No, that'll do it. Thanks.
+[4:04] AGENT : You're welcome, Paula. Take care.

@@ -1,0 +1,29 @@
+Call 211 | Research only | name Easy | No meeting | Manufacturing | Guided Installation
+Caller: Alex Green    Objective: As an operations excellence manager at a manufacturer, you are thinking about working with Tarnwell because your company wants to modernize its infrastructure without halting production. Right now you only want to learn what Guided Installation involves, and you are not ready to commit to anything. When asked, you say your name, Alex Green, once and plainly.
+
+[0:20] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:21] CALLER: Hi. What can you tell me about Guided Installation for a working factory? I'm only looking at options today.
+[0:39] AGENT : Quick heads up. This call will be recorded.
+[0:49] AGENT : Tarnwell helps manufacturers modernize sustainably. Want to schedule a meeting to see how that works?
+[0:52] CALLER: No, just trying to get a sense of how you'd handle the switch.
+[0:55] AGENT : It's meant
+[1:06] CALLER: Just a few hours on Sundays. Could your team test everything ahead of that window?
+[1:07] AGENT : to get new infrastructure in place while limiting disruption. Is there a scheduled shutdown you can use?
+[1:19] AGENT : A short meeting with sales would help you plan that Sunday window. Want me to set one up?
+[1:22] CALLER: No, I'd just like to know if testing can happen ahead of time.
+[1:42] CALLER: That'd be helpful. No meeting at this point though.
+[1:42] AGENT : I don't have that detail here. Could I have the sales team follow up with an answer?
+[1:56] AGENT : Okay, email only. May I have your full name?
+[2:02] CALLER: Yeah. Alex Green.
+[2:16] AGENT : Got it, that's Alex Green. A l e x. g r e e n. Is that right?
+[2:18] CALLER: Right, thanks.
+[2:29] AGENT : And what organization are you with?
+[2:29] CALLER: It's Westfield Fabrication.
+[2:36] CALLER: Use A l e x dot g r e e n at westfield dot com.
+[2:36] AGENT : You're with Westfield Fabrication. What’s your email address?
+[3:04] CALLER: Yeah, that's correct.
+[3:04] AGENT : A l e x dot g r e e n@westfield.com. Is that right?
+[3:15] AGENT : Okay. Give me a second.
+[3:32] AGENT : Hey. I'm sorry. Are you still there?
+[3:33] CALLER: Yes, sorry, I think I got cut off.
+[3:43] AGENT : I'll ask the sales team to follow up by email. Anything else I can help with?

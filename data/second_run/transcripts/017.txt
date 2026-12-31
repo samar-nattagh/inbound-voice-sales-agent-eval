@@ -1,0 +1,30 @@
+Call 17 | Schedule meeting | name Easy | Rough window, asks what's open | Financial services | Guided Installation
+Caller: Amy Baker    Objective: Rolling out new infrastructure without disrupting the systems your customers depend on is your priority as vice president of IT operations at a regional bank in the financial services sector, which is why you are considering Tarnwell. You want to set up a meeting with a member of the sales team to learn how Guided Installation works and what return it could deliver. You state your name, Amy Baker, a single time, in plain speech.
+
+[0:23] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:24] CALLER: Hi, I'd like to schedule a meeting with your sales team to learn more about how Guided Installation works and what kind of return we could expect.
+[0:49] AGENT : Quick heads up. This call will be recorded.
+[1:00] CALLER: Yeah. Amy Baker.
+[1:00] AGENT : I'd be happy to set that up. What's your full name?
+[1:14] CALLER: Yes.
+[1:14] AGENT : So I have Amy Baker. A m y. b a k e r. Is that right?
+[1:22] CALLER: I'm with Brightwave Capital.
+[1:22] AGENT : And the company name?
+[1:35] CALLER: amy dot baker at brightwave dot com.
+[1:35] AGENT : Okay, you're with Brightwave Capital. Can I get your email?
+[2:00] CALLER: Yes.
+[2:00] AGENT : Let me read that back. A m y dot b a k e r at b r i g h t w a v e dot c o m. Is that right?
+[2:16] CALLER: Somewhere between one and four. What's available?
+[2:16] AGENT : Thanks for confirming. Give me a second. What day and time would work best?
+[2:26] AGENT : What time zone are you in?
+[2:31] CALLER (cut off): Pacific
+[2:34] CALLER: Pacific time.
+[2:52] AGENT : Let me see what times are open. Thursday, 1:30 PM, 2 PM or 3:30 PM. These are half hour meetings. Which one works for you?
+[2:52] CALLER: I'll go with 1:30 PM.
+[3:06] AGENT : You're all set for Thursday at 1:30 PM. You'll get an invite by email.
+[3:15] CALLER: Could you send me a case study or an example of the return on investment before the meeting?
+[3:15] AGENT : Is there anything else you need?
+[3:31] AGENT : I can ask the sales team to email you an example. Is there anything else?
+[3:35] CALLER (cut off): I was
+[3:39] CALLER: No, I'm all set. Thanks for your help.
+[3:48] AGENT : Anytime. Thanks for calling Tarnwell.

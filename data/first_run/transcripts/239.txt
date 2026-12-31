@@ -1,0 +1,31 @@
+Call 239 | Research only | name Medium | No meeting | Manufacturing | SummitLink Router
+Caller: Meghan Meyer    Objective: You are a network administrator at a manufacturer, and you are looking into Tarnwell because you want to lower the energy your networking equipment uses without losing throughput. For now it is research only on the SummitLink Router, and you are not at the point of committing to anything. When the assistant asks, you state your name, Meghan Meyer, plainly, but if it repeats the name back incorrectly, you correct it and spell it out letter by letter.
+
+[0:14] CALLER: Hi, thanks. I'm just looking into ways to lower the energy use of our networking equipment, without losing throughput. I wanted to get some info on your SummitLink router, if that's alright.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:40] CALLER: Um, not yet. I'm still just gathering information for now.
+[0:40] AGENT : Tarnwell helps organizations reduce networking energy use while maintaining enterprise grade performance and reliability. Wanna schedule a meeting with sales to see how this works?
+[0:55] AGENT : No problem. Can I grab your contact info so we can follow-up when you're ready?
+[1:03] CALLER: Could you maybe tell me a bit more about what makes SummitLink energy efficient?
+[1:16] AGENT : Let me look that up for you. One minute.
+[1:32] AGENT : I couldn't verify SummitLink's specific efficiency details, but Tarnwell builds energy savings into networking infrastructure while preserving enterprise performance. Wanna schedule a meeting with sales to see how this works?
+[1:43] CALLER (cut off): Not just yet, if that's okay. Do you maybe have a summary
+[1:49] CALLER: Yeah, I'm still here. I was just asking if you had any case study summaries you could share about SummitLink's results.
+[1:49] AGENT : Hey. I'm sorry. Are you still
+[2:18] AGENT : One documented example is Fernbrook Labs. Which cut data center energy use by 35% using Tarnwell servers. A sales specialist can share the full case study.
+[2:30] CALLER (cut off): Alright, I understand. Could you maybe
+[2:36] CALLER: Yes, I'm still here. Can you send a summary or some info to my email?
+[2:36] AGENT : Hey. I'm sorry. Are you still there?
+[2:55] CALLER: Sure, it's Meghan Meyer.
+[2:55] AGENT : Absolutely. To send it and arrange follow-up, may I have your full name?
+[3:14] AGENT : Great, Megan. Let me spell that back. M e g a n m e y e r. Did I get that right?
+[3:14] CALLER: Just the first name, it's M e g h a n.
+[3:31] AGENT : Thanks for clarifying.
+[3:39] AGENT : Let me spell back the complete name. M e g h a n m e y e r. Is that correct?
+[3:47] CALLER: Yes, that's right.
+[3:57] CALLER (cut off): Yes, I'm still here.
+[3:57] AGENT : Hey. I'm sorry. Are you still there?
+[4:03] CALLER: Highland Fabrication.
+[4:03] AGENT : I'd be glad to arrange follow-up. What company are you with?
+[4:13] AGENT : Yes. I'm here. I'm glad you're interested in meeting.
+[4:16] AGENT : Got it. You're with

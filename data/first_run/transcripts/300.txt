@@ -1,0 +1,30 @@
+Call 300 | Schedule meeting | name Hard | Next available slot | Financial services | Priority Care program
+Caller: Shirin Moghaddam    Objective: As vice president of technology operations at a financial services company, you need core systems that keep performing as transaction volumes grow, and Tarnwell is one of the vendors you are considering. You plan to set up time with a sales representative to discuss the Priority Care program. When the assistant asks for your name, you say Shirin Moghaddam once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:19] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:19] CALLER: Hi, thanks. I'd like to set up a meeting with a sales rep to talk about the Priority Care program.
+[0:33] AGENT : Quick heads up. This call will be recorded.
+[0:38] CALLER: Sure, it's Shirin Moghaddam.
+[0:38] AGENT : Absolutely. I can help arrange that. May I have your full name?
+[0:55] AGENT : Let me spell that back. S h a r o n m o g a d a m. Is that correct?
+[0:55] CALLER: No, just the first name is S h i r i n, and the last name is M o g h a d d a m.
+[1:19] CALLER: Yes, that's correct.
+[1:21] AGENT : Thanks for correcting me. Let me spell that back. S h I r I n m o g h a d d a m. Is that correct?
+[1:21] CALLER: Yes, that's right.
+[1:31] CALLER: I'm with Foxhall Capital.
+[1:31] AGENT : Great, Shereen. What company are you with?
+[1:47] AGENT : Give me a second. Just saving those details. Got it. You're with Foxhall Capital. What email address should I use for the meeting invitation?
+[1:56] CALLER: It's shirin dot moghaddam at foxhall dot com.
+[2:22] CALLER: No, just the first part is s h i r i n, then dot m o g h a d d a m, at foxhall dot com.
+[2:22] AGENT : Let me spell that back. Sheeran.mogadam@foxhall. C o m. Is that correct?
+[2:52] AGENT : Let me spell that back. Shirin.moghaddam@foxhall. C o m. Is that correct?
+[2:52] CALLER: Yes, that's right.
+[3:04] AGENT : Give me a second. Just saving those details.
+[3:10] CALLER: I don't have a day or time in mind. Could you just find the soonest slot you have?
+[3:10] AGENT : Great, Shereen. Do you have a day and time in mind, or should I find the next available slot?
+[3:37] CALLER: Monday at twelve thirty PM Eastern works for me.
+[3:37] AGENT : Let me see what times are open. I found Friday at 06:30 or 07:30PM. Or Monday at 12:30PM eastern. Each slot is thirty minutes. Which works best?
+[3:51] AGENT : Let me get that on the calendar for you.
+[4:00] CALLER: No, that's all for now. Thanks for your help.
+[4:00] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[4:16] AGENT : You're welcome, Shereen. We're glad to help. Have a wonderful day.

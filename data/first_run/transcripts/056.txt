@@ -1,0 +1,30 @@
+Call 56 | Schedule meeting | name Hard | Outside business hours | Media streaming | Preventive maintenance plan
+Caller: Luciana Goncalves    Objective: Keeping streams up during big live events is your top priority as the site reliability engineering manager at a streaming service, and you are considering Tarnwell. You are calling to set up a meeting with someone from sales about the Preventive maintenance plan, to see how it could help keep hardware failures from interrupting viewers. When the assistant asks for your name, you say Luciana Goncalves once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:15] CALLER: Hi, I'd like to set up a meeting with someone from sales to talk about your Preventive maintenance plan.
+[0:15] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:30] AGENT : Quick heads up. This call will be recorded.
+[0:36] AGENT : Absolutely. I can help set that up. May I have your full name?
+[0:36] CALLER: Sure, it's Luciana Goncalves.
+[0:56] AGENT : Let me spell that back. L u c I a n a. G o n c a l v e s. Is that correct?
+[0:56] CALLER: Just the last name is off. It's g o n, c a l, v e s.
+[1:16] CALLER: Yes, that's right.
+[1:16] AGENT : Thanks for clarifying. Let me spell back the complete name, l u c I a n a. G o n c a l v e s. Is that correct?
+[1:27] AGENT : Great, Luciana. What company are you with?
+[1:28] CALLER: I'm with Clearwater Studios.
+[1:41] CALLER: It's l g o n c a l v e s, at clearwater dot com.
+[1:42] AGENT : Got it. You're with Clearwater Studios. What's the best email address for your meeting details?
+[2:08] AGENT : Let me spell that back. Lgoncalves@clearwater.com. Is that correct?
+[2:08] CALLER: Just the first part, it's l g o n c a l v e s, no period before the at.
+[2:40] AGENT : Let me spell the complete email back. Lgoncalves@clearwater dot c o m. Is that correct?
+[2:40] CALLER: Yes, that's correct.
+[2:53] AGENT : Give me a second. Just saving those details.
+[3:00] AGENT : Great, Luciana. Do you have a day and time in mind, or should I find the next available slot?
+[3:01] CALLER: Um, could I do Saturday at 8PM Eastern time?
+[3:19] AGENT : Let me see what times are open.
+[3:30] AGENT : Saturday at 8PM isn't available. I found Friday at 06:30 or 07:30PM or Monday at 12:30PM eastern. Which works?
+[3:35] CALLER: Okay, what other times do you have open?
+[3:57] CALLER: Actually, Friday at 6:30PM works well for me.
+[3:57] AGENT : I have Friday at 06:30 or 07:30PM or Monday at 12:30PM eastern. Each slot is thirty minutes. Which works?
+[4:18] CALLER (cut off): Great,
+[4:21] AGENT : Let me get that on the calendar for you. Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?

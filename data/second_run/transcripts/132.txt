@@ -1,0 +1,26 @@
+Call 132 | Talk to sales immediately | name Medium | Time zone outside the US | Manufacturing | Guided Installation
+Caller: Amira Mansour    Objective: The monitoring and control systems at your plant are due for new infrastructure, and as the vice president of operations at a mid-sized chemical manufacturer, you want to reach a sales rep right away. You are considering Tarnwell and its Guided Installation service to get that infrastructure in place without interrupting production. You give your name, Amira Mansour, plainly; if the assistant repeats it back wrongly, you correct it and spell it out letter by letter.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:15] CALLER: Hi, I'm looking to talk to a sales rep about new infrastructure for our plant.
+[0:34] AGENT : Quick heads up. This call will be recorded.
+[0:44] AGENT : Happy to connect you with sales. I can help book a meeting.
+[0:47] CALLER: I can't commit to a time with the changeover coming up. Could they get back to me by email instead?
+[0:57] CALLER: Sure, it's Amira Mansour.
+[0:57] AGENT : Of course. May I have your full name?
+[1:18] AGENT : Okay, so that's Ameera Mansour. A m e e r a. m a n s o u r. Is that correct?
+[1:25] CALLER (cut off): Oh,
+[1:27] CALLER: First name, A m i r a. M a n s o u r.
+[1:40] AGENT : Thanks for correcting me. Amira Mansour. A m i r a. m a n s o u r. Is that right?
+[1:46] CALLER: Yes, that's right.
+[1:54] AGENT : Thanks. What company are you with?
+[1:57] CALLER (cut off): I'm with
+[2:00] CALLER: I'm with Cedarbrook Industries.
+[2:06] CALLER: That's amira dot mansour at cedarbrook dot com.
+[2:06] AGENT : Thanks. Can I get your email?
+[2:31] AGENT : So that's A m i r a dot m a n s o u r at c e d a r b r o o k dot c o m. Is that right?
+[2:31] CALLER: Yep, you have it.
+[2:40] AGENT : Thanks for confirming. Give me a second.
+[2:52] AGENT : Perfect, we've got your info. Our sales team will reach out by email. Anything else I can help with?
+[2:52] CALLER: No, that's everything. Thanks.
+[3:02] AGENT : Anytime. Thanks for calling Tarnwell.

@@ -1,0 +1,27 @@
+Call 311 | Research only | name Hard | No meeting | Healthcare | Preventive maintenance plan
+Caller: Siobhan McCarthy    Objective: Patient record systems must stay available around the clock, and as the infrastructure operations lead for a hospital group you are exploring Tarnwell. What you want from this call is to learn about Tarnwell and its Preventive maintenance plan, though you are not ready to commit to anything. When the assistant asks for your name, you say Siobhan McCarthy once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:13] CALLER: Hi, thanks. I'm just looking to learn more about Tarnwell and your Preventive maintenance plan.
+[0:25] AGENT : Quick heads up. This call will be recorded.
+[0:32] AGENT : I can help explain Tarnwell's preventive maintenance plan, which helps reduce energy waste and
+[0:49] AGENT : Right. Tarnwell's preventive maintenance plan helps keep IT infrastructure reliable and energy efficient. Reducing downtime and energy waste. Wanna schedule a Wanna schedule a meeting with sales to see how this works?
+[0:54] CALLER: Um, before we set up a meeting, could you explain a bit more about what makes the preventive plan different from a standard maintenance plan?
+[1:11] AGENT : Let me look that up for you. One minute.
+[1:23] CALLER: Alright, that's helpful to know. Could you maybe share how the preventive plan helps with uptime?
+[1:24] AGENT : The available information doesn't define that comparison. Team can clarify how proactive monitoring and maintenance differ. Would a brief meeting help?
+[1:42] AGENT : It helps catch faults early. Reducing downtime and supporting continuous operation as your infrastructure scales.
+[1:46] CALLER: Mostly, we're worried about unplanned outages from hardware faults or software updates. Sometimes our current vendor is slow to respond, which can impact our clinicians.
+[1:46] AGENT : What uptime challenges are you seeing today?
+[2:13] AGENT : That's exactly where proactive monitoring and fault tolerance help. Catching issues early and supporting faster recovery before clinicians feel the impact.
+[2:16] CALLER: Yeah, I'd like to hear more about it, but I'm not ready to commit right now. Could you send me some information about the preventive maintenance plan to my email?
+[2:16] AGENT : Worth exploring with our team?
+[2:39] AGENT : I can send information and follow-up later. What's your full name?
+[2:44] CALLER: That sounds good. Do you need my email address?
+[3:02] CALLER: Siobhan McCarthy.
+[3:02] AGENT : Yes, please. First, what's your full name?
+[3:14] CALLER (cut off): No, it's
+[3:22] AGENT : Thanks, Siobhan. Let me spell that back. S I o b h a n m c c a
+[3:35] CALLER: Yes, that's right.
+[3:35] AGENT : Let me spell that back. S I o b h a n m c c a r t h y. Is that correct?
+[3:48] AGENT : Thanks for confirming. What company do you work for?

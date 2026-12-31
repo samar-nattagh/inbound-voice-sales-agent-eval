@@ -1,0 +1,30 @@
+Call 352 | Talk to sales immediately | name Easy | Outside business hours | Healthcare | SummitLink Router
+Caller: Carla Gray    Objective: The network at the rural hospital where you are director of clinical technology is due for an upgrade, and you are considering Tarnwell. Right now you want to reach a sales rep to find out whether the SummitLink Router can keep your patient-monitoring connections reliable while trimming what the network costs to power. You introduce yourself as Carla Gray, once and plainly.
+
+[0:13] CALLER: Great, thanks. Could you tell me if the SummitLink Router is reliable enough for patient-monitoring connections in a hospital setting?
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:31] AGENT : Let me look that up for you. One minute.
+[0:42] AGENT : I don't have verified information on SummitLink for hospital patient monitoring. Wanna schedule a meeting with sales to see how this works?
+[0:53] CALLER: Yes, that would be good.
+[0:58] AGENT : Hey.
+[1:06] AGENT : Great. To book it, may I have your full name?
+[1:07] CALLER: Sure, my name is Carla Gray.
+[1:23] CALLER: Yes, that's right.
+[1:24] AGENT : Let me spell that back. C a r l a. G r a y. Did I get that right?
+[1:34] AGENT : Great, Carla. What company are you with?
+[1:39] CALLER: I'm with Oakmont Care.
+[1:54] CALLER: You can use c gray at oakmont dot com.
+[1:54] AGENT : Perfect. You work at Oakmont Care. What email should I use for the meeting invitation?
+[2:14] CALLER: Let me spell it for you. c g r a y, at, o a k m o n t, dot, c o m.
+[2:14] AGENT : Let me spell that back. Cgray@oakmont.com. Is that correct?
+[2:43] CALLER: No, it's c g r a y, at, o a k m o n t, dot, c o m.
+[2:44] AGENT : Let me confirm the complete email. Cgraa@oakmont. C o m. Is that correct?
+[2:48] CALLER: Yes, that's right.
+[3:07] AGENT : Give me a second. Just saving those details.
+[3:13] CALLER: Could I book something for Sunday evening, maybe around 7PM Eastern?
+[3:13] AGENT : Great, Carla. You have a day and time in mind, or should I find the next available slot?
+[3:44] CALLER: Let's do Wednesday at 7:30PM Eastern.
+[3:44] AGENT : Let me see what times are open. Sunday evening isn't available. I have Wednesday at 07:30PM or Thursday at one or one thirty PM eastern. Which works?
+[4:04] AGENT : Let me get that on the calendar for you.
+[4:13] CALLER (cut off): Thank
+[4:14] AGENT : Perfect, Carla. You're all set. The meeting invite is heading to your email now. Anything else I can help with?

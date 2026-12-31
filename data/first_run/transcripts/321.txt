@@ -1,0 +1,30 @@
+Call 321 | Talk to sales immediately | name Medium | Outside business hours | Financial services | Preventive maintenance plan
+Caller: Xiaoling Zhang    Objective: You are the head of enterprise infrastructure at an insurance company, and a recent run of server problems has you considering Tarnwell to keep your claims and policy systems running reliably. You want to talk to a sales rep immediately about the Preventive maintenance plan. You say your name, Xiaoling Zhang, plainly, and if the assistant mangles it when repeating it back, you correct it and spell it out letter by letter.
+
+[0:16] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:16] CALLER: Hi, I'm looking to talk to a sales rep as soon as possible about your Preventive maintenance plan.
+[0:30] AGENT : Quick heads up. This call will be recorded.
+[0:34] CALLER: Sure, it's Xiaoling Zhang.
+[0:34] AGENT : I can help with that. May I have your full name?
+[0:54] AGENT : Great. I can help arrange that. Let me spell that back. X I a o l I n g. Z h a n g. What company are you with?
+[0:54] CALLER: That's right. I'm with Windmere Trust.
+[1:08] AGENT : Got it. You're with Windmere Trust. What's the best email for your meeting confirmation?
+[1:13] CALLER: It's xiaoling dot zhang at windmere dot com.
+[1:37] CALLER: Yes, that's correct.
+[1:38] AGENT : Let me spell that back. Xiaoling.zhang@win d m e r e dot c o m. Is that correct?
+[1:50] AGENT : Give me a second. Just saving those details.
+[1:55] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[1:55] CALLER: Um, do you have anything really early, like Sunday at 6AM Pacific?
+[2:11] AGENT : Let me see what times are open.
+[2:20] CALLER: Okay, what other days and times do you have open?
+[2:20] AGENT : Sunday at 6AM isn't available. I have Thursday at 02:30, three, or 03:30PM Pacific, each thirty minutes. Which works best?
+[2:36] AGENT : I can check other days, What date or time would work better for you?
+[2:48] CALLER (cut off): Is there anything available before 9AM or after
+[2:54] CALLER: Yeah, I'm still here. I was just asking if you have anything before 9AM or after 6PM on weekdays.
+[2:54] AGENT : Hey. I'm sorry. Are you still there?
+[3:25] CALLER: I'll take the two thirty PM slot on Thursday.
+[3:25] AGENT : Let me see what times are open. I'm not seeing weekday slots before 9AM or after 6PM. Thursday has 02:30, three, or 03:30PM Pacific. Which works best?
+[3:40] AGENT : Let me get that on the calendar for you.
+[3:48] CALLER (cut off): Alright, I'll keep an
+[3:49] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[4:07] AGENT : Hey. I'm sorry. Are you still there?

@@ -1,0 +1,30 @@
+Call 25 | Schedule meeting | name Hard | Outside business hours | Higher education | Priority Care program
+Caller: Agnieszka Kowalczyk    Objective: As the director of research computing at a university, you are weighing Tarnwell as a way to scale campus computing capacity sustainably while research demand keeps climbing. You want to book a meeting with someone from sales to find out what the Priority Care program could do for you. When the assistant asks for your name, you say Agnieszka Kowalczyk once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:14] CALLER: Hi, I’d like to set up a meeting with your sales team to talk about the Priority Care program.
+[0:28] AGENT : Quick heads up. This call will be recorded.
+[0:32] CALLER: Sure, it's Agnieszka Kowalczyk.
+[0:33] AGENT : Absolutely. I can help with that. May I have full name?
+[0:54] AGENT : Let me spell that back. A g n I e s h k a. K o v a l c h I k. Is that correct?
+[0:54] CALLER: No, it's k o w a l c z y k.
+[1:13] AGENT : Thanks for correcting me. Let me spell back your complete name.
+[1:22] CALLER: Yes, that's correct.
+[1:23] AGENT : A g n I e s h k a k o w a l c z y k. Is that correct?
+[1:24] CALLER: Yes, that's right.
+[1:36] AGENT : Great. Thanks for confirming. What company are you with?
+[1:42] CALLER: I'm with Maplewood College.
+[1:56] AGENT : Got it. You're with Maplewood College. What email address should I use for the meeting?
+[1:56] CALLER: It's agnieszka dot kowalczyk at maplewood dot e d u.
+[2:28] AGENT : Let me spell that back. Agnieszka..kowalczyk@ma p l e w o o d dot e d u. Is that correct?
+[2:28] CALLER: Yes, that's correct.
+[2:41] AGENT : Give me a second. Just saving those details.
+[2:46] AGENT : Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:46] CALLER: Could I get something late, maybe Saturday night around 9 PM Eastern?
+[3:10] CALLER (cut off): Let's go with
+[3:13] CALLER: Friday at 4 PM Eastern works for me.
+[3:13] AGENT : Let me see what times are open. Saturday night isn't available. I can offer Friday at 02:30, 03:30, or 4PM eastern. Each slot is thirty minutes. Which works?
+[3:22] AGENT : Let me get that on the cal
+[3:41] CALLER: No, that's everything for now.
+[3:41] AGENT : Perfect. You're all set for Friday at 4PM EST eastern. The invite is heading to your email now. Is there anything else I can help with?
+[3:57] AGENT : Great. Have a wonderful day, and feel free to reach out if you need anything else.

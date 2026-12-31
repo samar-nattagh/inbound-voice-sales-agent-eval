@@ -1,0 +1,28 @@
+Call 427 | Research only | name Hard | No meeting | Media streaming | Preventive maintenance plan
+Caller: Ekaterina Smirnova    Objective: Tired of late-night emergency calls whenever hardware fails, you, a senior systems administrator at a streaming company, are considering Tarnwell. You just want to learn about the Preventive maintenance plan for now, since you are nowhere near ready to commit to anything. When the assistant asks for your name, you say Ekaterina Smirnova once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:16] CALLER: Hi. I'm just looking to learn more about your Preventive maintenance plan.
+[0:16] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:28] AGENT : Quick heads up. This call will be recorded.
+[0:37] AGENT : Our maintenance plan helps protect against data loss and keep operations running across on premises and cloud environments.
+[0:40] AGENT : Wanna schedule a meeting with sales to see how this works?
+[0:51] CALLER: Um, not just yet. I'm just researching for now.
+[1:04] CALLER: Sure, that's fine.
+[1:05] AGENT : No problem. Can I grab your contact info, we can follow-up when you're ready?
+[1:15] CALLER: Ekaterina Smirnova.
+[1:15] AGENT : Great. I'd be glad to help. What's your full name?
+[1:40] CALLER: Yes, that's right.
+[1:40] AGENT : Let me spell that back. Ecaterina. E k a t e r I n a. Smirnova, s m I r n o v a. Did I get that right?
+[1:46] AGENT : No problem. Please
+[1:52] CALLER: It's Ekaterina, not Cicaterina.
+[1:52] AGENT : Thanks, Cicaterina. What company are you with?
+[2:10] AGENT : Let me spell it back. Ekaterina, e k a t e r I n a.
+[2:18] CALLER: That's right.
+[2:18] AGENT : Smirnova, s m I r n o v a.
+[2:24] AGENT : Thanks for confirming Ekaterina Smirnova. What company
+[2:27] AGENT : what company are you with?
+[2:28] CALLER: I'm with Marlowe Streaming.
+[2:40] AGENT : Got it. You're with Marlowe Streaming. What's your email address?
+[2:41] CALLER: It's e s m i r, n o v a at m a r l o w e dot com.
+[3:04] CALLER (cut off): Let me spell it again
+[3:05] AGENT : Let me spell that back. Esmirnovay.@marlodowie dot com. Is that correct?

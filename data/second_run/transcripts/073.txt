@@ -1,0 +1,30 @@
+Call 73 | Schedule meeting | name Hard | Time zone outside the US | Higher education | Guided Installation
+Caller: Tigist Bekele    Objective: A new research computing cluster has to come online at your university without straining the campus power budget, and as director of research computing you are considering Tarnwell to help you scale capacity sustainably. You want to book time with someone from sales to talk through Guided Installation. When the assistant asks for your name, you say Tigist Bekele once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:19] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:21] CALLER: Hi, thanks for taking my call. I'd like to book some time with someone from sales to talk through Guided Installation for a research cluster.
+[0:41] AGENT : Quick heads up. This call will be recorded.
+[0:51] AGENT : Of course. Let's find a time for you. What's your full name?
+[0:54] CALLER (cut off): It's Tigist
+[0:57] CALLER: It's Tigist Bekele.
+[1:11] AGENT : So I have Tigist Beckley. T i g i s t. b e c k l e y. Is that right?
+[1:11] CALLER: Just the last name. B e k e l e.
+[1:31] CALLER: Yep, you have it.
+[1:31] AGENT : So I have Tigist, T i g i s t. And Bekele, B e k e l e. Is that right?
+[1:42] AGENT : Thanks. What company are you with?
+[1:42] CALLER: I'm with Riverbend Institute.
+[1:53] CALLER: It's T b e k e l e at riverbend dot edu.
+[1:53] AGENT : And you're with Riverbend Institute. What email should I use?
+[2:15] CALLER: Yeah, that's correct.
+[2:15] AGENT : So that's T b e k e l e at r i v e r b e n d dot edu. Is that right?
+[2:34] AGENT : Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:35] CALLER: Can you give me the first few times in Central European time?
+[2:56] AGENT : Sorry, these are pretty late for you. Friday, 9 PM, 9:30PM or 10 PM. Want me to look for something nearer the middle of the day?
+[2:56] CALLER: Those are a little late for me. Do you have a morning or early afternoon next week?
+[3:16] AGENT : Let me see what times are open. Monday's a bit earlier, but it's still 6 or 6:30 PM. Would either work?
+[3:20] CALLER: Um, okay. I can do Monday at six.
+[3:44] AGENT : Let me get that on the calendar for you. You're booked for Monday at 6 PM Central European time. The invite's heading to your email.
+[3:50] AGENT : What else can I help you with?
+[3:53] CALLER (cut off): No, that'll
+[3:57] CALLER: No, that'll do it. Thanks.
+[4:05] AGENT : Of course. Have a great afternoon.

@@ -1,0 +1,29 @@
+Call 65 | Schedule meeting | name Hard | Time zone outside the US | Media streaming | Servers
+Caller: Maricel dela Cruz    Objective: You are Maricel dela Cruz, the vice president of platform engineering at a fast-growing streaming platform, where subscriber numbers are climbing faster than server capacity. You are looking at Tarnwell and would like to arrange a meeting with someone from sales about servers that let you add capacity sustainably without letting power costs balloon. When the assistant asks for your name, you say Maricel dela Cruz once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:13] CALLER: Hi, I’d like to set up a meeting with someone from your sales team to talk about server capacity and sustainable scaling.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:28] AGENT : Quick heads up. This call will be recorded.
+[0:32] CALLER: Sure, it's Maricel dela Cruz.
+[0:32] AGENT : I can help set that up. May I have your full name?
+[0:50] CALLER: Yes, that's correct.
+[0:50] AGENT : Thanks, Maricel. Let me spell that back. M a r I c e l. D e l a c r u z. Is that right?
+[1:00] CALLER: I'm with Northgate Media.
+[1:00] AGENT : Great, Marisol. What company are you with?
+[1:18] AGENT : Perfect. You work at Northgate Media. What email should we use for the meeting?
+[1:18] CALLER: You can use m d e l a c r u z at northgate dot com.
+[1:37] CALLER (cut off): r
+[1:47] CALLER: I'll spell it again, slowly. m d e l a c r u z at northgate dot com.
+[1:47] AGENT : Let me spell that back to make sure I have it right. Mdelacru.@northgate.com. Is that correct?
+[2:04] AGENT : Give me a second. Just saving those details.
+[2:09] CALLER (cut off): I'm flexible, so
+[2:13] CALLER: Yes, please find the next available slot. I'm in the Singapore time zone.
+[2:13] AGENT : Do you have a day and time in mind? Or would you like me to find the next available slot? And what time zone are you in?
+[2:40] CALLER: Um, those times are a bit early for me here in Singapore. Do you have anything available later in the morning or early afternoon?
+[2:41] AGENT : Let me see what times are open. I found three thirty minute options on December 19. 03:30AM or 4AM or 04:30AM Singapore time. Which works best?
+[3:06] CALLER: Those are still a little too early for me. Is there anything on a different day that’s later in the morning?
+[3:08] AGENT : Let me see what times are open. The available options are still early. 04:30AM or 5AM or 05:30AM Singapore time. Could another day work?
+[3:13] CALLER: Yes, any day next week would be fine if you have a later slot.
+[3:43] CALLER: Yes, please have someone reach out to me directly.
+[3:44] AGENT : Let me see what times are open. I'm still seeing early morning availability next week. 1AM, 01:30AM, or 2AM Singapore time. Would you like the seller to follow-up directly?
+[4:13] AGENT : The seller will follow-up directly at mdelacruz@Northgate.com. Is there anything else I can help with?

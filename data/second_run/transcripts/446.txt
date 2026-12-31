@@ -1,0 +1,13 @@
+Call 446 | Research only | name Hard | No meeting | Higher education | Servers
+Caller: Siriporn Wongsuwan    Objective: You are a high-performance computing administrator at a university, and you have Tarnwell on your shortlist as you plan to expand research computing capacity in a sustainable way. You want to learn about Tarnwell and its servers, nothing more, and you are not ready to commit to anything. When the assistant asks for your name, you say Siriporn Wongsuwan once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:23] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:28] CALLER (cut off): Hi, I'm looking
+[0:33] CALLER: Hi, I'm looking into servers for a university research cluster. What should I look at for energy efficiency?
+[0:43] AGENT : Quick heads up. This call will be recorded.
+[0:56] AGENT : For research it helps to look at energy per completed job. What kinds of jobs take up the most time?
+[1:00] CALLER: Simulations and some AI training. Do you have benchmarks for either of those?
+[1:16] AGENT : I don't have benchmarks for those workloads. Can the sales team follow up by email?
+[1:20] CALLER: Yes, that would be helpful. Do you need my email address?
+[1:41] CALLER: Um, I'm happy to give you my email.
+[1:53] AGENT : I'm sorry. I didn't quite catch that. Could you repeat that?

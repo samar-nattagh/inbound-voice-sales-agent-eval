@@ -1,0 +1,28 @@
+Call 366 | Schedule meeting | name Hard | Outside business hours | Healthcare | Priority Care program
+Caller: Wanjiru Kamau    Objective: Your goal for this call is to book a meeting with someone from sales who can explain what the Priority Care program includes. You are the vice president of health information systems at a multi-hospital group, and you are considering Tarnwell because you need to bring down the energy cost of your data centers while keeping clinical applications dependable. When the assistant asks for your name, you say Wanjiru Kamau once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:12] CALLER: Hi. I'd like to set up a meeting with sales to learn more about the Priority Care program.
+[0:12] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:29] AGENT : Quick heads up. This call will be recorded.
+[0:41] AGENT : I'd be happy to set that up. Could I have your first and last name?
+[0:43] CALLER: Sure, it's Wanjiru Kamau.
+[1:01] AGENT : Alright, that's Wanjero Kamau. W a n j e r o. k a m a u. Did I get that right?
+[1:01] CALLER: It's W a n j i r u.
+[1:20] CALLER: Yes, that's right.
+[1:20] AGENT : Thanks for correcting me. Wanjiru Kamau. W a n j i r u. k a m a u. Is that right?
+[1:32] CALLER: Oakmont Clinics.
+[1:32] AGENT : Who are you with, Wanjiru?
+[1:40] CALLER: W a n j i r u dot k a m a u at oakmont dot com.
+[1:40] AGENT : Where should we email you?
+[2:09] AGENT : Let me read that back. W a n j i r u dot k a m a u@oakmont.com. Is that right?
+[2:10] CALLER: Yes.
+[2:28] CALLER: Could we do Friday at midnight UTC?
+[2:28] AGENT : Give me a second. Do you have a day and time in mind, or would you like me to find the next available slot?
+[2:47] AGENT : Okay, let me see what times are open. Sorry, I don't
+[3:01] AGENT : have anything that late. These are still in the evening. Friday, 6 PM or 6:30 PM. Should I check for something closer to midday?
+[3:04] CALLER (cut off): Um, I
+[3:08] CALLER: Let's take 6:30 PM on Friday.
+[3:24] AGENT : Let me get that on the calendar for you. I've got you down for Friday at 6:30 PM London time. Look for an email with the invite.
+[3:32] CALLER: No, that's everything. Thanks.
+[3:32] AGENT : Anything else I can do for you?
+[3:41] AGENT : You're welcome, Wanjiru. Take care.

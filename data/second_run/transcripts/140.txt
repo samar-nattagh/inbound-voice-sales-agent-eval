@@ -1,0 +1,17 @@
+Call 140 | Research only | name Hard | No meeting | Healthcare | Servers
+Caller: Despina Georgiou    Objective: You are a data center architect at a health system, and you are considering Tarnwell as you plan a server refresh that has to be both reliable and energy efficient. For now you only want to get to know Tarnwell and what its servers offer, and you are not ready to commit to anything. When the assistant asks for your name, you say Despina Georgiou once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:22] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:28] CALLER: Hi, We're pricing out a server refresh for a health system. How does Tarnwell approach energy use?
+[0:46] AGENT : Quick heads up. This call will be recorded.
+[1:06] AGENT : The servers are designed to do the same work with less power. Wanna schedule a meeting with sales to see how this works?
+[1:08] CALLER: Not yet. We need to plan for a failure. We'd have to carry both loads. Do you have power figures for that?
+[1:29] CALLER: Yes please. I'm putting together a comparison, so something in writing would help.
+[1:29] AGENT : So one site needs to carry both loads. I don't have power figures for that. Could the sales team check and email you?
+[1:46] CALLER: It's Despina Georgiou.
+[1:46] AGENT : Okay, email only. Could I have your first and last name?
+[2:07] AGENT : Got it, that's Despina Georgiou. D e s p I n a. g e o r g I o u. Did I get that right?
+[2:07] CALLER: Yeah, that's correct.
+[2:18] AGENT : And which organization are you with?
+[2:25] CALLER: It's a health system. We're just looking for product sheets on energy savings right now.
+[2:39] AGENT : Of course. I need the organization name for the sales team to follow up. Can you share that?

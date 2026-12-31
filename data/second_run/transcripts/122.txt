@@ -1,0 +1,28 @@
+Call 122 | Talk to sales immediately | name Medium | Time zone outside the US | Financial services | Servers
+Caller: Sofia Ramirez    Objective: You are the head of infrastructure engineering at a regional bank. The servers that process your transactions draw a lot of power and the energy bill keeps rising, so you are weighing Tarnwell. You want to speak with a sales rep right away about servers that can handle the same load, or more, for less energy. Your name is Sofia Ramirez; you say it plainly, and if the assistant repeats it back wrongly, you correct it and then spell it out letter by letter.
+
+[0:13] CALLER: Hi, could I speak to a rep about energy efficient servers for high transaction volumes?
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:36] AGENT : Quick heads up. This call will be recorded.
+[0:46] AGENT : Happy to connect you with sales. Can I get your full name?
+[0:46] CALLER: Yeah. Sofia Ramirez.
+[1:01] CALLER: That's correct.
+[1:01] AGENT : I heard Sofia Ramirez. S o f i a. r a m i r e z. Is that right?
+[1:10] AGENT : And what organization are you with?
+[1:10] CALLER: Tamarack Trust.
+[1:16] CALLER (cut off): It's sofia dot
+[1:19] CALLER: It's sofia dot ramirez at tamarack dot com.
+[1:19] AGENT : So you're with Tamarack Trust. What’s your email address?
+[1:42] CALLER: That's correct.
+[1:42] AGENT : So that's S o f i a dot r a m i r e z at t a m a r a c k dot com. Is that right?
+[1:53] AGENT : Thanks for confirming. Give me a second.
+[2:23] CALLER: Can you give me the first few times in Sydney time?
+[2:23] AGENT : Do you have a day and time in mind, or should I look for the first opening?
+[2:35] AGENT : Let me see what times are open.
+[2:42] AGENT : Sorry, these are pretty early
+[2:52] CALLER: Could you put me down for 7:30 AM on Thursday.
+[2:52] AGENT : for you. Thursday, 6:30 AM, 7 AM or 7:30 AM. Should I check for something closer to midday?
+[3:12] AGENT : I've got you down for Thursday at 7:30 AM Sydney time. Your invite's on the way.
+[3:18] CALLER: Nothing else, thanks.
+[3:18] AGENT : What else can I help you with?
+[3:30] AGENT : You're welcome. Have a good day.

@@ -1,0 +1,29 @@
+Call 169 | Research only | name Medium | No meeting | Manufacturing | Servers
+Caller: Anya Volkov    Objective: You are the plant IT lead at a manufacturer and are exploring Tarnwell because the factory-floor analytics you run are outgrowing your servers, and you want to grow capacity responsibly without a matching jump in energy use. At this point you are only gathering information about Tarnwell and its servers, and you have no intention of committing to anything yet. You introduce yourself as Anya Volkov, plainly, and should the assistant garble it on the read-back, you correct it and spell it out letter by letter.
+
+[0:21] CALLER: Hi. We run factory analytics locally. How would I compare Tarnwell servers with the ones we already have?
+[0:22] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:39] AGENT : Quick heads up. This call will be recorded.
+[0:56] CALLER: Yeah, at shift change. Do you have a sample run with the time and power for each batch?
+[0:56] AGENT : A useful comparison is how much power each uses to finish the same job. Do you run those jobs in batches?
+[1:19] CALLER: Okay, as long as it's just by email.
+[1:30] AGENT : The servers are designed to reduce energy use while maintaining performance.
+[1:33] CALLER: Right, but do you have the figures from an actual run?
+[1:33] AGENT : I don't have those specifics. Would you like the sales team to get back to you by email?
+[1:47] CALLER: Yeah. Anya Volkov.
+[1:47] AGENT : Absolutely. Can I get your full name?
+[2:04] CALLER: That's it, yes.
+[2:06] AGENT : Anya Volkov. A n y a. v o l k o v. Is that right?
+[2:14] CALLER: Bluepeak Industries.
+[2:15] AGENT : What's the name of your organization?
+[2:25] AGENT : Okay, you're with Bluepeak Industries. What's the best email address for you?
+[2:26] CALLER: Use A v o l k o v at bluepeak dot com.
+[2:49] AGENT : So that's A v o l k o v at b l u e p e a k dot c o m. Is that right?
+[2:55] CALLER: Yep, you have it.
+[3:04] AGENT : Give me a second.
+[3:21] AGENT : Hey. I'm sorry. Are you still there?
+[3:22] CALLER: Yeah, I'm here. Just the case study would be great.
+[3:33] AGENT : I'll ask the sales team to follow up on that by email. Did you need anything else?
+[3:39] CALLER (cut off): No,
+[3:43] CALLER: No, I'm all set. Thanks for your help.
+[3:52] AGENT : Anytime. Thanks for calling Tarnwell.

@@ -1,0 +1,27 @@
+Call 488 | Talk to sales immediately | name Medium | Specific day and time | Manufacturing | Servers
+Caller: Aiko Yamamoto    Objective: You are the chief information officer of an industrial manufacturer, and you are considering Tarnwell because the servers running your production control systems are driving up your energy costs. You want to get a sales rep on the phone right away to ask about servers that cut power use without sacrificing performance. Aiko Yamamoto is your name, and you say it plainly; only if the assistant gets it wrong on the read-back do you correct it and spell it out letter by letter.
+
+[0:13] CALLER: Hi, I’d like to talk to a sales rep as soon as possible about energy-efficient servers for our production control systems.
+[0:13] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:28] AGENT : Quick heads up. This call will be recorded.
+[0:32] CALLER: Sure, it's Aiko Yamamoto.
+[0:32] AGENT : I'd be glad to arrange that. Could I get your full name?
+[0:49] CALLER: Yes, that's correct.
+[0:50] AGENT : Thanks, Aiko. Let me spell that back. A I k o y a m a m o t o. Is that correct?
+[0:51] CALLER: Yep, you got it right.
+[1:05] CALLER: I'm with Alder Fabrication.
+[1:05] AGENT : Grade Aiko. I'd be glad to arrange a meeting about energy efficient servers. What company are you with?
+[1:18] CALLER: It's aiko dot yamamoto at alder dot com.
+[1:18] AGENT : Got it. You're with Alder Fabrication. What's the best email for the meeting details?
+[1:39] AGENT : Let me spell that back. Aiko.yamamoto@alder.com. Is that correct?
+[1:40] CALLER: Yes, that's right.
+[1:55] AGENT : Give me a second. Just saving those details. Do you have a day and time in mind, or would you like me to find the next available slot?
+[1:55] CALLER: Yeah, I’d like to meet on Thursday at 10 AM, Central time, if that’s open.
+[2:20] AGENT : Let me see what times are open. Thursday at 05:30PM. Or Friday at 11:30AM or 12:30PM central time. Each slot is thirty minutes. Which works best?
+[2:20] CALLER: Let’s go with Friday at 11:30 AM, Central time.
+[2:33] AGENT : Let me get that on the calendar for you.
+[2:41] AGENT : Perfect. You're all set for Friday, at 11:30AM central time.
+[2:43] AGENT : Is there anything else I can help with?
+[2:52] CALLER: That’s all I needed for now. Have a good day.
+[3:00] AGENT : Hey. I'm
+[3:09] AGENT : You too, Aiko. Have a great day, and we'll speak Friday.

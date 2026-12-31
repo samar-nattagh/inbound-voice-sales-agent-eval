@@ -1,0 +1,26 @@
+Call 108 | Research only | name Easy | No meeting | Manufacturing | Guided Installation
+Caller: Laura Cole    Objective: Production never stops at the food packaging plant where you work as an operations manager, so you want to know how a major infrastructure rollout could avoid disrupting it. You are considering Tarnwell, but this call is purely research: you want to learn about the company and its Guided Installation service, and you are not ready to commit to anything. You give your name, Laura Cole, once and plainly.
+
+[0:14] CALLER: Hi, I'm just doing some research today. I'm interested in learning more about your Guided Installation service, and how it works for companies that can't have any downtime.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:35] AGENT : Our guided installation service helps companies maintain business continuity while scaling energy efficient
+[0:39] CALLER: I'm not ready to schedule a meeting yet. Could you just tell me a bit more about what steps you take to make sure production isn't interrupted during a rollout?
+[0:39] AGENT : Wanna schedule a meeting with sales to see how this works?
+[1:02] AGENT : We don't have those rollout steps documented here. But sales can explain how Tarnwell plans deployments to protect continuity.
+[1:04] CALLER: Maybe later on, but right now I'm just gathering information. I’d like to know if there’s a real-world example you can talk about, where the rollout didn’t cause any downtime.
+[1:04] AGENT : Would a brief discussion be useful?
+[1:09] AGENT : Nope.
+[1:14] CALLER: Alright, thanks for being honest about that. Could you tell me anything about how your support works during and after a deployment, especially if something unexpected happens?
+[1:35] AGENT : Let me look that up for you. One minute.
+[1:50] AGENT : Our materials don't specify deployment support procedures. Tarnwell does provide ongoing partnership and customer support. What would you need document What would you need documented?
+[1:50] CALLER: Mostly, I'd want to see what kind of response time you guarantee if we have a problem, and what support is available after the install.
+[2:14] CALLER (cut off): That sounds good. Could you explain a little
+[2:16] AGENT : I can't confirm a guaranteed response time. But Tarnwell offers ongoing support and fault tolerance services for business continuity. A sales
+[2:21] AGENT : Alright. Tarnwell helps organizations scale
+[2:27] CALLER (cut off): Sorry, it sounded
+[2:34] AGENT : Tarnwell's guided installation helps scale reliable infrastructure sustainably while
+[2:49] CALLER: Thanks, that's helpful. I'm not ready to schedule a meeting just yet, but could you let me know if you have any documentation or materials you could send about your deployment or support services?
+[2:49] AGENT : Tarnwell's guided installation helps scale reliable infrastructure sustainably. While reducing energy waste and protecting business continuity. Wanna schedule a meeting with sales to see how this works?
+[3:18] CALLER: No, that's okay for now. I'm just collecting information at this stage.
+[3:18] AGENT : I don't have deployment or support documents to send. But a sales specialist can share the available materials. Would you like us to follow-up?
+[3:36] AGENT : No problem. Can I grab your

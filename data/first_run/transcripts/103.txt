@@ -1,0 +1,30 @@
+Call 103 | Talk to sales immediately | name Easy | Specific day and time | Higher education | SummitLink Router
+Caller: Molly Adams    Objective: You are the associate vice president for information technology at a college, and with the routers in your residence halls aging and energy bills climbing, you are exploring Tarnwell as an option. You want to speak with a sales rep immediately about the SummitLink Router. You say your name, Molly Adams, once and plainly.
+
+[0:13] CALLER: Hi, I'm interested in speaking with a sales rep about the SummitLink router.
+[0:14] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:33] AGENT : Quick heads up. This call will be recorded.
+[0:37] CALLER: Sure, it's Molly Adams.
+[0:37] AGENT : Absolutely. I can help arrange that. May I have your full name?
+[0:52] CALLER: Yes, that's right.
+[0:52] AGENT : Great, Molly. Let me spell that back. M o l l y a d a m s. What company are you with?
+[1:02] CALLER: I'm with Stonebridge Institute.
+[1:02] AGENT : Thanks for confirming, Molly. What company are you with?
+[1:15] CALLER: It's molly dot adams at stonebridge dot e d u.
+[1:15] AGENT : Got it. You're with Stonebridge Institute. To book the conversation, what's the best email address?
+[1:38] CALLER: Yes, that's correct.
+[1:38] AGENT : Let me spell that back. Molly.adams@stonebridge. E d u. Is that correct?
+[1:55] CALLER: Yes, I do. I'd like to meet next Tuesday at one p m Eastern time.
+[1:55] AGENT : Give me a second. Just saving those details. Great, Molly. Do you have a day and time in mind, or should I find the next available slot?
+[2:18] CALLER (cut off): Okay, let's
+[2:21] AGENT : Let me see what times are open. I found Thursday at one, one thirty, or 2PM eastern time. Each slot is thirty minutes. Which works best?
+[2:35] AGENT : Which time works best? One, 01:30, or 2PM eastern?
+[2:36] CALLER: One p m Eastern works best for me.
+[2:55] AGENT : Let me get that on the calendar for you. That slot just became unavailable. Would 01:30 or 2PM eastern work instead?
+[2:56] CALLER: Let's do one thirty p m Eastern, then.
+[3:10] AGENT : Let me get that on the calendar for you.
+[3:16] AGENT : That slot is unavailable too. Please choose the 2PM option, and I'll book it.
+[3:16] CALLER: Alright, let's do two p m Eastern.
+[3:37] CALLER: No, that's all for now. Thanks for your help.
+[3:38] AGENT : Let me get that on the calendar for you. I'm having trouble booking right now. The sales representative will follow-up to arrange it. Is there anything else I can help with?
+[3:54] AGENT : You're welcome, Molly. Have a great day, and we'll be here whenever you need us.

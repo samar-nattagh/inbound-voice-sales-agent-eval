@@ -1,0 +1,26 @@
+Call 9 | Schedule meeting | name Easy | Next available slot | Manufacturing | Preventive maintenance plan
+Caller: Kate Cook    Objective: You are a plant operations manager at a manufacturer, and you are considering Tarnwell because unplanned outages in the servers and network that run your production lines keep costing you output. Your aim for this call is to book time with someone from sales to talk through the Preventive maintenance plan and how it could keep those systems running reliably. When the assistant asks for your name, you say Kate Cook once, plainly.
+
+[0:23] CALLER: Hi, thanks. I'd like to talk to someone about your Preventive maintenance plan, and see if we can set up a meeting soon.
+[0:23] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:42] CALLER: Sure, it's Kate Cook.
+[0:42] AGENT : Absolutely. I can help arrange that. Could I get your full name first?
+[0:59] AGENT : Great, Kate. Let me spell that back. K a t e c o o k. Is that correct?
+[0:59] CALLER: Yes, that's right.
+[1:11] AGENT : Great, Kate. What company are you with?
+[1:16] CALLER: I'm with Bluepeak Works.
+[1:29] AGENT : Thanks, Kate. I'm glad to help with the meeting. What's the best email address for you?
+[1:29] CALLER: It's kate dot cook at bluepeak dot com.
+[1:51] CALLER: Yes, that's correct.
+[1:52] AGENT : Let me spell that back. Kate.cook@bluepeak.com. Is that correct?
+[2:08] CALLER: I don't have a specific day in mind, so the soonest available slot would be good.
+[2:08] AGENT : Give me a second. Just saving those details. Great, Kate. Do you have a day and time in mind? Or should I find the next available slot?
+[2:23] CALLER: I'm in Eastern time.
+[2:23] AGENT : And what time zone are you in?
+[2:36] AGENT : Let me see what times are open.
+[2:46] CALLER: Okay, I can do one PM Eastern time.
+[2:47] AGENT : The soonest openings are December 17 at 1PM or 01:30PM or 2PM. Each is thirty minutes. Which works best?
+[2:49] CALLER: Let's go with one PM then.
+[3:08] AGENT : Perfect. You're all set. The meeting invite is heading to your email now. Is there anything else I can help with?
+[3:08] CALLER: No, that's all I needed today. Thank you for your help.
+[3:27] AGENT : You're very welcome, Kate. Have a great day. And reach out anytime you need help.

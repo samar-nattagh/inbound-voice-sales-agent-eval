@@ -1,0 +1,30 @@
+Call 103 | Talk to sales immediately | name Easy | Specific day and time | Higher education | SummitLink Router
+Caller: Molly Adams    Objective: You are the associate vice president for information technology at a college, and with the routers in your residence halls aging and energy bills climbing, you are exploring Tarnwell as an option. You want to speak with a sales rep immediately about the SummitLink Router. You say your name, Molly Adams, once and plainly.
+
+[0:21] CALLER: Hi, thanks for taking my call. I'm interested in speaking with a sales rep about the SummitLink router.
+[0:21] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:42] AGENT : Quick heads up. This call will be recorded.
+[0:52] AGENT : The SummitLink router is designed to reduce power use across your network. Would you like to meet with sales?
+[0:55] CALLER: I'm trying to get through to a rep right now, actually.
+[1:07] CALLER: My name is Molly Adams.
+[1:07] AGENT : Happy to connect you with sales. What's your full name?
+[1:25] AGENT : Okay, so that's Molly Adams. M o l l y. a d a m s. And the organization?
+[1:35] CALLER: Stonebridge Institute.
+[1:45] CALLER: Sure. molly dot adams at stonebridge dot edu.
+[1:45] AGENT : And you're with Stonebridge Institute. What email should I use?
+[2:10] AGENT : Okay. Molly.adams at s t o n e b r i d g e dot edu. Is that right?
+[2:10] CALLER: Yeah, that's correct.
+[2:28] AGENT : Give me a second. Do you have a day and time in mind, or would you like the next opening?
+[2:35] CALLER (cut off): Yeah, please
+[2:37] CALLER: Yeah, please check Tuesday.
+[2:45] CALLER: I was hoping for Tuesday at 1 PM?
+[2:45] AGENT : What time Tuesday?
+[2:56] CALLER: Eastern time.
+[2:56] AGENT : And what time zone are you in?
+[3:10] CALLER: Yeah, that's correct.
+[3:10] AGENT : Tuesday at 1 PM is open for thirty minutes. Should I book that?
+[3:30] AGENT : Let me get that on the calendar for you. I've got you down for
+[3:38] AGENT : Tuesday at 1 PM Eastern time. You'll get an invite by email.
+[3:44] AGENT : What else can I help you with?
+[3:48] CALLER: Nothing else, thanks.
+[3:56] AGENT : You're welcome. Have a good day.

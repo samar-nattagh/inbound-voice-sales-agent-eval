@@ -1,0 +1,25 @@
+Call 461 | Research only | name Medium | No meeting | Manufacturing | SummitLink Router
+Caller: Jing Chen    Objective: Factory-floor connectivity has to stay reliable, and that is your responsibility as an industrial network engineer at a manufacturer. You are considering Tarnwell for ways to cut power use without losing that reliability, and for now you simply want to learn about the SummitLink Router; you will not be committing to anything on this call. You say your name, Jing Chen, plainly, and if the assistant gets it wrong when it repeats it back, you correct it and spell it out letter by letter.
+
+[0:17] AGENT : Hi there. I'm
+[0:32] AGENT : an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:32] CALLER: Hi, I'm just looking into SummitLink. We need to cut power on the factory floor without losing connectivity.
+[0:51] AGENT : Quick heads up. This call will be recorded.
+[1:06] CALLER: Not just yet. Do you have a case study on energy savings you could send me?
+[1:06] AGENT : It's designed to use power efficiently while keeping the network reliable. Wanna schedule a meeting with sales to see how this works?
+[1:26] CALLER: Yes, could they send me the Fernbrook Labs one? Thanks.
+[1:26] AGENT : There's a Fernbrook Labs case study about data center energy use. Could I have the sales team follow up by email?
+[1:41] AGENT : Sure. Could I have your first and last name?
+[1:42] CALLER: Sure, it's Jing Chen.
+[1:56] CALLER: Yes, that's right.
+[1:57] AGENT : Okay, so that's Jing Chen. J i n g. c h e n. Is that right?
+[2:05] AGENT : What's the name of your organization?
+[2:07] CALLER: I'm with Lakeshore Industries.
+[2:19] AGENT : You're with Lakeshore Industries. What’s your email address?
+[2:19] CALLER: It's jing dot chen at lakeshore dot com.
+[2:45] AGENT : Let me read that back. J i n g dot c h e n@lakeshore.com. Is that right?
+[2:45] CALLER: Yep, you have it.
+[2:57] AGENT : Okay. Give me a second.
+[3:09] CALLER: No, that's everything. Thanks.
+[3:09] AGENT : I'll ask the sales team to follow up by email. Anything else I can help with?
+[3:19] AGENT : Of course. Have a great afternoon.

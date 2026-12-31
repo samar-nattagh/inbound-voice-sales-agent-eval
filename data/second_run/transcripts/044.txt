@@ -1,0 +1,26 @@
+Call 44 | Talk to sales immediately | name Hard | Outside business hours | Healthcare | SummitLink Router
+Caller: Nkechi Okeke    Objective: Your job as the lead network engineer at a hospital system is to keep clinical systems connected around the clock, and you are considering Tarnwell to help you do that while trimming the power your network equipment draws. You want to reach a sales rep right away to ask about the SummitLink Router. When the assistant asks for your name, you say Nkechi Okeke once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:21] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information or scheduling time with a sales representative.
+[0:25] CALLER (cut off): Great, thanks. I'd
+[0:28] CALLER: Great, thanks. I'd like to book a time with one of your sales reps.
+[0:35] AGENT : Quick heads up. This call will be recorded.
+[0:44] AGENT : Sure. What's your full name?
+[0:49] CALLER (cut off): I was
+[0:54] CALLER: My name is Nkechi Okeke.
+[1:10] CALLER: First name, N k e c h i.
+[1:11] AGENT : Got it, that's Nikichi Okeke. N i k i c h i. o k e k e. Is that right?
+[1:21] AGENT : Let me
+[1:32] AGENT : try the first name again. N k e c h i. Did I get it that time?
+[1:39] CALLER (cut off): Yes, that's
+[1:41] CALLER: Yes, that's right.
+[1:48] CALLER: I'm with Tamarack Medical.
+[1:48] AGENT : And what organization are you with?
+[1:58] AGENT : Okay, you're with Tamarack Medical. What's the best email for you?
+[2:02] CALLER (cut off): Oh,
+[2:08] CALLER: I was just going to say, it's Nkechi. N k e c h i.
+[2:22] AGENT : Okay. N k e c h i. Did I get that right?
+[2:24] CALLER (cut off): Yeah, that's
+[2:27] CALLER: Yeah, that's right.
+[2:39] AGENT : And what email address should I use for the meeting?
+[2:58] AGENT : Hey, I'm sorry. Are you still there?

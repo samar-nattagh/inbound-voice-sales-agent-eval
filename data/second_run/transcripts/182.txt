@@ -1,0 +1,31 @@
+Call 182 | Schedule meeting | name Medium | Specific day and time | Healthcare | Preventive maintenance plan
+Caller: Adaeze Nwosu    Objective: Unplanned downtime is simply not an option in the imaging department of the large hospital where you lead IT infrastructure, and you are considering Tarnwell. You want a meeting with someone from sales to understand how the Preventive maintenance plan could keep your systems running reliably. You say your name, Adaeze Nwosu, plainly the first time; if the assistant gets it wrong when it reads the name back, you correct it and spell it out letter by letter.
+
+[0:21] AGENT : Hi there. I'm an AI sales assistant here to help with questions product information, or scheduling time with a sales representative.
+[0:24] CALLER (cut off): Hi, I'd like
+[0:27] CALLER: Hi, I'd like to schedule a meeting with someone in sales to discuss the Preventive maintenance plan.
+[0:33] AGENT : Quick heads up. This call will be recorded.
+[0:45] AGENT : I'd be happy to set that up. Could I have your first and last name?
+[0:50] CALLER (cut off): I was
+[0:55] CALLER: Sure. Adaeze Nwosu.
+[1:06] CALLER: It's A d a e z e. N w o s u.
+[1:06] AGENT : Alright, that's Adaisy Nwosu. A d a I s y. n w o s u. Is that right?
+[1:27] AGENT : Okay, Adaeze, A d a e z e. And Nwosu, N w o s u. Is that right?
+[1:29] CALLER: Yeah, that's correct.
+[1:40] AGENT : What's the name of your organization?
+[1:46] CALLER (cut off): Sorry, can
+[1:49] CALLER: I'm with Silverline Health.
+[1:55] CALLER: That's A n w o s u at silverline dot com.
+[1:56] AGENT : Okay, you're with Silverline Health. Where should we email you?
+[2:06] AGENT : A n
+[2:21] AGENT : w o s u at s I l v e r l I n e dot com. Is that right?
+[2:21] CALLER: Yeah, that's correct.
+[2:42] AGENT : Thanks for confirming. Give me a second. Do you have a day and time in mind, or should I look for the first opening?
+[2:46] CALLER: I was hoping for Thursday at 10 AM? That's Pacific time.
+[3:09] AGENT : Pacific time, thanks. Let me see what times are open. Thursday at
+[3:19] AGENT : 10 AM is open for thirty minutes. Should I book that?
+[3:19] CALLER: That's it, yes.
+[3:43] AGENT : Let me get that on the calendar for you. I've got you down for Thursday at 10 AM Pacific time. Your invite's on the way.
+[3:50] AGENT : Is there anything else you need?
+[3:51] CALLER: I think that covers it. Thank you.
+[4:03] AGENT : You're very welcome.

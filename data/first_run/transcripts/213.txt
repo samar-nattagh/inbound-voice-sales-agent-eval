@@ -1,0 +1,32 @@
+Call 213 | Schedule meeting | name Hard | Outside business hours | Financial services | Guided Installation
+Caller: Brigitte Lefebvre    Objective: As head of technology infrastructure at a financial institution that is modernizing its data center, you want to lower energy costs without slowing transaction processing, which is why you are considering Tarnwell. You would like to schedule a meeting with a sales specialist to go over Guided Installation. When the assistant asks for your name, you say Brigitte Lefebvre once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:23] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:23] CALLER: Hi. I'd like to schedule a meeting with a sales specialist to discuss Guided Installation, if that's possible.
+[0:39] AGENT : Quick heads up. This call will be recorded.
+[0:43] AGENT : Absolutely. I can help arrange that. Could I get your full name?
+[0:43] CALLER: Yes, it's Brigitte Lefebvre.
+[0:48] AGENT : Great. Let's get that
+[1:05] CALLER (cut off): It's l e f, e b v, r
+[1:06] AGENT : Absolutely. I can help arrange that. Let me spell that back. Brijit, b r I g I t t e. Le Fevere, l e f e v r e. Is that correct?
+[1:11] AGENT : Let me spell that
+[1:23] CALLER (cut off): Yes, that's
+[1:26] AGENT : Let me spell that back. Bridget, b r I g I t t e. Leseve, l e
+[1:28] AGENT : Let me spell that back.
+[1:36] CALLER (cut off): Yes, that's
+[1:40] CALLER: No, it's l e f, e b v, r e.
+[1:40] AGENT : Let me spell that back. Brigitte b r I g I t t e. Lesseve, l e s e b v r e. Is that correct?
+[1:54] CALLER (cut off): Let
+[2:04] AGENT : Thanks for correcting me. Let me spell the complete name back. Briji, b r I g I t t e, Lefebvre, l e f e b v r
+[2:17] CALLER: Yes, that's correct now.
+[2:19] AGENT : Let me spell the complete name back. Brijit, b r I g I t t e, Lefebvre, l e f e b v r e. Is that correct?
+[2:19] CALLER: Yes, that's correct.
+[2:32] CALLER: I'd prefer not to share my company name on this call, if that's alright.
+[2:32] AGENT : Great. To book your meeting, what company are you with?
+[2:48] CALLER: I'm sorry, but I'd really rather not provide it.
+[2:49] AGENT : I need that to book your meeting with the right person. Can you share your company name?
+[2:51] CALLER: No, I can't give that out right now. Is there a way to book the meeting without it?
+[3:11] AGENT : No problem. I can't book a meeting without it, but I'm happy to answer questions about guided installation if that helps.
+[3:11] CALLER: Alright, that's helpful to know. Can you tell me how Tarnwell supports guided installation for organizations looking to lower energy costs but keep high performance?
+[3:45] AGENT : Tarnwell supports guided installation with energy efficient infrastructure designed to maintain high performance while reducing energy consumption as shown by a 35% reduction for Fernbrook Labs. Wanna schedule a meeting with sales to see how this works?
+[4:04] AGENT : Hey. I'm sorry. Are you still there?

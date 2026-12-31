@@ -1,0 +1,29 @@
+Call 490 | Talk to sales immediately | name Hard | Specific day and time | Financial services | Guided Installation
+Caller: Zsofia Toth    Objective: You are the senior vice president of technology at a financial services organization planning a data center refresh, and you are considering Tarnwell. You want to get a sales rep on the phone without delay to discuss Guided Installation, because the refresh has to show a measurable return on investment. When the assistant asks for your name, you say Zsofia Toth once, plainly, and if the assistant spells it back wrong, you correct just the part it got wrong, slowly.
+
+[0:16] CALLER: Hi, thanks. I need to speak with a sales rep as soon as possible about your Guided Installation services.
+[0:17] AGENT : Hi there. I'm an AI sales assistant here to help with questions, product information, or scheduling time with a sales representative.
+[0:38] AGENT : Quick heads up. This call will be recorded.
+[0:48] CALLER: Zsofia Toth. I'm with Foxhall Financial.
+[0:48] AGENT : Happy to connect you with sales. What's your full name?
+[1:06] AGENT : So I have Zofia Toth. Z o f I a. t o t h. Is that right?
+[1:12] CALLER: No, the first name is Z s o f i a.
+[1:29] CALLER: Yes.
+[1:29] AGENT : Okay. Z s o f I a. Did I get it that time?
+[1:38] CALLER: Sure. Z t o t h at foxhall dot com.
+[1:38] AGENT : You're with Foxhall Financial. What's the best email address for you?
+[1:59] AGENT : Let me read that back. Z t o t h@foxhall.com. Is that right?
+[1:59] CALLER: That's it, yes.
+[2:12] AGENT : Thanks. Give me a second. Do you have a day and time
+[2:24] AGENT : in mind?
+[2:25] CALLER: Thursday would be good.
+[2:39] CALLER: How about Thursday at 11 AM? That's Pacific time.
+[2:39] AGENT : And what time on Thursday?
+[3:12] AGENT : Pacific time, thanks. Let me see what times are open. Sorry, I don't have Thursday at 11 AM. The closest I can find is Friday. 1 PM, 1:30PM or 3 PM. Which of those works for a thirty minute call?
+[3:12] CALLER: Just checking, is that in Pacific time?
+[3:23] CALLER: I'll go with 1 PM.
+[3:27] AGENT : Yes, those are your local times.
+[3:41] AGENT : That's confirmed for Friday at 1 PM Pacific time. Look for an email with the invite.
+[3:49] AGENT : Is there anything else you need?
+[3:49] CALLER: No, that'll do it. Thanks.
+[4:02] AGENT : Of course. Have a great afternoon.
